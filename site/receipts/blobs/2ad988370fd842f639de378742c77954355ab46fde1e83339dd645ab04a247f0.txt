@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-04T02:29:51.000704Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-04T02:29:51.000704Z",
+      "updatedAt": "2026-10-04T02:29:51.000704Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Source-backed UAE costs: groceries, schools, housing, transport, utilities, telecom and relocation",
+    "name": "ae.brainy/grocery-prices",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://prices.brainy.ae/mcp/v2"
+      }
+    ],
+    "title": "Brainy Prices — UAE Cost of Living",
+    "version": "2.0.0",
+    "websiteUrl": "https://prices.brainy.ae/developers.html"
+  }
+}

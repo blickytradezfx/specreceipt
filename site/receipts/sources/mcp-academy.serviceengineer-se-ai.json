@@ -1,0 +1,44 @@
+{
+  "id": "mcp-academy.serviceengineer-se-ai",
+  "title": "Service Engineer AI",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/academy.serviceengineer%2Fse-ai/versions/latest",
+  "official_source": "https://serviceengineer.academy/ai/connect/",
+  "notes": "Medical equipment troubleshooting and spare parts lookup for biomedical and service engineers.",
+  "latest": {
+    "snapshot_id": 299,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "3607e068f54ced73fe2b9b8f13f932f350106e2ac147fa1959988d978927a111",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 783,
+    "error": null,
+    "blob": "blobs/3607e068f54ced73fe2b9b8f13f932f350106e2ac147fa1959988d978927a111.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 25,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "3607e068f54ced73fe2b9b8f13f932f350106e2ac147fa1959988d978927a111",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 783,
+      "error": null,
+      "blob": "blobs/3607e068f54ced73fe2b9b8f13f932f350106e2ac147fa1959988d978927a111.txt"
+    },
+    {
+      "snapshot_id": 299,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "3607e068f54ced73fe2b9b8f13f932f350106e2ac147fa1959988d978927a111",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 783,
+      "error": null,
+      "blob": "blobs/3607e068f54ced73fe2b9b8f13f932f350106e2ac147fa1959988d978927a111.txt"
+    }
+  ],
+  "diffs": []
+}

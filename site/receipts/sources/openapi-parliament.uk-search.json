@@ -1,0 +1,54 @@
+{
+  "id": "openapi-parliament.uk-search",
+  "title": "UK Parliament Search Service",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/parliament.uk/search/Live/openapi.json",
+  "official_source": "https://api.parliament.uk/search/openapi.json",
+  "notes": "APIs.guru CC0 copy of parliament.uk:search; categories=['open_data']; preferred=Live",
+  "latest": {
+    "snapshot_id": 436,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "ddfb3d896bac831c43f2497e5ffe1bb27a2c3018d615f62e28cc4b65c083e94e",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 5059,
+    "error": null,
+    "blob": "blobs/ddfb3d896bac831c43f2497e5ffe1bb27a2c3018d615f62e28cc4b65c083e94e.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 90,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "error",
+      "http_status": 500,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 500 Internal Server Error"
+    },
+    {
+      "snapshot_id": 249,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "ddfb3d896bac831c43f2497e5ffe1bb27a2c3018d615f62e28cc4b65c083e94e",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 5059,
+      "error": null,
+      "blob": "blobs/ddfb3d896bac831c43f2497e5ffe1bb27a2c3018d615f62e28cc4b65c083e94e.txt"
+    },
+    {
+      "snapshot_id": 436,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "ddfb3d896bac831c43f2497e5ffe1bb27a2c3018d615f62e28cc4b65c083e94e",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 5059,
+      "error": null,
+      "blob": "blobs/ddfb3d896bac831c43f2497e5ffe1bb27a2c3018d615f62e28cc4b65c083e94e.txt"
+    }
+  ],
+  "diffs": []
+}

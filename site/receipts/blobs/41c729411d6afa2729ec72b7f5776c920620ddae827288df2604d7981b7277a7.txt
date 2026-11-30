@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-26T09:35:04.346359Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-26T09:35:04.346359Z",
+      "updatedAt": "2026-11-26T09:35:04.346359Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "US air conditioners, heat pumps and space heaters in stock, with dated store prices and room sizing.",
+    "name": "ac.compare/air-conditioners",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://compare.ac/api/mcp"
+      }
+    ],
+    "title": "compare.ac: US air conditioner, heat pump and space heater prices",
+    "version": "1.0.0",
+    "websiteUrl": "https://compare.ac/ai-assistants"
+  }
+}

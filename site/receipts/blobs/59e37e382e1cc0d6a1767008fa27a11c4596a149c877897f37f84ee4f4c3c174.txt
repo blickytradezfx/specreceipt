@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-03T12:12:01.650543Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-03T12:12:01.650543Z",
+      "updatedAt": "2026-11-03T12:12:01.650543Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Meta ads library, competitor ads, brand voice, avatars and offer briefs from your Pantheon account.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "192x192"
+        ],
+        "src": "https://mcp.pantheon.ad/icon-192.png"
+      },
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://mcp.pantheon.ad/icon-512.png"
+      }
+    ],
+    "name": "ad.pantheon/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.pantheon.ad/mcp"
+      }
+    ],
+    "title": "Pantheon",
+    "version": "1.0.0",
+    "websiteUrl": "https://pantheon.ad"
+  }
+}

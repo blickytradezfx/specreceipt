@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.waggle-vera",
+  "title": "Vera",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.waggle%2Fvera/versions/latest",
+  "official_source": "https://vera.waggle.ae/v1/mcp",
+  "notes": "Scrape, search and extract the public web. 3,000 free credits at https://vera.waggle.ae/signup",
+  "latest": {
+    "snapshot_id": 325,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "819b9050542eca0560d8f4113502fe63d8acf88b65a163e2587d933505e33b6d",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 805,
+    "error": null,
+    "blob": "blobs/819b9050542eca0560d8f4113502fe63d8acf88b65a163e2587d933505e33b6d.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 51,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "819b9050542eca0560d8f4113502fe63d8acf88b65a163e2587d933505e33b6d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 805,
+      "error": null,
+      "blob": "blobs/819b9050542eca0560d8f4113502fe63d8acf88b65a163e2587d933505e33b6d.txt"
+    },
+    {
+      "snapshot_id": 325,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "819b9050542eca0560d8f4113502fe63d8acf88b65a163e2587d933505e33b6d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 805,
+      "error": null,
+      "blob": "blobs/819b9050542eca0560d8f4113502fe63d8acf88b65a163e2587d933505e33b6d.txt"
+    }
+  ],
+  "diffs": []
+}

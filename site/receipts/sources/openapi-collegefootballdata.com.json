@@ -1,0 +1,44 @@
+{
+  "id": "openapi-collegefootballdata.com",
+  "title": "College Football Data API",
+  "kind": "openapi",
+  "url": "https://api.collegefootballdata.com/api-docs.json",
+  "official_source": "https://api.collegefootballdata.com/api-docs.json",
+  "notes": "APIs.guru collegefootballdata.com; categories=['open_data']; preferred=4.4.12",
+  "latest": {
+    "snapshot_id": 351,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "d95a9d2d9ba49f5c9012c02c691e41d843e69350e4bf95f5d6b7ff99a67cb08c",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "byte_count": 284974,
+    "error": null,
+    "blob": "blobs/d95a9d2d9ba49f5c9012c02c691e41d843e69350e4bf95f5d6b7ff99a67cb08c.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 82,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "d95a9d2d9ba49f5c9012c02c691e41d843e69350e4bf95f5d6b7ff99a67cb08c",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "byte_count": 284974,
+      "error": null,
+      "blob": "blobs/d95a9d2d9ba49f5c9012c02c691e41d843e69350e4bf95f5d6b7ff99a67cb08c.txt"
+    },
+    {
+      "snapshot_id": 351,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "d95a9d2d9ba49f5c9012c02c691e41d843e69350e4bf95f5d6b7ff99a67cb08c",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "byte_count": 284974,
+      "error": null,
+      "blob": "blobs/d95a9d2d9ba49f5c9012c02c691e41d843e69350e4bf95f5d6b7ff99a67cb08c.txt"
+    }
+  ],
+  "diffs": []
+}

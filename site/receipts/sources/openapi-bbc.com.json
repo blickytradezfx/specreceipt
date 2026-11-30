@@ -1,0 +1,44 @@
+{
+  "id": "openapi-bbc.com",
+  "title": "BBC Nitro API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/bbc.com/1.0.0/openapi.json",
+  "official_source": "http://programmes.api.bbc.com/nitro/api",
+  "notes": "APIs.guru CC0 copy of bbc.com; categories=['media', 'open_data']; preferred=1.0.0",
+  "latest": {
+    "snapshot_id": 470,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "22c4d7d028a589d53984f1d87f224163b4a69594dd471990deac861b9c22243d",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 247374,
+    "error": null,
+    "blob": "blobs/22c4d7d028a589d53984f1d87f224163b4a69594dd471990deac861b9c22243d.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 283,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "22c4d7d028a589d53984f1d87f224163b4a69594dd471990deac861b9c22243d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 247374,
+      "error": null,
+      "blob": "blobs/22c4d7d028a589d53984f1d87f224163b4a69594dd471990deac861b9c22243d.txt"
+    },
+    {
+      "snapshot_id": 470,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "22c4d7d028a589d53984f1d87f224163b4a69594dd471990deac861b9c22243d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 247374,
+      "error": null,
+      "blob": "blobs/22c4d7d028a589d53984f1d87f224163b4a69594dd471990deac861b9c22243d.txt"
+    }
+  ],
+  "diffs": []
+}

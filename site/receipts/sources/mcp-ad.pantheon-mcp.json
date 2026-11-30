@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ad.pantheon-mcp",
+  "title": "Pantheon",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ad.pantheon%2Fmcp/versions/latest",
+  "official_source": "https://pantheon.ad",
+  "notes": "Meta ads library, competitor ads, brand voice, avatars and offer briefs from your Pantheon account.",
+  "latest": {
+    "snapshot_id": 303,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "59e37e382e1cc0d6a1767008fa27a11c4596a149c877897f37f84ee4f4c3c174",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 804,
+    "error": null,
+    "blob": "blobs/59e37e382e1cc0d6a1767008fa27a11c4596a149c877897f37f84ee4f4c3c174.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 29,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "59e37e382e1cc0d6a1767008fa27a11c4596a149c877897f37f84ee4f4c3c174",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 804,
+      "error": null,
+      "blob": "blobs/59e37e382e1cc0d6a1767008fa27a11c4596a149c877897f37f84ee4f4c3c174.txt"
+    },
+    {
+      "snapshot_id": 303,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "59e37e382e1cc0d6a1767008fa27a11c4596a149c877897f37f84ee4f4c3c174",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 804,
+      "error": null,
+      "blob": "blobs/59e37e382e1cc0d6a1767008fa27a11c4596a149c877897f37f84ee4f4c3c174.txt"
+    }
+  ],
+  "diffs": []
+}

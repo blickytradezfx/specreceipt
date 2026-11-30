@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-22T12:33:51.820377Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-22T12:33:51.820377Z",
+      "updatedAt": "2026-11-22T12:33:51.820377Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Vibe coding classes for teens in Hong Kong: class info, AI tool age limits, guides, enquiries.",
+    "name": "academy.jasonlau/classes",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://jasonlau.academy/mcp"
+      }
+    ],
+    "title": "Jason Lau Academy",
+    "version": "1.0.0",
+    "websiteUrl": "https://jasonlau.academy/ai-assistants/"
+  }
+}

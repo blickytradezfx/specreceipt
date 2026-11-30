@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.blickytradezfx/specreceipt",
+  "title": "SpecReceipt",
+  "description": "Dated receipts of public API and MCP contracts. Not a safety guarantee.",
+  "version": "0.1.0",
+  "websiteUrl": "https://blickytradezfx.github.io/specreceipt",
+  "repository": {
+    "url": "https://github.com/blickytradezfx/specreceipt",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/blickytradezfx/specreceipt:0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SPECRECEIPT_RECEIPTS_BASE",
+          "description": "Public receipts archive URL. The image already defaults to the GitHub Pages corpus.",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

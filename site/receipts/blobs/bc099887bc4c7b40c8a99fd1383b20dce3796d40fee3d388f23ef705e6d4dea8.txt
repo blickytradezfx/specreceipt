@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-24T14:11:05.083261Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-24T14:11:05.083261Z",
+      "updatedAt": "2026-10-24T14:11:05.083261Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Regeln und Suchen zur Ausfuhr aus der EU: Kumulierung, Präferenznachweis, Incoterms, Warennummer",
+    "name": "agency.zoll/ausfuhr",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://zoll.agency/mcp"
+      }
+    ],
+    "title": "zoll.agency",
+    "version": "1.0.0",
+    "websiteUrl": "https://zoll.agency/werkzeuge"
+  }
+}

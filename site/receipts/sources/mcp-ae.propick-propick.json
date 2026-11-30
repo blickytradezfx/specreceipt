@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.propick-propick",
+  "title": "Propick Integration MCP",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.propick%2Fpropick/versions/latest",
+  "official_source": "https://propick.ae",
+  "notes": "Manage your real-estate stock on Propick (Dubai): bulk listing sync, lookups and run reports.",
+  "latest": {
+    "snapshot_id": 323,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "db31c9c4f57785101912f5eb17b1ef69b02c98cd80c412238060acf2f2a60e37",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 809,
+    "error": null,
+    "blob": "blobs/db31c9c4f57785101912f5eb17b1ef69b02c98cd80c412238060acf2f2a60e37.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 49,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "db31c9c4f57785101912f5eb17b1ef69b02c98cd80c412238060acf2f2a60e37",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 809,
+      "error": null,
+      "blob": "blobs/db31c9c4f57785101912f5eb17b1ef69b02c98cd80c412238060acf2f2a60e37.txt"
+    },
+    {
+      "snapshot_id": 323,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "db31c9c4f57785101912f5eb17b1ef69b02c98cd80c412238060acf2f2a60e37",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 809,
+      "error": null,
+      "blob": "blobs/db31c9c4f57785101912f5eb17b1ef69b02c98cd80c412238060acf2f2a60e37.txt"
+    }
+  ],
+  "diffs": []
+}

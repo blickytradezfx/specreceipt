@@ -1,0 +1,60 @@
+{
+  "id": "civic-chicago-catalog",
+  "title": "City of Chicago open-data catalog (Socrata)",
+  "kind": "docs",
+  "url": "https://data.cityofchicago.org/api/catalog/v1?limit=1",
+  "official_source": "https://data.cityofchicago.org/",
+  "notes": "Public civic catalog probe, limit=1 to stay under the snapshot size cap.",
+  "latest": {
+    "snapshot_id": 392,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "5e8ffd3cddfad4f138710a224af60e66b49bb1087ebb153271f982338872fab2",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "byte_count": 7860,
+    "error": null,
+    "blob": "blobs/5e8ffd3cddfad4f138710a224af60e66b49bb1087ebb153271f982338872fab2.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 208,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "ba141a85620d1d5b4321fb0d57e07403ee2a4e2459fddf151edc36208169f9f8",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 7857,
+      "error": null,
+      "blob": "blobs/ba141a85620d1d5b4321fb0d57e07403ee2a4e2459fddf151edc36208169f9f8.txt"
+    },
+    {
+      "snapshot_id": 392,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "5e8ffd3cddfad4f138710a224af60e66b49bb1087ebb153271f982338872fab2",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 7860,
+      "error": null,
+      "blob": "blobs/5e8ffd3cddfad4f138710a224af60e66b49bb1087ebb153271f982338872fab2.txt"
+    }
+  ],
+  "diffs": [
+    {
+      "from_snapshot_id": 208,
+      "to_snapshot_id": 392,
+      "from_hash": "ba141a85620d1d5b4321fb0d57e07403ee2a4e2459fddf151edc36208169f9f8",
+      "to_hash": "5e8ffd3cddfad4f138710a224af60e66b49bb1087ebb153271f982338872fab2",
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "summary": {
+        "added_operations": [],
+        "removed_operations": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "line_count": 188
+      },
+      "path": "diffs/civic-chicago-catalog_ba141a85620d_5e8ffd3cddfa.diff"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.0si-disclosures",
+  "title": "0si.ai Disclosures",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.0si%2Fdisclosures/versions/latest",
+  "official_source": "https://0si.ai/developers.html#mcp",
+  "notes": "Korean (DART/KIND) and US SEC filings with AI summaries, direction labels and market reaction.",
+  "latest": {
+    "snapshot_id": 401,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "ea6f742164d03c20c9e1ea4d2e3dc0e2a9381c5d9a922834307fea4b48e77440",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 824,
+    "error": null,
+    "blob": "blobs/ea6f742164d03c20c9e1ea4d2e3dc0e2a9381c5d9a922834307fea4b48e77440.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 214,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "ea6f742164d03c20c9e1ea4d2e3dc0e2a9381c5d9a922834307fea4b48e77440",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 824,
+      "error": null,
+      "blob": "blobs/ea6f742164d03c20c9e1ea4d2e3dc0e2a9381c5d9a922834307fea4b48e77440.txt"
+    },
+    {
+      "snapshot_id": 401,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "ea6f742164d03c20c9e1ea4d2e3dc0e2a9381c5d9a922834307fea4b48e77440",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 824,
+      "error": null,
+      "blob": "blobs/ea6f742164d03c20c9e1ea4d2e3dc0e2a9381c5d9a922834307fea4b48e77440.txt"
+    }
+  ],
+  "diffs": []
+}

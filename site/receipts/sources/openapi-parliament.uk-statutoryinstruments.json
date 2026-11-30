@@ -1,0 +1,54 @@
+{
+  "id": "openapi-parliament.uk-statutoryinstruments",
+  "title": "Statutory Instruments API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/parliament.uk/statutoryinstruments/v1/openapi.json",
+  "official_source": "https://statutoryinstruments-api.parliament.uk/swagger/v1/swagger.json",
+  "notes": "APIs.guru CC0 copy of parliament.uk:statutoryinstruments; categories=['open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 435,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "4e619fd1f9a277ae35649984a1ffbd7f7c450ce0fce8f4e20f169c57562db741",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 42803,
+    "error": null,
+    "blob": "blobs/4e619fd1f9a277ae35649984a1ffbd7f7c450ce0fce8f4e20f169c57562db741.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 78,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "not_found",
+      "http_status": 404,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 404 Not Found"
+    },
+    {
+      "snapshot_id": 248,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "4e619fd1f9a277ae35649984a1ffbd7f7c450ce0fce8f4e20f169c57562db741",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 42803,
+      "error": null,
+      "blob": "blobs/4e619fd1f9a277ae35649984a1ffbd7f7c450ce0fce8f4e20f169c57562db741.txt"
+    },
+    {
+      "snapshot_id": 435,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "4e619fd1f9a277ae35649984a1ffbd7f7c450ce0fce8f4e20f169c57562db741",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 42803,
+      "error": null,
+      "blob": "blobs/4e619fd1f9a277ae35649984a1ffbd7f7c450ce0fce8f4e20f169c57562db741.txt"
+    }
+  ],
+  "diffs": []
+}

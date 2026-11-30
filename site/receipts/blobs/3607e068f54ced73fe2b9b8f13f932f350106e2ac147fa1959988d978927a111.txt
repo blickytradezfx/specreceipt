@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-08T16:20:02.865317Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-08T16:20:02.865317Z",
+      "updatedAt": "2026-11-08T16:20:02.865317Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Medical equipment troubleshooting and spare parts lookup for biomedical and service engineers.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://serviceengineer.academy/img/se-ai-512.png"
+      }
+    ],
+    "name": "academy.serviceengineer/se-ai",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://api.serviceengineer.academy/mcp"
+      }
+    ],
+    "title": "Service Engineer AI",
+    "version": "1.0.1",
+    "websiteUrl": "https://serviceengineer.academy/ai/connect/"
+  }
+}

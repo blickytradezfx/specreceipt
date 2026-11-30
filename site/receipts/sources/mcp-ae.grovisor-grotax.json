@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.grovisor-grotax",
+  "title": "groTAX by Grovisor",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.grovisor%2Fgrotax/versions/latest",
+  "official_source": "https://grovisor.ae/tools",
+  "notes": "UAE Corporate Tax: CT computation, SBR, penalties, free zone test, TP and health-check.",
+  "latest": {
+    "snapshot_id": 319,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "a0180524f72fce38a786b0312e53b3347216b5d7eda408fa3d47dc37e191fc6a",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 618,
+    "error": null,
+    "blob": "blobs/a0180524f72fce38a786b0312e53b3347216b5d7eda408fa3d47dc37e191fc6a.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 45,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "a0180524f72fce38a786b0312e53b3347216b5d7eda408fa3d47dc37e191fc6a",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 618,
+      "error": null,
+      "blob": "blobs/a0180524f72fce38a786b0312e53b3347216b5d7eda408fa3d47dc37e191fc6a.txt"
+    },
+    {
+      "snapshot_id": 319,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "a0180524f72fce38a786b0312e53b3347216b5d7eda408fa3d47dc37e191fc6a",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 618,
+      "error": null,
+      "blob": "blobs/a0180524f72fce38a786b0312e53b3347216b5d7eda408fa3d47dc37e191fc6a.txt"
+    }
+  ],
+  "diffs": []
+}

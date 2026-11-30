@@ -1,0 +1,22 @@
+{
+  "id": "openapi-apisetu.gov.in-eservicearunachal",
+  "title": "eService (eDistrict), Arunachal Pradesh",
+  "kind": "openapi",
+  "url": "https://apisetu.gov.in/api_specification_v8/eservicearunachal.yaml",
+  "official_source": "https://apisetu.gov.in/api_specification_v8/eservicearunachal.yaml",
+  "notes": "APIs.guru apisetu.gov.in:eservicearunachal; categories=['open_data']; preferred=3.0.0",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 170,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "not_found",
+      "http_status": 404,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 404 Not Found"
+    }
+  ],
+  "diffs": []
+}

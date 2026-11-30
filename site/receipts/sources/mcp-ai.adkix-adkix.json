@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.adkix-adkix",
+  "title": "adkix",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adkix%2Fadkix/versions/latest",
+  "official_source": "https://adkix.ai/developers",
+  "notes": "Turn a website into a short 9:16 video ad: script, cast, voice, shots, music. Asks before spending.",
+  "latest": {
+    "snapshot_id": 425,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "975fc4bffcb70a7fc8d3032a9a606d6d7c93f0e4ac9dc86e8195968c99ff13da",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 612,
+    "error": null,
+    "blob": "blobs/975fc4bffcb70a7fc8d3032a9a606d6d7c93f0e4ac9dc86e8195968c99ff13da.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 238,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "975fc4bffcb70a7fc8d3032a9a606d6d7c93f0e4ac9dc86e8195968c99ff13da",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 612,
+      "error": null,
+      "blob": "blobs/975fc4bffcb70a7fc8d3032a9a606d6d7c93f0e4ac9dc86e8195968c99ff13da.txt"
+    },
+    {
+      "snapshot_id": 425,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "975fc4bffcb70a7fc8d3032a9a606d6d7c93f0e4ac9dc86e8195968c99ff13da",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 612,
+      "error": null,
+      "blob": "blobs/975fc4bffcb70a7fc8d3032a9a606d6d7c93f0e4ac9dc86e8195968c99ff13da.txt"
+    }
+  ],
+  "diffs": []
+}

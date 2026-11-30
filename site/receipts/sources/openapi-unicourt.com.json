@@ -1,0 +1,22 @@
+{
+  "id": "openapi-unicourt.com",
+  "title": "UniCourt Enterprise APIs",
+  "kind": "openapi",
+  "url": "https://docs.unicourt.com/enterpriseapi/download/UniCourt-Enterprise-API-Spec.yaml",
+  "official_source": "https://docs.unicourt.com/enterpriseapi/download/UniCourt-Enterprise-API-Spec.yaml",
+  "notes": "APIs.guru unicourt.com; categories=['open_data']; preferred=1.0.0",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 94,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "skipped",
+      "http_status": null,
+      "content_type": null,
+      "byte_count": null,
+      "error": "robots.txt disallows this URL for our user-agent"
+    }
+  ],
+  "diffs": []
+}

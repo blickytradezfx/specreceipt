@@ -1,0 +1,50 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-12T06:52:48.370743Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-12T06:52:48.370743Z",
+      "updatedAt": "2026-11-12T06:52:48.370743Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Buy ChatGPT, Google AI Mode and Gravity ads from one prepaid balance, with scoped keys.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "180x180"
+        ],
+        "src": "https://admux.ai/apple-icon.png"
+      }
+    ],
+    "name": "ai.admux/admux",
+    "remotes": [
+      {
+        "headers": [
+          {
+            "description": "Admux API key, created in the web app by a workspace owner or campaign manager. Its scopes decide which tools are listed.",
+            "isRequired": true,
+            "isSecret": true,
+            "name": "Authorization",
+            "value": "Bearer {api_key}",
+            "variables": {
+              "api_key": {
+                "description": "Admux API key (amx_…)",
+                "isRequired": true,
+                "isSecret": true
+              }
+            }
+          }
+        ],
+        "type": "streamable-http",
+        "url": "https://api.admux.ai/mcp"
+      }
+    ],
+    "title": "Admux",
+    "version": "0.1.0",
+    "websiteUrl": "https://admux.ai/developers/mcp"
+  }
+}

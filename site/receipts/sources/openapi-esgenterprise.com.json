@@ -1,0 +1,22 @@
+{
+  "id": "openapi-esgenterprise.com",
+  "title": "ESG Rating Data",
+  "kind": "openapi",
+  "url": "https://www.esgenterprise.com/wp-content/api/ESGRatingAPI-Definition.json",
+  "official_source": "https://www.esgenterprise.com/wp-content/api/ESGRatingAPI-Definition.json",
+  "notes": "APIs.guru esgenterprise.com; categories=['open_data']; preferred=1.0.0",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 119,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "source_unreachable",
+      "http_status": null,
+      "content_type": null,
+      "byte_count": null,
+      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)"
+    }
+  ],
+  "diffs": []
+}

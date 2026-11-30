@@ -1,0 +1,60 @@
+{
+  "id": "civic-nola-catalog",
+  "title": "City of New Orleans open-data catalog (Socrata)",
+  "kind": "docs",
+  "url": "https://data.nola.gov/api/catalog/v1?limit=1",
+  "official_source": "https://data.nola.gov/",
+  "notes": "Public civic catalog probe, limit=1.",
+  "latest": {
+    "snapshot_id": 393,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "cb2a50c5de3897586812a6807a532cc971d17ca738f8fa1026b694421d4ad59a",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "byte_count": 7860,
+    "error": null,
+    "blob": "blobs/cb2a50c5de3897586812a6807a532cc971d17ca738f8fa1026b694421d4ad59a.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 209,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "e473b7e6e90d5d4f511595c6caec27ed781144544e566e015922b3453cf6c0ce",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 7858,
+      "error": null,
+      "blob": "blobs/e473b7e6e90d5d4f511595c6caec27ed781144544e566e015922b3453cf6c0ce.txt"
+    },
+    {
+      "snapshot_id": 393,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "cb2a50c5de3897586812a6807a532cc971d17ca738f8fa1026b694421d4ad59a",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 7860,
+      "error": null,
+      "blob": "blobs/cb2a50c5de3897586812a6807a532cc971d17ca738f8fa1026b694421d4ad59a.txt"
+    }
+  ],
+  "diffs": [
+    {
+      "from_snapshot_id": 209,
+      "to_snapshot_id": 393,
+      "from_hash": "e473b7e6e90d5d4f511595c6caec27ed781144544e566e015922b3453cf6c0ce",
+      "to_hash": "cb2a50c5de3897586812a6807a532cc971d17ca738f8fa1026b694421d4ad59a",
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "summary": {
+        "added_operations": [],
+        "removed_operations": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "line_count": 185
+      },
+      "path": "diffs/civic-nola-catalog_e473b7e6e90d_cb2a50c5de38.diff"
+    }
+  ]
+}

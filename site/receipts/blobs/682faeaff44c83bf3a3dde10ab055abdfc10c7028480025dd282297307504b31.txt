@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-15T13:42:27.118673Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-15T13:42:27.118673Z",
+      "updatedAt": "2026-11-15T13:42:27.118673Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "UAE restaurant picks and live discounts across Fazaa, The Entertainer, Talabat and more.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://www.discond.ae/icon-512-maskable.png"
+      }
+    ],
+    "name": "ae.discond/discond",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.discond.ae/mcp"
+      }
+    ],
+    "title": "Discond",
+    "version": "1.1.0",
+    "websiteUrl": "https://www.discond.ae/en-us/developers"
+  }
+}

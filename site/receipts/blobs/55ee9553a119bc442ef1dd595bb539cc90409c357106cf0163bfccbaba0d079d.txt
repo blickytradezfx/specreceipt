@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-08-18T20:55:46.452926Z",
+      "status": "active",
+      "statusChangedAt": "2026-08-18T20:55:46.452926Z",
+      "updatedAt": "2026-08-18T20:55:46.452926Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Telegram ad exchange: estimate reach and cost with no account, then create and run campaigns.",
+    "name": "ad.inside/inside-ads",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://app.inside.ad/api/mcp"
+      }
+    ],
+    "title": "Inside Ads",
+    "version": "1.0.0",
+    "websiteUrl": "https://inside.ad"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-03-20T11:16:36.853329Z",
+      "status": "active",
+      "statusChangedAt": "2026-03-20T11:16:36.853329Z",
+      "updatedAt": "2026-03-20T11:16:36.853329Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Google Ads MCP server — manage campaigns, keywords, and metrics.",
+    "name": "ai.adramp/google-ads",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.adramp.ai"
+      }
+    ],
+    "version": "1.0.3",
+    "websiteUrl": "https://adramp.ai"
+  }
+}

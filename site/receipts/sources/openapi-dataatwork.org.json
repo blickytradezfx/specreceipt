@@ -1,0 +1,44 @@
+{
+  "id": "openapi-dataatwork.org",
+  "title": "Open Skills API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/dataatwork.org/1.0/swagger.json",
+  "official_source": "http://api.dataatwork.org/v1/spec/skills-api.json",
+  "notes": "APIs.guru CC0 copy of dataatwork.org; categories=['open_data']; preferred=1.0",
+  "latest": {
+    "snapshot_id": 475,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "21a19873618c1b94aad100e172ae5c502212b4d85dcbdc16eab916a1c245aa66",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 20085,
+    "error": null,
+    "blob": "blobs/21a19873618c1b94aad100e172ae5c502212b4d85dcbdc16eab916a1c245aa66.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 288,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "21a19873618c1b94aad100e172ae5c502212b4d85dcbdc16eab916a1c245aa66",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 20085,
+      "error": null,
+      "blob": "blobs/21a19873618c1b94aad100e172ae5c502212b4d85dcbdc16eab916a1c245aa66.txt"
+    },
+    {
+      "snapshot_id": 475,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "21a19873618c1b94aad100e172ae5c502212b4d85dcbdc16eab916a1c245aa66",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 20085,
+      "error": null,
+      "blob": "blobs/21a19873618c1b94aad100e172ae5c502212b4d85dcbdc16eab916a1c245aa66.txt"
+    }
+  ],
+  "diffs": []
+}

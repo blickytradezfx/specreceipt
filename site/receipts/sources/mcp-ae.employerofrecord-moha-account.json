@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.employerofrecord-moha-account",
+  "title": "Moha: your account",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.employerofrecord%2Fmoha-account/versions/latest",
+  "official_source": "https://employerofrecord.ae/mcp/account",
+  "notes": "Act in your Moha workspace (OAuth): team, hires, approvals, time off, expenses, payroll.",
+  "latest": {
+    "snapshot_id": 316,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "5cc0f0458d8e12b6ea70bc35638f095b025c48019d6a0d96a2836cddf4f25577",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 607,
+    "error": null,
+    "blob": "blobs/5cc0f0458d8e12b6ea70bc35638f095b025c48019d6a0d96a2836cddf4f25577.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 42,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "5cc0f0458d8e12b6ea70bc35638f095b025c48019d6a0d96a2836cddf4f25577",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 607,
+      "error": null,
+      "blob": "blobs/5cc0f0458d8e12b6ea70bc35638f095b025c48019d6a0d96a2836cddf4f25577.txt"
+    },
+    {
+      "snapshot_id": 316,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "5cc0f0458d8e12b6ea70bc35638f095b025c48019d6a0d96a2836cddf4f25577",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 607,
+      "error": null,
+      "blob": "blobs/5cc0f0458d8e12b6ea70bc35638f095b025c48019d6a0d96a2836cddf4f25577.txt"
+    }
+  ],
+  "diffs": []
+}

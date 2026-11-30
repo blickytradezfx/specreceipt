@@ -1,0 +1,44 @@
+{
+  "id": "openapi-va.gov-confirmation",
+  "title": "Veteran Confirmation",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/va.gov/confirmation/0.0.1/openapi.json",
+  "official_source": "https://api.va.gov/services/veteran_confirmation/docs/v0/api",
+  "notes": "APIs.guru va.gov:confirmation; categories=['open_data']; preferred=0.0.1",
+  "latest": {
+    "snapshot_id": 375,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "779b5b7447c7bbaa2cbdf16a7b845889d08438653cae705ab5994941fb5bd799",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 9759,
+    "error": null,
+    "blob": "blobs/779b5b7447c7bbaa2cbdf16a7b845889d08438653cae705ab5994941fb5bd799.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 113,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "779b5b7447c7bbaa2cbdf16a7b845889d08438653cae705ab5994941fb5bd799",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 9759,
+      "error": null,
+      "blob": "blobs/779b5b7447c7bbaa2cbdf16a7b845889d08438653cae705ab5994941fb5bd799.txt"
+    },
+    {
+      "snapshot_id": 375,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "779b5b7447c7bbaa2cbdf16a7b845889d08438653cae705ab5994941fb5bd799",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 9759,
+      "error": null,
+      "blob": "blobs/779b5b7447c7bbaa2cbdf16a7b845889d08438653cae705ab5994941fb5bd799.txt"
+    }
+  ],
+  "diffs": []
+}

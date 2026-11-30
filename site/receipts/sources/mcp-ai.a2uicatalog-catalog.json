@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.a2uicatalog-catalog",
+  "title": "A2UI Atomic Catalog",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.a2uicatalog%2Fcatalog/versions/latest",
+  "official_source": "https://a2uicatalog.ai/",
+  "notes": "500+ typed UI atoms an agent composes into real rendered interfaces. Free, no API key.",
+  "latest": {
+    "snapshot_id": 412,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "3dbbbb41d704167b2ac217461e7b067c75e64e3980b98cda993628e3256ed8cc",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 699,
+    "error": null,
+    "blob": "blobs/3dbbbb41d704167b2ac217461e7b067c75e64e3980b98cda993628e3256ed8cc.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 225,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "3dbbbb41d704167b2ac217461e7b067c75e64e3980b98cda993628e3256ed8cc",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 699,
+      "error": null,
+      "blob": "blobs/3dbbbb41d704167b2ac217461e7b067c75e64e3980b98cda993628e3256ed8cc.txt"
+    },
+    {
+      "snapshot_id": 412,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "3dbbbb41d704167b2ac217461e7b067c75e64e3980b98cda993628e3256ed8cc",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 699,
+      "error": null,
+      "blob": "blobs/3dbbbb41d704167b2ac217461e7b067c75e64e3980b98cda993628e3256ed8cc.txt"
+    }
+  ],
+  "diffs": []
+}

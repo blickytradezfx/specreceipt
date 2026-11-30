@@ -1,0 +1,44 @@
+{
+  "id": "openapi-medcorder.com",
+  "title": "Medcorder Nearby Doctor API",
+  "kind": "openapi",
+  "url": "https://static.medcorder.com/openapi.yaml",
+  "official_source": "https://static.medcorder.com/openapi.yaml",
+  "notes": "APIs.guru medcorder.com; categories=['open_data']; preferred=1.0.0",
+  "latest": {
+    "snapshot_id": 378,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "294c02692665bc772d669164f9f3557a59c14d390de72dfeb5462c8992f55e1e",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "text/yaml; charset=utf-8",
+    "byte_count": 2372,
+    "error": null,
+    "blob": "blobs/294c02692665bc772d669164f9f3557a59c14d390de72dfeb5462c8992f55e1e.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 118,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "294c02692665bc772d669164f9f3557a59c14d390de72dfeb5462c8992f55e1e",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/yaml; charset=utf-8",
+      "byte_count": 2372,
+      "error": null,
+      "blob": "blobs/294c02692665bc772d669164f9f3557a59c14d390de72dfeb5462c8992f55e1e.txt"
+    },
+    {
+      "snapshot_id": 378,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "294c02692665bc772d669164f9f3557a59c14d390de72dfeb5462c8992f55e1e",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/yaml; charset=utf-8",
+      "byte_count": 2372,
+      "error": null,
+      "blob": "blobs/294c02692665bc772d669164f9f3557a59c14d390de72dfeb5462c8992f55e1e.txt"
+    }
+  ],
+  "diffs": []
+}

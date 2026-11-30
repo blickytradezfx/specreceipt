@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-07T11:30:13.521047Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-07T11:30:13.521047Z",
+      "updatedAt": "2026-10-07T11:30:13.521047Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Create Meta (Facebook and Instagram) ad creatives with AI and research competitor ads.",
+    "name": "ai.adrio/adrio",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://api.adrio.ai/mcp"
+      }
+    ],
+    "title": "Adrio",
+    "version": "1.0.1",
+    "websiteUrl": "https://adrio.ai"
+  }
+}

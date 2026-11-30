@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.adoraads-beauty",
+  "title": "ai.adoraads/beauty",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adoraads%2Fbeauty/versions/latest",
+  "official_source": "https://mcp.adoraads.ai/beauty",
+  "notes": "AI-native beauty ads, sponsored product discovery, and brand recommendations.",
+  "latest": {
+    "snapshot_id": 429,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "70dcdb09017ee587bc3d89dee9b19b375f74ede00f79fb468b45a9450942952e",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 628,
+    "error": null,
+    "blob": "blobs/70dcdb09017ee587bc3d89dee9b19b375f74ede00f79fb468b45a9450942952e.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 242,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "70dcdb09017ee587bc3d89dee9b19b375f74ede00f79fb468b45a9450942952e",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 628,
+      "error": null,
+      "blob": "blobs/70dcdb09017ee587bc3d89dee9b19b375f74ede00f79fb468b45a9450942952e.txt"
+    },
+    {
+      "snapshot_id": 429,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "70dcdb09017ee587bc3d89dee9b19b375f74ede00f79fb468b45a9450942952e",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 628,
+      "error": null,
+      "blob": "blobs/70dcdb09017ee587bc3d89dee9b19b375f74ede00f79fb468b45a9450942952e.txt"
+    }
+  ],
+  "diffs": []
+}

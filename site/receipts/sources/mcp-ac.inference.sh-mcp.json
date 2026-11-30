@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ac.inference.sh-mcp",
+  "title": "inference.sh",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ac.inference.sh%2Fmcp/versions/latest",
+  "official_source": "https://sh.inference.ac",
+  "notes": "Run 150+ AI apps \u2014 image, video, audio, LLMs, 3D and more. Browse, execute, stream results.",
+  "latest": {
+    "snapshot_id": 291,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "a5f92513b9c788d8ee54f4a9dac478aa2596f50a0bd1f47814a9e6ae6a43ebcf",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 576,
+    "error": null,
+    "blob": "blobs/a5f92513b9c788d8ee54f4a9dac478aa2596f50a0bd1f47814a9e6ae6a43ebcf.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 17,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "a5f92513b9c788d8ee54f4a9dac478aa2596f50a0bd1f47814a9e6ae6a43ebcf",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 576,
+      "error": null,
+      "blob": "blobs/a5f92513b9c788d8ee54f4a9dac478aa2596f50a0bd1f47814a9e6ae6a43ebcf.txt"
+    },
+    {
+      "snapshot_id": 291,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "a5f92513b9c788d8ee54f4a9dac478aa2596f50a0bd1f47814a9e6ae6a43ebcf",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 576,
+      "error": null,
+      "blob": "blobs/a5f92513b9c788d8ee54f4a9dac478aa2596f50a0bd1f47814a9e6ae6a43ebcf.txt"
+    }
+  ],
+  "diffs": []
+}

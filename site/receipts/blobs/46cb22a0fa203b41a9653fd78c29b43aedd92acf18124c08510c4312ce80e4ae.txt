@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-14T10:27:16.913528Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-14T10:27:16.913528Z",
+      "updatedAt": "2026-11-14T10:27:16.913528Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Read-only access to Andorran accounting and tax data in Tributs: invoices, bank, IGI filings.",
+    "name": "ad.tributs/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.tributs.ad/mcp"
+      }
+    ],
+    "title": "Tributs",
+    "version": "1.0.0",
+    "websiteUrl": "https://tributs.ad/en/ai"
+  }
+}

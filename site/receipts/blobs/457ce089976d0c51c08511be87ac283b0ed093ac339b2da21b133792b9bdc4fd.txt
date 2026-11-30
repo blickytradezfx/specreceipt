@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-04T11:43:02.854662Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-04T11:43:02.854662Z",
+      "updatedAt": "2026-11-04T11:43:02.854662Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "lomi. payments. https://mcp.lomi.africa/mcp and guest https://mcp.lomi.africa/mcp/guest",
+    "name": "africa.lomi/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.lomi.africa/mcp"
+      },
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.lomi.africa/mcp/guest"
+      }
+    ],
+    "title": "lomi.",
+    "version": "1.0.0"
+  }
+}

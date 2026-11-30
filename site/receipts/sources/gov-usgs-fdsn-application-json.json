@@ -1,0 +1,44 @@
+{
+  "id": "gov-usgs-fdsn-application-json",
+  "title": "USGS FDSN event application metadata",
+  "kind": "docs",
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/application.json",
+  "official_source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "notes": "Public official machine-readable application description.",
+  "latest": {
+    "snapshot_id": 387,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "95e7cadaf8e322347d745090ba7a507c0320d60808bd93fffba878a7590e8240",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 2714,
+    "error": null,
+    "blob": "blobs/95e7cadaf8e322347d745090ba7a507c0320d60808bd93fffba878a7590e8240.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 8,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "95e7cadaf8e322347d745090ba7a507c0320d60808bd93fffba878a7590e8240",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 2714,
+      "error": null,
+      "blob": "blobs/95e7cadaf8e322347d745090ba7a507c0320d60808bd93fffba878a7590e8240.txt"
+    },
+    {
+      "snapshot_id": 387,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "95e7cadaf8e322347d745090ba7a507c0320d60808bd93fffba878a7590e8240",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 2714,
+      "error": null,
+      "blob": "blobs/95e7cadaf8e322347d745090ba7a507c0320d60808bd93fffba878a7590e8240.txt"
+    }
+  ],
+  "diffs": []
+}

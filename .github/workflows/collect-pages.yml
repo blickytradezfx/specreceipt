@@ -1,0 +1,72 @@
+name: Daily corpus and GitHub Pages
+
+on:
+  schedule:
+    # 4:15 AM America/New_York during Eastern Standard Time (UTC-5).
+    - cron: "15 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "site/index.html"
+      - "site/docs.html"
+      - "site/styles.css"
+      - "allowlist/sources.json"
+      - "collector/**"
+      - "server/**"
+      - ".github/workflows/collect-pages.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  collect-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Restore previous receipts archive
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          if python3 collector/export_receipts.py --fetch-from https://blickytradezfx.github.io/specreceipt/receipts --data-dir data; then
+            echo "restored from GitHub Pages"
+          elif [ -f site/receipts/index.json ]; then
+            python3 collector/export_receipts.py --restore site/receipts --data-dir data
+            echo "restored from seed receipts in the repo"
+          else
+            echo "no previous archive; starting a fresh collect"
+          fi
+
+      - name: Run collector
+        run: python3 collector/collect.py --delay 0.6
+
+      - name: Export public receipts layer
+        run: python3 collector/export_receipts.py --out site/receipts
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

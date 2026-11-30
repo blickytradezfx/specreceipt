@@ -1,0 +1,44 @@
+{
+  "id": "openapi-firebrowse.org",
+  "title": "FireBrowse Beta API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/firebrowse.org/1.1.38/swagger.json",
+  "official_source": "http://firebrowse.org/api/api-docs",
+  "notes": "APIs.guru CC0 copy of firebrowse.org; categories=['open_data']; preferred=1.1.38",
+  "latest": {
+    "snapshot_id": 441,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "568fe2dfe50b7f4eb3375ed00e80ea38ea45cd61db892277055a931f24fef8ce",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 136124,
+    "error": null,
+    "blob": "blobs/568fe2dfe50b7f4eb3375ed00e80ea38ea45cd61db892277055a931f24fef8ce.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 254,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "568fe2dfe50b7f4eb3375ed00e80ea38ea45cd61db892277055a931f24fef8ce",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 136124,
+      "error": null,
+      "blob": "blobs/568fe2dfe50b7f4eb3375ed00e80ea38ea45cd61db892277055a931f24fef8ce.txt"
+    },
+    {
+      "snapshot_id": 441,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "568fe2dfe50b7f4eb3375ed00e80ea38ea45cd61db892277055a931f24fef8ce",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 136124,
+      "error": null,
+      "blob": "blobs/568fe2dfe50b7f4eb3375ed00e80ea38ea45cd61db892277055a931f24fef8ce.txt"
+    }
+  ],
+  "diffs": []
+}

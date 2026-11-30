@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.discond-discond",
+  "title": "Discond",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.discond%2Fdiscond/versions/latest",
+  "official_source": "https://www.discond.ae/en-us/developers",
+  "notes": "Live discounts at UAE restaurants and shops across Fazaa, The Entertainer, Talabat and more.",
+  "latest": {
+    "snapshot_id": 313,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "682faeaff44c83bf3a3dde10ab055abdfc10c7028480025dd282297307504b31",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 732,
+    "error": null,
+    "blob": "blobs/682faeaff44c83bf3a3dde10ab055abdfc10c7028480025dd282297307504b31.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 39,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "682faeaff44c83bf3a3dde10ab055abdfc10c7028480025dd282297307504b31",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 732,
+      "error": null,
+      "blob": "blobs/682faeaff44c83bf3a3dde10ab055abdfc10c7028480025dd282297307504b31.txt"
+    },
+    {
+      "snapshot_id": 313,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "682faeaff44c83bf3a3dde10ab055abdfc10c7028480025dd282297307504b31",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 732,
+      "error": null,
+      "blob": "blobs/682faeaff44c83bf3a3dde10ab055abdfc10c7028480025dd282297307504b31.txt"
+    }
+  ],
+  "diffs": []
+}

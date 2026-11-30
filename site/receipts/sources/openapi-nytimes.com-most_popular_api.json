@@ -1,0 +1,44 @@
+{
+  "id": "openapi-nytimes.com-most_popular_api",
+  "title": "Most Popular API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/nytimes.com/most_popular_api/2.0.0/openapi.json",
+  "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/most_popular_api/most_popular_api_v2.json",
+  "notes": "APIs.guru CC0 copy of nytimes.com:most_popular_api; categories=['media', 'open_data']; preferred=2.0.0",
+  "latest": {
+    "snapshot_id": 459,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "4146915f0c7515275ee139697861366fdeec0d33ccfe697f66c560c640cef080",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 20786,
+    "error": null,
+    "blob": "blobs/4146915f0c7515275ee139697861366fdeec0d33ccfe697f66c560c640cef080.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 272,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "4146915f0c7515275ee139697861366fdeec0d33ccfe697f66c560c640cef080",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 20786,
+      "error": null,
+      "blob": "blobs/4146915f0c7515275ee139697861366fdeec0d33ccfe697f66c560c640cef080.txt"
+    },
+    {
+      "snapshot_id": 459,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "4146915f0c7515275ee139697861366fdeec0d33ccfe697f66c560c640cef080",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 20786,
+      "error": null,
+      "blob": "blobs/4146915f0c7515275ee139697861366fdeec0d33ccfe697f66c560c640cef080.txt"
+    }
+  ],
+  "diffs": []
+}

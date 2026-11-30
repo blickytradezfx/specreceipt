@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-26T22:16:48.897897Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-26T22:16:48.897897Z",
+      "updatedAt": "2026-10-26T22:16:48.897897Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "160x160"
+        ],
+        "src": "https://getle.ad/logos/getlead-icon.png"
+      }
+    ],
+    "name": "ad.getle/leads",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.getle.ad/mcp"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/Adgrowofficial/getlead-mcp"
+    },
+    "title": "Getlead",
+    "version": "1.0.1",
+    "websiteUrl": "https://getle.ad/mcp"
+  }
+}

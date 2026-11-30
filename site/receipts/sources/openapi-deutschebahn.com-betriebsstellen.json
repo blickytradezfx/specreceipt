@@ -1,0 +1,44 @@
+{
+  "id": "openapi-deutschebahn.com-betriebsstellen",
+  "title": "Betriebsstellen",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/deutschebahn.com/betriebsstellen/v1/swagger.json",
+  "official_source": "https://developer.deutschebahn.com/store/api-docs/DBOpenData/Betriebsstellen/v1",
+  "notes": "APIs.guru deutschebahn.com:betriebsstellen; categories=['transport', 'open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 359,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "9a920ddf8bc23423e8e1ec820a12a6847f88a0626d9a1d888eb6f9b5ecb4f205",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 5373,
+    "error": null,
+    "blob": "blobs/9a920ddf8bc23423e8e1ec820a12a6847f88a0626d9a1d888eb6f9b5ecb4f205.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 95,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "9a920ddf8bc23423e8e1ec820a12a6847f88a0626d9a1d888eb6f9b5ecb4f205",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 5373,
+      "error": null,
+      "blob": "blobs/9a920ddf8bc23423e8e1ec820a12a6847f88a0626d9a1d888eb6f9b5ecb4f205.txt"
+    },
+    {
+      "snapshot_id": 359,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "9a920ddf8bc23423e8e1ec820a12a6847f88a0626d9a1d888eb6f9b5ecb4f205",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 5373,
+      "error": null,
+      "blob": "blobs/9a920ddf8bc23423e8e1ec820a12a6847f88a0626d9a1d888eb6f9b5ecb4f205.txt"
+    }
+  ],
+  "diffs": []
+}

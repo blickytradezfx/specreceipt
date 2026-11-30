@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.acquisity-mcp",
+  "title": "Acquisity",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.acquisity%2Fmcp/versions/latest",
+  "official_source": "https://developer.acquisity.ai/mcp",
+  "notes": "Run Acquisity cold email campaigns, AI SDR replies, lead search and CRM from any MCP client.",
+  "latest": {
+    "snapshot_id": 419,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "1d7818a51a43b75305362b49e2c7030e7f1260bea4a2d5550f3c3da36cb5a950",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 947,
+    "error": null,
+    "blob": "blobs/1d7818a51a43b75305362b49e2c7030e7f1260bea4a2d5550f3c3da36cb5a950.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 232,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "1d7818a51a43b75305362b49e2c7030e7f1260bea4a2d5550f3c3da36cb5a950",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 947,
+      "error": null,
+      "blob": "blobs/1d7818a51a43b75305362b49e2c7030e7f1260bea4a2d5550f3c3da36cb5a950.txt"
+    },
+    {
+      "snapshot_id": 419,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "1d7818a51a43b75305362b49e2c7030e7f1260bea4a2d5550f3c3da36cb5a950",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 947,
+      "error": null,
+      "blob": "blobs/1d7818a51a43b75305362b49e2c7030e7f1260bea4a2d5550f3c3da36cb5a950.txt"
+    }
+  ],
+  "diffs": []
+}

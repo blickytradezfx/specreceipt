@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.a2uicatalog-docs",
+  "title": "A2UI Atomic Catalog docs",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.a2uicatalog%2Fdocs/versions/latest",
+  "official_source": "https://a2uicatalog.ai/docs/",
+  "notes": "Search the A2UI Atomic Catalog's own docs: auth, versioning, pricing, API surface.",
+  "latest": {
+    "snapshot_id": 413,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "0084e5ffe892289d6d20e773f05559c49b525e58d53ee6e06e362251b1d9bdad",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 704,
+    "error": null,
+    "blob": "blobs/0084e5ffe892289d6d20e773f05559c49b525e58d53ee6e06e362251b1d9bdad.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 226,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "0084e5ffe892289d6d20e773f05559c49b525e58d53ee6e06e362251b1d9bdad",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 704,
+      "error": null,
+      "blob": "blobs/0084e5ffe892289d6d20e773f05559c49b525e58d53ee6e06e362251b1d9bdad.txt"
+    },
+    {
+      "snapshot_id": 413,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "0084e5ffe892289d6d20e773f05559c49b525e58d53ee6e06e362251b1d9bdad",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 704,
+      "error": null,
+      "blob": "blobs/0084e5ffe892289d6d20e773f05559c49b525e58d53ee6e06e362251b1d9bdad.txt"
+    }
+  ],
+  "diffs": []
+}

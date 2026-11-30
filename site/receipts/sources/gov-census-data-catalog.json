@@ -1,0 +1,70 @@
+{
+  "id": "gov-census-data-catalog",
+  "title": "US Census ACS 2023 1-year dataset metadata",
+  "kind": "docs",
+  "url": "https://api.census.gov/data/2023/acs/acs1.json",
+  "official_source": "https://www.census.gov/data/developers.html",
+  "notes": "Full api.census.gov/data.json exceeded the 1.5MB snapshot cap; this official dataset catalog is a bounded stand-in.",
+  "latest": {
+    "snapshot_id": 382,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "1bd988b20eeafd72ca6cfec422e1a7db69d301a75bc3029f8e372b45a15c8a11",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "byte_count": 26189,
+    "error": null,
+    "blob": "blobs/1bd988b20eeafd72ca6cfec422e1a7db69d301a75bc3029f8e372b45a15c8a11.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 3,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "error",
+      "http_status": null,
+      "content_type": null,
+      "byte_count": null,
+      "error": "response exceeded 1500000 bytes"
+    },
+    {
+      "snapshot_id": 202,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "a0837ed21884bb13d24592cd4999a7733343dff5fee602da78199bfb8fc0efa0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 26189,
+      "error": null,
+      "blob": "blobs/a0837ed21884bb13d24592cd4999a7733343dff5fee602da78199bfb8fc0efa0.txt"
+    },
+    {
+      "snapshot_id": 382,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "1bd988b20eeafd72ca6cfec422e1a7db69d301a75bc3029f8e372b45a15c8a11",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 26189,
+      "error": null,
+      "blob": "blobs/1bd988b20eeafd72ca6cfec422e1a7db69d301a75bc3029f8e372b45a15c8a11.txt"
+    }
+  ],
+  "diffs": [
+    {
+      "from_snapshot_id": 202,
+      "to_snapshot_id": 382,
+      "from_hash": "a0837ed21884bb13d24592cd4999a7733343dff5fee602da78199bfb8fc0efa0",
+      "to_hash": "1bd988b20eeafd72ca6cfec422e1a7db69d301a75bc3029f8e372b45a15c8a11",
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "summary": {
+        "added_operations": [],
+        "removed_operations": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "line_count": 276
+      },
+      "path": "diffs/gov-census-data-catalog_a0837ed21884_1bd988b20eea.diff"
+    }
+  ]
+}

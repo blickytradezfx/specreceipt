@@ -1,0 +1,44 @@
+{
+  "id": "openapi-globalwinescore.com",
+  "title": "GlobalWineScore API Documentation",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/globalwinescore.com/8234aab51481d37a30757d925b7f4221a659427e/openapi.json",
+  "official_source": "https://globalwinescore.docs.apiary.io/api-description-document",
+  "notes": "APIs.guru CC0 copy of globalwinescore.com; categories=['open_data']; preferred=8234aab51481d37a30757d925b7f4221a659427e",
+  "latest": {
+    "snapshot_id": 446,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "edc331dc0a8efb66ba196b004e257f605873e16e9db65dc1d2bcbbfa5c03a2de",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 15593,
+    "error": null,
+    "blob": "blobs/edc331dc0a8efb66ba196b004e257f605873e16e9db65dc1d2bcbbfa5c03a2de.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 259,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "edc331dc0a8efb66ba196b004e257f605873e16e9db65dc1d2bcbbfa5c03a2de",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 15593,
+      "error": null,
+      "blob": "blobs/edc331dc0a8efb66ba196b004e257f605873e16e9db65dc1d2bcbbfa5c03a2de.txt"
+    },
+    {
+      "snapshot_id": 446,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "edc331dc0a8efb66ba196b004e257f605873e16e9db65dc1d2bcbbfa5c03a2de",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 15593,
+      "error": null,
+      "blob": "blobs/edc331dc0a8efb66ba196b004e257f605873e16e9db65dc1d2bcbbfa5c03a2de.txt"
+    }
+  ],
+  "diffs": []
+}

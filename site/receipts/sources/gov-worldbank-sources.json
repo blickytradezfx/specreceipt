@@ -1,0 +1,44 @@
+{
+  "id": "gov-worldbank-sources",
+  "title": "World Bank API sources",
+  "kind": "docs",
+  "url": "https://api.worldbank.org/v2/sources?format=json&per_page=20",
+  "official_source": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392",
+  "notes": "Public official JSON catalog.",
+  "latest": {
+    "snapshot_id": 389,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "04f3c727749656b58bb23173eead8d4afefe092ba35c6d2518006d6fe2aef810",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "byte_count": 3708,
+    "error": null,
+    "blob": "blobs/04f3c727749656b58bb23173eead8d4afefe092ba35c6d2518006d6fe2aef810.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 10,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "04f3c727749656b58bb23173eead8d4afefe092ba35c6d2518006d6fe2aef810",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 3708,
+      "error": null,
+      "blob": "blobs/04f3c727749656b58bb23173eead8d4afefe092ba35c6d2518006d6fe2aef810.txt"
+    },
+    {
+      "snapshot_id": 389,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "04f3c727749656b58bb23173eead8d4afefe092ba35c6d2518006d6fe2aef810",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 3708,
+      "error": null,
+      "blob": "blobs/04f3c727749656b58bb23173eead8d4afefe092ba35c6d2518006d6fe2aef810.txt"
+    }
+  ],
+  "diffs": []
+}

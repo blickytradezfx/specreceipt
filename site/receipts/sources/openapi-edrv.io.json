@@ -1,0 +1,44 @@
+{
+  "id": "openapi-edrv.io",
+  "title": "eDRV API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/edrv.io/v1/openapi.json",
+  "official_source": "https://developers.edrv.io/openapi/5f15c43c87b0d6001ea97414",
+  "notes": "APIs.guru edrv.io; categories=['open_data', 'transport', 'location']; preferred=v1",
+  "latest": {
+    "snapshot_id": 360,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "6f52402c1c941fc22da7c3377a19d2e40c69aa99f4f6012ece5eac5528bb98fe",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 97439,
+    "error": null,
+    "blob": "blobs/6f52402c1c941fc22da7c3377a19d2e40c69aa99f4f6012ece5eac5528bb98fe.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 96,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "6f52402c1c941fc22da7c3377a19d2e40c69aa99f4f6012ece5eac5528bb98fe",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 97439,
+      "error": null,
+      "blob": "blobs/6f52402c1c941fc22da7c3377a19d2e40c69aa99f4f6012ece5eac5528bb98fe.txt"
+    },
+    {
+      "snapshot_id": 360,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "6f52402c1c941fc22da7c3377a19d2e40c69aa99f4f6012ece5eac5528bb98fe",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 97439,
+      "error": null,
+      "blob": "blobs/6f52402c1c941fc22da7c3377a19d2e40c69aa99f4f6012ece5eac5528bb98fe.txt"
+    }
+  ],
+  "diffs": []
+}

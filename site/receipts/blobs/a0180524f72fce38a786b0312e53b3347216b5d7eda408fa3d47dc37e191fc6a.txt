@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-06T01:10:14.813856Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-06T01:10:14.813856Z",
+      "updatedAt": "2026-10-06T01:10:14.813856Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "UAE Corporate Tax: CT computation, SBR, penalties, free zone test, TP and health-check.",
+    "name": "ae.grovisor/grotax",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.grovisor.ae/"
+      }
+    ],
+    "title": "groTAX by Grovisor",
+    "version": "1.3.0",
+    "websiteUrl": "https://grovisor.ae/tools"
+  }
+}

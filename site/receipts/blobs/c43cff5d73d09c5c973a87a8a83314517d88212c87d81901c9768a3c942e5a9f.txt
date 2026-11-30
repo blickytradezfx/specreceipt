@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-03T16:28:09.054327Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-03T16:28:09.054327Z",
+      "updatedAt": "2026-10-03T16:28:09.054327Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "_meta": {
+      "io.modelcontextprotocol.registry/publisher-provided": {
+        "longDescription": "UGC is the Human Ad Network for brands and creators. Connect your UGC account to list and create campaigns, run clip campaigns, discover open creator slots, reserve and submit work, edit in Clip Studio, check wallets, and fund campaigns - all from chat. Tools only access data for the signed-in account. Always confirm before funding or other money-moving actions. UGC is a global product (not region-locked)."
+      }
+    },
+    "description": "The Human Ad Network. Campaigns, clipping, and Clip Studio from chat.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://ugc.africa/icon-512.png"
+      }
+    ],
+    "name": "africa.ugc/ugc",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://api.ugc.africa/mcp"
+      }
+    ],
+    "title": "UGC, the Human Ad Network",
+    "version": "1.0.0",
+    "websiteUrl": "https://ugc.africa"
+  }
+}

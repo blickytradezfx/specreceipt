@@ -1,0 +1,44 @@
+{
+  "id": "openapi-api.gov.uk-vehicle-enquiry",
+  "title": "Vehicle Enquiry API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/api.gov.uk/vehicle-enquiry/1.1.0/openapi.json",
+  "official_source": "https://developer-portal.driver-vehicle-licensing.api.gov.uk/apis/vehicle-enquiry-service/v1.1.0-vehicle-enquiry-service.json",
+  "notes": "APIs.guru CC0 copy of api.gov.uk:vehicle-enquiry; categories=['open_data']; preferred=1.1.0",
+  "latest": {
+    "snapshot_id": 468,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "34e6330d017214f3ec26e522324bf08d3cebab3d582f13bc820f6344a45f3be6",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 9297,
+    "error": null,
+    "blob": "blobs/34e6330d017214f3ec26e522324bf08d3cebab3d582f13bc820f6344a45f3be6.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 281,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "34e6330d017214f3ec26e522324bf08d3cebab3d582f13bc820f6344a45f3be6",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 9297,
+      "error": null,
+      "blob": "blobs/34e6330d017214f3ec26e522324bf08d3cebab3d582f13bc820f6344a45f3be6.txt"
+    },
+    {
+      "snapshot_id": 468,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "34e6330d017214f3ec26e522324bf08d3cebab3d582f13bc820f6344a45f3be6",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 9297,
+      "error": null,
+      "blob": "blobs/34e6330d017214f3ec26e522324bf08d3cebab3d582f13bc820f6344a45f3be6.txt"
+    }
+  ],
+  "diffs": []
+}

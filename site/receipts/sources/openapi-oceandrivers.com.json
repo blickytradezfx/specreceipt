@@ -1,0 +1,44 @@
+{
+  "id": "openapi-oceandrivers.com",
+  "title": "ODWeather",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/oceandrivers.com/1.0/openapi.json",
+  "official_source": "http://api.oceandrivers.com/static/resources.json",
+  "notes": "APIs.guru CC0 copy of oceandrivers.com; categories=['open_data']; preferred=1.0",
+  "latest": {
+    "snapshot_id": 445,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "debf0b42c876b679b4552f7712aa1816047d06398eda05633b1373403a5b11e5",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 13845,
+    "error": null,
+    "blob": "blobs/debf0b42c876b679b4552f7712aa1816047d06398eda05633b1373403a5b11e5.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 258,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "debf0b42c876b679b4552f7712aa1816047d06398eda05633b1373403a5b11e5",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 13845,
+      "error": null,
+      "blob": "blobs/debf0b42c876b679b4552f7712aa1816047d06398eda05633b1373403a5b11e5.txt"
+    },
+    {
+      "snapshot_id": 445,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "debf0b42c876b679b4552f7712aa1816047d06398eda05633b1373403a5b11e5",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 13845,
+      "error": null,
+      "blob": "blobs/debf0b42c876b679b4552f7712aa1816047d06398eda05633b1373403a5b11e5.txt"
+    }
+  ],
+  "diffs": []
+}

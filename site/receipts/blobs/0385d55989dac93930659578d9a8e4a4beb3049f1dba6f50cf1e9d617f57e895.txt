@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-17T22:01:59.210514Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-17T22:01:59.210514Z",
+      "updatedAt": "2026-11-17T22:01:59.210514Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Explain, screen, build and backtest systematic portfolios from eToro and Trading 212 universes.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://acubic.ai/icon-512x512.png"
+      },
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "96x96"
+        ],
+        "src": "https://acubic.ai/favicon-96x96.png"
+      }
+    ],
+    "name": "ai.acubic/acubic",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.acubic.ai/mcp"
+      }
+    ],
+    "title": "Acubic",
+    "version": "1.0.0",
+    "websiteUrl": "https://acubic.ai"
+  }
+}

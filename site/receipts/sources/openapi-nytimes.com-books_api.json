@@ -1,0 +1,44 @@
+{
+  "id": "openapi-nytimes.com-books_api",
+  "title": "Books API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/nytimes.com/books_api/3.0.0/openapi.json",
+  "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/books_api/books_api.json",
+  "notes": "APIs.guru CC0 copy of nytimes.com:books_api; categories=['media', 'open_data']; preferred=3.0.0",
+  "latest": {
+    "snapshot_id": 457,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "eafed9b94b07489d5d63ce0d73072ea610c1473bba0cc68a427769396bc6525b",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 49839,
+    "error": null,
+    "blob": "blobs/eafed9b94b07489d5d63ce0d73072ea610c1473bba0cc68a427769396bc6525b.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 270,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "eafed9b94b07489d5d63ce0d73072ea610c1473bba0cc68a427769396bc6525b",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 49839,
+      "error": null,
+      "blob": "blobs/eafed9b94b07489d5d63ce0d73072ea610c1473bba0cc68a427769396bc6525b.txt"
+    },
+    {
+      "snapshot_id": 457,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "eafed9b94b07489d5d63ce0d73072ea610c1473bba0cc68a427769396bc6525b",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 49839,
+      "error": null,
+      "blob": "blobs/eafed9b94b07489d5d63ce0d73072ea610c1473bba0cc68a427769396bc6525b.txt"
+    }
+  ],
+  "diffs": []
+}

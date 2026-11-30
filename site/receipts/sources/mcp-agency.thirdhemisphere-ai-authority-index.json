@@ -1,0 +1,44 @@
+{
+  "id": "mcp-agency.thirdhemisphere-ai-authority-index",
+  "title": "Third Hemisphere AI Authority Index",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.thirdhemisphere%2Fai-authority-index/versions/latest",
+  "official_source": "https://thirdhemisphere.agency/ai-authority-index/data",
+  "notes": "Read-only CRISP scores and AI visibility data from Third Hemisphere's AI Authority Index.",
+  "latest": {
+    "snapshot_id": 399,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "e5841b152903eaa4acffffc31aeaf244556df9f9ba0b8405b54f5cdd74302318",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 880,
+    "error": null,
+    "blob": "blobs/e5841b152903eaa4acffffc31aeaf244556df9f9ba0b8405b54f5cdd74302318.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 212,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "e5841b152903eaa4acffffc31aeaf244556df9f9ba0b8405b54f5cdd74302318",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 880,
+      "error": null,
+      "blob": "blobs/e5841b152903eaa4acffffc31aeaf244556df9f9ba0b8405b54f5cdd74302318.txt"
+    },
+    {
+      "snapshot_id": 399,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "e5841b152903eaa4acffffc31aeaf244556df9f9ba0b8405b54f5cdd74302318",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 880,
+      "error": null,
+      "blob": "blobs/e5841b152903eaa4acffffc31aeaf244556df9f9ba0b8405b54f5cdd74302318.txt"
+    }
+  ],
+  "diffs": []
+}

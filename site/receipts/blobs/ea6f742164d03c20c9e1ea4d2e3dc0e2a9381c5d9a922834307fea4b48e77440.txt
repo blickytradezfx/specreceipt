@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-09T06:44:05.355229Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-09T06:44:05.355229Z",
+      "updatedAt": "2026-10-09T06:44:05.355229Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Korean (DART/KIND) and US SEC filings with AI summaries, direction labels and market reaction.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://0si.ai/static/favicon-512.png"
+      },
+      {
+        "mimeType": "image/svg+xml",
+        "sizes": [
+          "any"
+        ],
+        "src": "https://0si.ai/static/favicon.svg"
+      }
+    ],
+    "name": "ai.0si/disclosures",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://app.0si.ai/api/mcp"
+      }
+    ],
+    "title": "0si.ai Disclosures",
+    "version": "1.0.1",
+    "websiteUrl": "https://0si.ai/developers.html#mcp"
+  }
+}

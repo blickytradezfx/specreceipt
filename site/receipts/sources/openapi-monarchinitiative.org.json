@@ -1,0 +1,22 @@
+{
+  "id": "openapi-monarchinitiative.org",
+  "title": "BioLink API",
+  "kind": "openapi",
+  "url": "https://api.monarchinitiative.org/api/swagger.json",
+  "official_source": "https://api.monarchinitiative.org/api/swagger.json",
+  "notes": "APIs.guru monarchinitiative.org; categories=['open_data']; preferred=1.1.14",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 86,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "not_found",
+      "http_status": 404,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 404 Not Found"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,52 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-03T23:36:32.020466Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-03T23:36:32.020466Z",
+      "updatedAt": "2026-11-03T23:36:32.020466Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "_meta": {
+      "io.modelcontextprotocol.registry/publisher-provided": {
+        "ad.apogee": {
+          "authentication": "OAuth 2.1 discovered from the endpoint's 401 (RFC 9728), or an Apogee API key sent as Authorization: Bearer apk_…",
+          "documentation": "https://www.apogee.ad/developers/mcp/",
+          "platforms": [
+            "Meta",
+            "TikTok",
+            "Snapchat"
+          ],
+          "serverCard": "https://app.apogee.ad/.well-known/mcp/server-card.json"
+        }
+      }
+    },
+    "description": "Bulk-launch and manage ads across many Meta, TikTok and Snapchat ad accounts for agencies.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://app.apogee.ad/apogee-icon-512.png"
+      }
+    ],
+    "name": "ad.apogee/apogee",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://app.apogee.ad/mcp"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/ApogeeGIT/apogee-mcp"
+    },
+    "title": "Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat",
+    "version": "1.1.0",
+    "websiteUrl": "https://www.apogee.ad/developers/mcp/"
+  }
+}

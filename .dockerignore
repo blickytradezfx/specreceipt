@@ -1,0 +1,7 @@
+data/
+.github/
+.git/
+site/receipts/
+**/__pycache__/
+*.pyc
+.venv/

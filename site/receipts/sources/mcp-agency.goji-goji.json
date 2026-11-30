@@ -1,0 +1,44 @@
+{
+  "id": "mcp-agency.goji-goji",
+  "title": "agency.goji/goji",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.goji%2Fgoji/versions/latest",
+  "official_source": "https://goji.agency",
+  "notes": "AEO, SEO, web and brand answers from a Melbourne agency's published glossary, guides and pricing.",
+  "latest": {
+    "snapshot_id": 335,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "e83f0b157c9061ee2a9ababc06b6933236cd6e979e6a74809323c1c03e7c2327",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 666,
+    "error": null,
+    "blob": "blobs/e83f0b157c9061ee2a9ababc06b6933236cd6e979e6a74809323c1c03e7c2327.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 61,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "e83f0b157c9061ee2a9ababc06b6933236cd6e979e6a74809323c1c03e7c2327",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 666,
+      "error": null,
+      "blob": "blobs/e83f0b157c9061ee2a9ababc06b6933236cd6e979e6a74809323c1c03e7c2327.txt"
+    },
+    {
+      "snapshot_id": 335,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "e83f0b157c9061ee2a9ababc06b6933236cd6e979e6a74809323c1c03e7c2327",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 666,
+      "error": null,
+      "blob": "blobs/e83f0b157c9061ee2a9ababc06b6933236cd6e979e6a74809323c1c03e7c2327.txt"
+    }
+  ],
+  "diffs": []
+}

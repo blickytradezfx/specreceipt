@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-09T18:22:28.787277Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-09T18:22:28.787277Z",
+      "updatedAt": "2026-10-09T18:22:28.787277Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Google, Meta, Microsoft and TikTok Ads in Claude or ChatGPT: reports and changes, created paused.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://adplane.ai/adplane-icon-512.png"
+      }
+    ],
+    "name": "ai.adplane/google-ads",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.adplane.ai"
+      }
+    ],
+    "title": "adplane",
+    "version": "1.31.0",
+    "websiteUrl": "https://adplane.ai"
+  }
+}

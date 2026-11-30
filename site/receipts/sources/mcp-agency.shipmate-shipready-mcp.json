@@ -1,0 +1,44 @@
+{
+  "id": "mcp-agency.shipmate-shipready-mcp",
+  "title": "agency.shipmate/shipready-mcp",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.shipmate%2Fshipready-mcp/versions/latest",
+  "official_source": null,
+  "notes": "Local scan of Next.js, Supabase and Stripe repos for missing RLS, leaked secrets, unsigned webhooks",
+  "latest": {
+    "snapshot_id": 397,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "ea2a2511f23db8f25b753a08c88b9b6d6cfffa1e46bcbc9b0f258b36b8144844",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 702,
+    "error": null,
+    "blob": "blobs/ea2a2511f23db8f25b753a08c88b9b6d6cfffa1e46bcbc9b0f258b36b8144844.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 210,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "ea2a2511f23db8f25b753a08c88b9b6d6cfffa1e46bcbc9b0f258b36b8144844",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 702,
+      "error": null,
+      "blob": "blobs/ea2a2511f23db8f25b753a08c88b9b6d6cfffa1e46bcbc9b0f258b36b8144844.txt"
+    },
+    {
+      "snapshot_id": 397,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "ea2a2511f23db8f25b753a08c88b9b6d6cfffa1e46bcbc9b0f258b36b8144844",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 702,
+      "error": null,
+      "blob": "blobs/ea2a2511f23db8f25b753a08c88b9b6d6cfffa1e46bcbc9b0f258b36b8144844.txt"
+    }
+  ],
+  "diffs": []
+}

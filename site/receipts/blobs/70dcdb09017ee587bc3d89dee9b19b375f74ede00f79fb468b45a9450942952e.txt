@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-08-08T17:50:25.566057Z",
+      "status": "active",
+      "statusChangedAt": "2026-08-08T17:50:25.566057Z",
+      "updatedAt": "2026-08-08T17:50:25.566057Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "AI-native beauty ads, sponsored product discovery, and brand recommendations.",
+    "name": "ai.adoraads/beauty",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.adoraads.ai/beauty"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/DIGIBIZ360-COM/adoraads"
+    },
+    "version": "1.0.1"
+  }
+}

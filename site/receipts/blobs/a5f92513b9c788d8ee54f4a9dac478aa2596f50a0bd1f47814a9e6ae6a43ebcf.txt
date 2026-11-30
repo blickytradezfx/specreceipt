@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-07-27T10:44:51.359634Z",
+      "status": "active",
+      "statusChangedAt": "2026-07-27T10:44:51.359634Z",
+      "updatedAt": "2026-07-27T10:44:51.359634Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "run any ai model. compose agents, stack knowledge, connect tools. one api, pay per run.",
+    "name": "ac.inference.sh/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://api.inference.sh/mcp"
+      }
+    ],
+    "title": "inference.sh",
+    "version": "2.0.1"
+  }
+}

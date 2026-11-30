@@ -1,0 +1,44 @@
+{
+  "id": "mcp-agency.kesey-pretrip",
+  "title": "Pre-Trip compliance scanner",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.kesey%2Fpretrip/versions/latest",
+  "official_source": "https://scan.kesey.agency/developers/",
+  "notes": "Screen regulated-health marketing copy against source-cited rulesets, all 50 states.",
+  "latest": {
+    "snapshot_id": 338,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "b9b8f78a99b6f6a85e0512bf260629bc34f35147c29c41a89e3593b150e5430d",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 676,
+    "error": null,
+    "blob": "blobs/b9b8f78a99b6f6a85e0512bf260629bc34f35147c29c41a89e3593b150e5430d.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 64,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "b9b8f78a99b6f6a85e0512bf260629bc34f35147c29c41a89e3593b150e5430d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 676,
+      "error": null,
+      "blob": "blobs/b9b8f78a99b6f6a85e0512bf260629bc34f35147c29c41a89e3593b150e5430d.txt"
+    },
+    {
+      "snapshot_id": 338,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "b9b8f78a99b6f6a85e0512bf260629bc34f35147c29c41a89e3593b150e5430d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 676,
+      "error": null,
+      "blob": "blobs/b9b8f78a99b6f6a85e0512bf260629bc34f35147c29c41a89e3593b150e5430d.txt"
+    }
+  ],
+  "diffs": []
+}

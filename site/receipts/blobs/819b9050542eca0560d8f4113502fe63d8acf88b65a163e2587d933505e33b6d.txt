@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-21T08:17:47.171381Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-21T08:17:47.171381Z",
+      "updatedAt": "2026-10-21T08:17:47.171381Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Scrape, search and extract the public web. 3,000 free credits at https://vera.waggle.ae/signup",
+    "name": "ae.waggle/vera",
+    "remotes": [
+      {
+        "headers": [
+          {
+            "description": "Your Vera API key as a Bearer token. Create a key, with 3,000 free credits, at https://vera.waggle.ae/signup.",
+            "isRequired": true,
+            "isSecret": true,
+            "name": "Authorization",
+            "placeholder": "Bearer vera_live_..."
+          }
+        ],
+        "type": "streamable-http",
+        "url": "https://vera.waggle.ae/v1/mcp"
+      }
+    ],
+    "title": "Vera",
+    "version": "0.2.0"
+  }
+}

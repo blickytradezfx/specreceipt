@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-16T04:35:48.176825Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-16T04:35:48.176825Z",
+      "updatedAt": "2026-10-16T04:35:48.176825Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Google search results, forum threads, local and shopping data, keyword ideas, AI answer tracking.",
+    "name": "ae.waggle/fenlight",
+    "remotes": [
+      {
+        "headers": [
+          {
+            "description": "Your Vera API key as a Bearer token. Create a key, with 3,000 free credits, at vera.waggle.ae.",
+            "isRequired": true,
+            "isSecret": true,
+            "name": "Authorization",
+            "placeholder": "Bearer vera_live_..."
+          }
+        ],
+        "type": "streamable-http",
+        "url": "https://fenlight.waggle.ae/mcp"
+      }
+    ],
+    "title": "Fenlight",
+    "version": "0.3.0"
+  }
+}

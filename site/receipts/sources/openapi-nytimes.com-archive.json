@@ -1,0 +1,44 @@
+{
+  "id": "openapi-nytimes.com-archive",
+  "title": "Archive API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/nytimes.com/archive/1.0.0/openapi.json",
+  "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/archive_api/archive_api.json",
+  "notes": "APIs.guru CC0 copy of nytimes.com:archive; categories=['media', 'open_data']; preferred=1.0.0",
+  "latest": {
+    "snapshot_id": 466,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "4ff8f808f055cab9aa195d95c9e25949e2f207b6c6ab1758bd1a8286372c1720",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 6801,
+    "error": null,
+    "blob": "blobs/4ff8f808f055cab9aa195d95c9e25949e2f207b6c6ab1758bd1a8286372c1720.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 279,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "4ff8f808f055cab9aa195d95c9e25949e2f207b6c6ab1758bd1a8286372c1720",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 6801,
+      "error": null,
+      "blob": "blobs/4ff8f808f055cab9aa195d95c9e25949e2f207b6c6ab1758bd1a8286372c1720.txt"
+    },
+    {
+      "snapshot_id": 466,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "4ff8f808f055cab9aa195d95c9e25949e2f207b6c6ab1758bd1a8286372c1720",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 6801,
+      "error": null,
+      "blob": "blobs/4ff8f808f055cab9aa195d95c9e25949e2f207b6c6ab1758bd1a8286372c1720.txt"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-02T16:40:13.966873Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-02T16:40:13.966873Z",
+      "updatedAt": "2026-11-02T16:40:13.966873Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Find UAE off-plan developments, registered residential sales and research reports.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "180x180"
+        ],
+        "src": "https://projectory.ae/apple-touch-icon.png"
+      }
+    ],
+    "name": "ae.projectory/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.projectory.ae/mcp"
+      }
+    ],
+    "title": "Projectory",
+    "version": "0.7.0",
+    "websiteUrl": "https://projectory.ae/mcp/"
+  }
+}

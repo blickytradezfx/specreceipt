@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.a1lane-a1lane",
+  "title": "A1 Lane",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.a1lane%2Fa1lane/versions/latest",
+  "official_source": "https://a1lane.ai/docs/mcp",
+  "notes": "Draft, schedule and publish social posts and videos; delivery receipts, read-back where available.",
+  "latest": {
+    "snapshot_id": 411,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "30a4e7e2de6be52faa2b0c37c07e24ac9b1d20fd682bf8702037788c103c5317",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 806,
+    "error": null,
+    "blob": "blobs/30a4e7e2de6be52faa2b0c37c07e24ac9b1d20fd682bf8702037788c103c5317.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 224,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "30a4e7e2de6be52faa2b0c37c07e24ac9b1d20fd682bf8702037788c103c5317",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 806,
+      "error": null,
+      "blob": "blobs/30a4e7e2de6be52faa2b0c37c07e24ac9b1d20fd682bf8702037788c103c5317.txt"
+    },
+    {
+      "snapshot_id": 411,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "30a4e7e2de6be52faa2b0c37c07e24ac9b1d20fd682bf8702037788c103c5317",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 806,
+      "error": null,
+      "blob": "blobs/30a4e7e2de6be52faa2b0c37c07e24ac9b1d20fd682bf8702037788c103c5317.txt"
+    }
+  ],
+  "diffs": []
+}

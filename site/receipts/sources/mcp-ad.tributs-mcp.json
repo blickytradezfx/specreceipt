@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ad.tributs-mcp",
+  "title": "Tributs",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ad.tributs%2Fmcp/versions/latest",
+  "official_source": "https://tributs.ad/en/ai",
+  "notes": "Read-only access to Andorran accounting and tax data in Tributs: invoices, bank, IGI filings.",
+  "latest": {
+    "snapshot_id": 305,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "46cb22a0fa203b41a9653fd78c29b43aedd92acf18124c08510c4312ce80e4ae",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 610,
+    "error": null,
+    "blob": "blobs/46cb22a0fa203b41a9653fd78c29b43aedd92acf18124c08510c4312ce80e4ae.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 31,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "46cb22a0fa203b41a9653fd78c29b43aedd92acf18124c08510c4312ce80e4ae",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 610,
+      "error": null,
+      "blob": "blobs/46cb22a0fa203b41a9653fd78c29b43aedd92acf18124c08510c4312ce80e4ae.txt"
+    },
+    {
+      "snapshot_id": 305,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "46cb22a0fa203b41a9653fd78c29b43aedd92acf18124c08510c4312ce80e4ae",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 610,
+      "error": null,
+      "blob": "blobs/46cb22a0fa203b41a9653fd78c29b43aedd92acf18124c08510c4312ce80e4ae.txt"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-17T21:04:09.09325Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-17T21:04:09.09325Z",
+      "updatedAt": "2026-11-17T21:04:09.09325Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Read-only access to the Almost Impossible agency website: case studies, team, news and pages.",
+    "name": "agency.almostimpossible/site",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://www.almostimpossible.agency/mcp"
+      }
+    ],
+    "title": "Almost Impossible",
+    "version": "1.0.0",
+    "websiteUrl": "https://www.almostimpossible.agency/developers"
+  }
+}

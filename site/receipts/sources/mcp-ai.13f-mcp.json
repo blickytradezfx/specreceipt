@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.13f-mcp",
+  "title": "13F.ai",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.13f%2Fmcp/versions/latest",
+  "official_source": "https://13f.ai/connect",
+  "notes": "Public-filing data: 13F fund holdings, insider and Congress stock trades, lobbying, contracts.",
+  "latest": {
+    "snapshot_id": 403,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "b5fdabc39cc4a16b87eb30b1203a5c5f6f6d9cbc832fb9ee920efa9e1267be29",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 600,
+    "error": null,
+    "blob": "blobs/b5fdabc39cc4a16b87eb30b1203a5c5f6f6d9cbc832fb9ee920efa9e1267be29.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 216,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "b5fdabc39cc4a16b87eb30b1203a5c5f6f6d9cbc832fb9ee920efa9e1267be29",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 600,
+      "error": null,
+      "blob": "blobs/b5fdabc39cc4a16b87eb30b1203a5c5f6f6d9cbc832fb9ee920efa9e1267be29.txt"
+    },
+    {
+      "snapshot_id": 403,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "b5fdabc39cc4a16b87eb30b1203a5c5f6f6d9cbc832fb9ee920efa9e1267be29",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 600,
+      "error": null,
+      "blob": "blobs/b5fdabc39cc4a16b87eb30b1203a5c5f6f6d9cbc832fb9ee920efa9e1267be29.txt"
+    }
+  ],
+  "diffs": []
+}

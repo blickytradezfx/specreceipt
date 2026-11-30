@@ -1,0 +1,44 @@
+{
+  "id": "openapi-nrel.gov-transportation-incentives-laws",
+  "title": "Transportation Laws and Incentives",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/nrel.gov/transportation-incentives-laws/0.1.0/openapi.json",
+  "official_source": "http://developer.nrel.gov/docs/transportation/transportation-incentives-laws-v1/spec.yml",
+  "notes": "APIs.guru nrel.gov:transportation-incentives-laws; categories=['open_data']; preferred=0.1.0",
+  "latest": {
+    "snapshot_id": 373,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "00bc534f6ff2bab3b9474e044261034c696b8f33c5145dbaea4aca1de5437077",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 26658,
+    "error": null,
+    "blob": "blobs/00bc534f6ff2bab3b9474e044261034c696b8f33c5145dbaea4aca1de5437077.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 110,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "00bc534f6ff2bab3b9474e044261034c696b8f33c5145dbaea4aca1de5437077",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 26658,
+      "error": null,
+      "blob": "blobs/00bc534f6ff2bab3b9474e044261034c696b8f33c5145dbaea4aca1de5437077.txt"
+    },
+    {
+      "snapshot_id": 373,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "00bc534f6ff2bab3b9474e044261034c696b8f33c5145dbaea4aca1de5437077",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 26658,
+      "error": null,
+      "blob": "blobs/00bc534f6ff2bab3b9474e044261034c696b8f33c5145dbaea4aca1de5437077.txt"
+    }
+  ],
+  "diffs": []
+}

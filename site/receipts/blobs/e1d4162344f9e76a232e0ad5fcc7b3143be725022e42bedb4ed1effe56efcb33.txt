@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-22T20:23:57.545065Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-22T20:23:57.545065Z",
+      "updatedAt": "2026-10-22T20:23:57.545065Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Practices for building software with coding agents, each with a test you check on your repo.",
+    "name": "academy.ase/periodic-system",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://ase.academy/mcp"
+      }
+    ],
+    "title": "Agentic Engineering Periodic System",
+    "version": "2026.4.1",
+    "websiteUrl": "https://ase.academy/agentic-engineering/periodic-system/"
+  }
+}

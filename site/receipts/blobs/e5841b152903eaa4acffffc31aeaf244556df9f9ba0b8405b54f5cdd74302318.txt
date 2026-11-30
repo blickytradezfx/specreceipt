@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-31T04:11:36.857336Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-31T04:11:36.857336Z",
+      "updatedAt": "2026-10-31T04:11:36.857336Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+    "description": "Read-only CRISP scores and AI visibility data from Third Hemisphere's AI Authority Index.",
+    "name": "agency.thirdhemisphere/ai-authority-index",
+    "remotes": [
+      {
+        "headers": [
+          {
+            "description": "Optional free API key for higher rate limits. Request one at https://thirdhemisphere.agency/ai-authority-index/data",
+            "isSecret": true,
+            "name": "x-api-key"
+          }
+        ],
+        "type": "streamable-http",
+        "url": "https://thirdhemisphere.agency/mcp"
+      }
+    ],
+    "title": "Third Hemisphere AI Authority Index",
+    "version": "1.0.0",
+    "websiteUrl": "https://thirdhemisphere.agency/ai-authority-index/data"
+  }
+}

@@ -1,0 +1,29 @@
+# Local corpus and secrets — never publish these
+data/logs/
+data/snapshots/
+data/diffs/
+data/catalog.sqlite
+data/catalog.sqlite-*
+data/*.sqlite
+**/mcp-code.txt
+**/gh-code.txt
+**/gh-code.html
+**/gh-login.log
+**/*secret*
+**/*.pem
+**/*.key
+.env
+.env.*
+
+# Python
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Tooling
+.DS_Store
+.idea/
+.vscode/
+*.swp

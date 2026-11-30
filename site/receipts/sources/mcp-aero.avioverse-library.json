@@ -1,0 +1,44 @@
+{
+  "id": "mcp-aero.avioverse-library",
+  "title": "Avioverse EASA library",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/aero.avioverse%2Flibrary/versions/latest",
+  "official_source": "https://avioverse.aero/regulations",
+  "notes": "EASA regulations with AMC and GM, and EASA definitions, read-only, each with its page to cite",
+  "latest": {
+    "snapshot_id": 326,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "aee8c1b82cfa66f159c564b70679185dc0798173d11d8ce0abc0ff0d0e1ed8d6",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 829,
+    "error": null,
+    "blob": "blobs/aee8c1b82cfa66f159c564b70679185dc0798173d11d8ce0abc0ff0d0e1ed8d6.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 52,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "aee8c1b82cfa66f159c564b70679185dc0798173d11d8ce0abc0ff0d0e1ed8d6",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 829,
+      "error": null,
+      "blob": "blobs/aee8c1b82cfa66f159c564b70679185dc0798173d11d8ce0abc0ff0d0e1ed8d6.txt"
+    },
+    {
+      "snapshot_id": 326,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "aee8c1b82cfa66f159c564b70679185dc0798173d11d8ce0abc0ff0d0e1ed8d6",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 829,
+      "error": null,
+      "blob": "blobs/aee8c1b82cfa66f159c564b70679185dc0798173d11d8ce0abc0ff0d0e1ed8d6.txt"
+    }
+  ],
+  "diffs": []
+}

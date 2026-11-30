@@ -1,0 +1,44 @@
+{
+  "id": "openapi-nytimes.com-movie_reviews",
+  "title": "Movie Reviews API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/nytimes.com/movie_reviews/2.0.0/openapi.json",
+  "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/movie_reviews/movie_reviews_v2.json",
+  "notes": "APIs.guru CC0 copy of nytimes.com:movie_reviews; categories=['media', 'open_data']; preferred=2.0.0",
+  "latest": {
+    "snapshot_id": 460,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "45a62156b14d24af7ea1fc9c79536f5a16c1ad43d6448ebb59005c0c9c3ca0c5",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 11799,
+    "error": null,
+    "blob": "blobs/45a62156b14d24af7ea1fc9c79536f5a16c1ad43d6448ebb59005c0c9c3ca0c5.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 273,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "45a62156b14d24af7ea1fc9c79536f5a16c1ad43d6448ebb59005c0c9c3ca0c5",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 11799,
+      "error": null,
+      "blob": "blobs/45a62156b14d24af7ea1fc9c79536f5a16c1ad43d6448ebb59005c0c9c3ca0c5.txt"
+    },
+    {
+      "snapshot_id": 460,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "45a62156b14d24af7ea1fc9c79536f5a16c1ad43d6448ebb59005c0c9c3ca0c5",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 11799,
+      "error": null,
+      "blob": "blobs/45a62156b14d24af7ea1fc9c79536f5a16c1ad43d6448ebb59005c0c9c3ca0c5.txt"
+    }
+  ],
+  "diffs": []
+}

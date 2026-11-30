@@ -1,0 +1,44 @@
+{
+  "id": "mcp-agency.lona-trading",
+  "title": "agency.lona/trading",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.lona%2Ftrading/versions/latest",
+  "official_source": "https://lona.agency",
+  "notes": "AI-powered trading strategy development: backtesting, market data, and portfolio analysis",
+  "latest": {
+    "snapshot_id": 339,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "ddeb03c90852b4f234fc243d7ea478bffaf4d5f02a1cec6392d557635c044c3b",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 597,
+    "error": null,
+    "blob": "blobs/ddeb03c90852b4f234fc243d7ea478bffaf4d5f02a1cec6392d557635c044c3b.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 65,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "ddeb03c90852b4f234fc243d7ea478bffaf4d5f02a1cec6392d557635c044c3b",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 597,
+      "error": null,
+      "blob": "blobs/ddeb03c90852b4f234fc243d7ea478bffaf4d5f02a1cec6392d557635c044c3b.txt"
+    },
+    {
+      "snapshot_id": 339,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "ddeb03c90852b4f234fc243d7ea478bffaf4d5f02a1cec6392d557635c044c3b",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 597,
+      "error": null,
+      "blob": "blobs/ddeb03c90852b4f234fc243d7ea478bffaf4d5f02a1cec6392d557635c044c3b.txt"
+    }
+  ],
+  "diffs": []
+}

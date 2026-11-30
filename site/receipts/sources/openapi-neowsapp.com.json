@@ -1,0 +1,44 @@
+{
+  "id": "openapi-neowsapp.com",
+  "title": "NeoWs - (Near Earth Object Web Service)",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/neowsapp.com/1.0/openapi.json",
+  "official_source": "http://www.neowsapp.com/api-docs",
+  "notes": "APIs.guru CC0 copy of neowsapp.com; categories=['open_data']; preferred=1.0",
+  "latest": {
+    "snapshot_id": 443,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "a91598b64d5816c5bf1f369d72779e89d18ddb6eabf0102e06f9a08a79706146",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 22363,
+    "error": null,
+    "blob": "blobs/a91598b64d5816c5bf1f369d72779e89d18ddb6eabf0102e06f9a08a79706146.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 256,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "a91598b64d5816c5bf1f369d72779e89d18ddb6eabf0102e06f9a08a79706146",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 22363,
+      "error": null,
+      "blob": "blobs/a91598b64d5816c5bf1f369d72779e89d18ddb6eabf0102e06f9a08a79706146.txt"
+    },
+    {
+      "snapshot_id": 443,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "a91598b64d5816c5bf1f369d72779e89d18ddb6eabf0102e06f9a08a79706146",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 22363,
+      "error": null,
+      "blob": "blobs/a91598b64d5816c5bf1f369d72779e89d18ddb6eabf0102e06f9a08a79706146.txt"
+    }
+  ],
+  "diffs": []
+}

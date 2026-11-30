@@ -1,0 +1,68 @@
+api.data.gov
+Skip to main content
+An official website of the United States government
+Here's how you know
+Here's how you know
+The .gov means it's official.
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+The site is secure.
+The
+https://
+ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+Menu
+Data
+Reports
+Open Government
+Contact
+api.data.gov
+api.data.gov
+api.data.gov is a free API management service for federal agencies that serves to fulfill GSA's obligations under the Open Government Data Act of 2018 by offering an API point of entry to share government data with the public. Our aim is to make it easier for government to release and manage APIs and to date is used by 25 agencies for over 450 APIs.
+More information for agencies
+Agencies That Use api.data.gov
+Department of Agriculture
+Department of Commerce
+Department of Education
+Department of Justice
+Department of Treasury
+Energy Information Administration
+Environmental Protection Agency
+Federal Communications Commission
+Federal Deposit Insurance Corporation
+Federal Election Commission
+Federal Trade Commission
+Food and Drug Administration
+General Services Administration
+Government Publishing Office
+Library of Congress
+National Aeronautics and Space Administration
+National Institutes of Health
+National Park Service
+National Renewable Energy Laboratory
+Smithsonian Institution
+U.S. Geological Survey
+Utilization Data
+Historical and live API analytics for both API keys and API queries are maintained at both the agency level and government-wide.
+Live Metrics
+Documentation
+Developer Manual:
+Additional documentation for API users.
+Agency Manual:
+Additional documentation for federal agency administrators with api.data.gov admin access.
+About
+Open Government
+Website Policies
+PERFORMANCE.GOV
+Twitter
+Github
+data.gov
+An official website of the GSA's
+Technology Transformation Services
+About GSA
+Accessibility support
+FOIA requests
+No FEAR Act data
+Office of the Inspector General
+Performance reports
+Privacy policy
+Looking for U.S. government information and services?
+Visit USA.gov

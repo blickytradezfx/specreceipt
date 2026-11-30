@@ -1,0 +1,44 @@
+{
+  "id": "openapi-parliament.uk-commonsvotes",
+  "title": "Commons Votes API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/parliament.uk/commonsvotes/v1/swagger.json",
+  "official_source": "https://commonsvotes-api.parliament.uk/swagger/docs/v1",
+  "notes": "APIs.guru parliament.uk:commonsvotes; categories=['open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 367,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "764733d85e1a91eec480e1bedf45981735c40a2e4b54ebec1692fb63bb5880b0",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 23815,
+    "error": null,
+    "blob": "blobs/764733d85e1a91eec480e1bedf45981735c40a2e4b54ebec1692fb63bb5880b0.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 103,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "764733d85e1a91eec480e1bedf45981735c40a2e4b54ebec1692fb63bb5880b0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 23815,
+      "error": null,
+      "blob": "blobs/764733d85e1a91eec480e1bedf45981735c40a2e4b54ebec1692fb63bb5880b0.txt"
+    },
+    {
+      "snapshot_id": 367,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "764733d85e1a91eec480e1bedf45981735c40a2e4b54ebec1692fb63bb5880b0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 23815,
+      "error": null,
+      "blob": "blobs/764733d85e1a91eec480e1bedf45981735c40a2e4b54ebec1692fb63bb5880b0.txt"
+    }
+  ],
+  "diffs": []
+}

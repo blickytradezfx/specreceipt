@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.easyvoice-tts",
+  "title": "EasyVoice text to speech",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.easyvoice%2Ftts/versions/latest",
+  "official_source": "https://easyvoice.ae/tts-mcp-server",
+  "notes": "Hosted text-to-speech MCP server: 66 voices in 9 languages, long-form narration, podcasts.",
+  "latest": {
+    "snapshot_id": 314,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "645a3d4f418cf3a9871398dd35b0ebcc45b4d4679a777351821e6c1dca37354a",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 806,
+    "error": null,
+    "blob": "blobs/645a3d4f418cf3a9871398dd35b0ebcc45b4d4679a777351821e6c1dca37354a.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 40,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "645a3d4f418cf3a9871398dd35b0ebcc45b4d4679a777351821e6c1dca37354a",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 806,
+      "error": null,
+      "blob": "blobs/645a3d4f418cf3a9871398dd35b0ebcc45b4d4679a777351821e6c1dca37354a.txt"
+    },
+    {
+      "snapshot_id": 314,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "645a3d4f418cf3a9871398dd35b0ebcc45b4d4679a777351821e6c1dca37354a",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 806,
+      "error": null,
+      "blob": "blobs/645a3d4f418cf3a9871398dd35b0ebcc45b4d4679a777351821e6c1dca37354a.txt"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gov-usaspending-docs",
+  "title": "USAspending.gov toptier agencies (JSON)",
+  "kind": "docs",
+  "url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+  "official_source": "https://api.usaspending.gov/docs/",
+  "notes": "Official OpenAPI docs path returned 404; this public JSON index is a living contract probe.",
+  "latest": {
+    "snapshot_id": 384,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "6879bcc97cc36cd4c2586f53c050b04a2224d4ab6fc9d0812ef756e9367de098",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 52983,
+    "error": null,
+    "blob": "blobs/6879bcc97cc36cd4c2586f53c050b04a2224d4ab6fc9d0812ef756e9367de098.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 5,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "not_found",
+      "http_status": 404,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 404 Not Found"
+    },
+    {
+      "snapshot_id": 204,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "6879bcc97cc36cd4c2586f53c050b04a2224d4ab6fc9d0812ef756e9367de098",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 52983,
+      "error": null,
+      "blob": "blobs/6879bcc97cc36cd4c2586f53c050b04a2224d4ab6fc9d0812ef756e9367de098.txt"
+    },
+    {
+      "snapshot_id": 384,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "6879bcc97cc36cd4c2586f53c050b04a2224d4ab6fc9d0812ef756e9367de098",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 52983,
+      "error": null,
+      "blob": "blobs/6879bcc97cc36cd4c2586f53c050b04a2224d4ab6fc9d0812ef756e9367de098.txt"
+    }
+  ],
+  "diffs": []
+}

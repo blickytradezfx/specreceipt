@@ -1,0 +1,70 @@
+{
+  "id": "civic-stpete-catalog",
+  "title": "San Francisco open-data catalog (Socrata)",
+  "kind": "docs",
+  "url": "https://data.sfgov.org/api/catalog/v1?limit=1",
+  "official_source": "https://data.sfgov.org/",
+  "notes": "opendata.stpete.org failed TLS (UNEXPECTED_EOF) on 2026-11-29; replaced with a working civic catalog probe.",
+  "latest": {
+    "snapshot_id": 391,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "d2deddbb17066624141589d42114c2699d645047a9d3f25703b930366edf9853",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "byte_count": 7859,
+    "error": null,
+    "blob": "blobs/d2deddbb17066624141589d42114c2699d645047a9d3f25703b930366edf9853.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 12,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "source_unreachable",
+      "http_status": null,
+      "content_type": null,
+      "byte_count": null,
+      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)"
+    },
+    {
+      "snapshot_id": 207,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "ed29e297408cd451f21cb689891bab0efcad6563d77f634d4eee83d14cb31c24",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 7858,
+      "error": null,
+      "blob": "blobs/ed29e297408cd451f21cb689891bab0efcad6563d77f634d4eee83d14cb31c24.txt"
+    },
+    {
+      "snapshot_id": 391,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "d2deddbb17066624141589d42114c2699d645047a9d3f25703b930366edf9853",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 7859,
+      "error": null,
+      "blob": "blobs/d2deddbb17066624141589d42114c2699d645047a9d3f25703b930366edf9853.txt"
+    }
+  ],
+  "diffs": [
+    {
+      "from_snapshot_id": 207,
+      "to_snapshot_id": 391,
+      "from_hash": "ed29e297408cd451f21cb689891bab0efcad6563d77f634d4eee83d14cb31c24",
+      "to_hash": "d2deddbb17066624141589d42114c2699d645047a9d3f25703b930366edf9853",
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "summary": {
+        "added_operations": [],
+        "removed_operations": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "line_count": 187
+      },
+      "path": "diffs/civic-stpete-catalog_ed29e297408c_d2deddbb1706.diff"
+    }
+  ]
+}

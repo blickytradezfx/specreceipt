@@ -1,0 +1,44 @@
+{
+  "id": "openapi-apis.guru",
+  "title": "APIs.guru",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/apis.guru/2.2.0/openapi.json",
+  "official_source": "https://api.apis.guru/v2/openapi.yaml",
+  "notes": "APIs.guru CC0 copy of apis.guru; categories=['open_data', 'developer_tools']; preferred=2.2.0",
+  "latest": {
+    "snapshot_id": 437,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "23a8f7c4e3084ec7f0a62ac9d08ecf9b5874a0dc0eb45b7064d2e689390fae1d",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 16679,
+    "error": null,
+    "blob": "blobs/23a8f7c4e3084ec7f0a62ac9d08ecf9b5874a0dc0eb45b7064d2e689390fae1d.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 250,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "23a8f7c4e3084ec7f0a62ac9d08ecf9b5874a0dc0eb45b7064d2e689390fae1d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 16679,
+      "error": null,
+      "blob": "blobs/23a8f7c4e3084ec7f0a62ac9d08ecf9b5874a0dc0eb45b7064d2e689390fae1d.txt"
+    },
+    {
+      "snapshot_id": 437,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "23a8f7c4e3084ec7f0a62ac9d08ecf9b5874a0dc0eb45b7064d2e689390fae1d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 16679,
+      "error": null,
+      "blob": "blobs/23a8f7c4e3084ec7f0a62ac9d08ecf9b5874a0dc0eb45b7064d2e689390fae1d.txt"
+    }
+  ],
+  "diffs": []
+}

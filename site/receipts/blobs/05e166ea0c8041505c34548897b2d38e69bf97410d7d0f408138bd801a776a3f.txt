@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-22T12:30:38.647647Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-22T12:30:38.647647Z",
+      "updatedAt": "2026-11-22T12:30:38.647647Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Track paid traffic and run campaigns, routing, postbacks and optimization rules in AdLab.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://adlab.ai/android-chrome-512x512.png"
+      },
+      {
+        "mimeType": "image/svg+xml",
+        "sizes": [
+          "any"
+        ],
+        "src": "https://adlab.ai/adlab-mark.svg"
+      }
+    ],
+    "name": "ai.adlab/adlab",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://api.adlab.ai/mcp"
+      }
+    ],
+    "title": "AdLab",
+    "version": "1.0.0",
+    "websiteUrl": "https://adlab.ai/ai-assistants"
+  }
+}

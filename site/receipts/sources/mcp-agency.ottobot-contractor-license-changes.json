@@ -1,0 +1,44 @@
+{
+  "id": "mcp-agency.ottobot-contractor-license-changes",
+  "title": "Contractor Licence Changes",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.ottobot%2Fcontractor-license-changes/versions/latest",
+  "official_source": "https://license-changes-mcp.ottobot2025.workers.dev/mcp",
+  "notes": "Did this contractor's licence change? Observed lapses and reinstatements, not a snapshot.",
+  "latest": {
+    "snapshot_id": 341,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "597d4fcc9a019fd2f7203acbbe9d78decdce820b5b37fd0c61efa3b474ca8678",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 731,
+    "error": null,
+    "blob": "blobs/597d4fcc9a019fd2f7203acbbe9d78decdce820b5b37fd0c61efa3b474ca8678.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 67,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "597d4fcc9a019fd2f7203acbbe9d78decdce820b5b37fd0c61efa3b474ca8678",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 731,
+      "error": null,
+      "blob": "blobs/597d4fcc9a019fd2f7203acbbe9d78decdce820b5b37fd0c61efa3b474ca8678.txt"
+    },
+    {
+      "snapshot_id": 341,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "597d4fcc9a019fd2f7203acbbe9d78decdce820b5b37fd0c61efa3b474ca8678",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 731,
+      "error": null,
+      "blob": "blobs/597d4fcc9a019fd2f7203acbbe9d78decdce820b5b37fd0c61efa3b474ca8678.txt"
+    }
+  ],
+  "diffs": []
+}

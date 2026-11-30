@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-08-25T11:16:56.879334Z",
+      "status": "active",
+      "statusChangedAt": "2026-08-25T11:16:56.879334Z",
+      "updatedAt": "2026-08-25T11:16:56.879334Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Manage your real-estate stock on Propick (Dubai): bulk listing sync, lookups and run reports.",
+    "name": "ae.propick/propick",
+    "remotes": [
+      {
+        "headers": [
+          {
+            "description": "Bearer <integration key> (ppk_live_...) issued in the Propick cabinet when creating an import channel",
+            "isRequired": true,
+            "isSecret": true,
+            "name": "Authorization"
+          }
+        ],
+        "type": "streamable-http",
+        "url": "https://propick.ae/mcp"
+      }
+    ],
+    "title": "Propick Integration MCP",
+    "version": "1.0.0",
+    "websiteUrl": "https://propick.ae"
+  }
+}

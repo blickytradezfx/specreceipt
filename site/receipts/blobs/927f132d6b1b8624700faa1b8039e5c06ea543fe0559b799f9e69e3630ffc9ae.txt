@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-07T08:44:40.122336Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-07T08:44:40.122336Z",
+      "updatedAt": "2026-10-07T08:44:40.122336Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "What to plant in Dubai, indoor plants, plant care in the heat, garden styles and Garden Care prices.",
+    "icons": [
+      {
+        "mimeType": "image/svg+xml",
+        "sizes": [
+          "any"
+        ],
+        "src": "https://plantguide.ae/brand/plantguide-mark.svg"
+      },
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://plantguide.ae/icons/icon-512.png"
+      }
+    ],
+    "name": "ae.plantguide/dubai-gardening",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://plantguide.ae/mcp"
+      }
+    ],
+    "title": "Plant Guide: Dubai gardening research",
+    "version": "1.1.0",
+    "websiteUrl": "https://plantguide.ae/agents"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-10T08:53:20.037278Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-10T08:53:20.037278Z",
+      "updatedAt": "2026-11-10T08:53:20.037278Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Find and book a location sound recordist / production sound mixer in Dubai and the UAE.",
+    "name": "ae.alexeysound/alexey-sound",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://alexeysound.ae/agent.php"
+      }
+    ],
+    "title": "Alexey Sound — sound recordist, Dubai",
+    "version": "1.0.0",
+    "websiteUrl": "https://alexeysound.ae"
+  }
+}

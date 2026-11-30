@@ -1,0 +1,44 @@
+{
+  "id": "mcp-africa.lomi-mcp",
+  "title": "lomi.",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/africa.lomi%2Fmcp/versions/latest",
+  "official_source": "https://mcp.lomi.africa/mcp",
+  "notes": "lomi. payments. https://mcp.lomi.africa/mcp and guest https://mcp.lomi.africa/mcp/guest",
+  "latest": {
+    "snapshot_id": 329,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "457ce089976d0c51c08511be87ac283b0ed093ac339b2da21b133792b9bdc4fd",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 633,
+    "error": null,
+    "blob": "blobs/457ce089976d0c51c08511be87ac283b0ed093ac339b2da21b133792b9bdc4fd.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 55,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "457ce089976d0c51c08511be87ac283b0ed093ac339b2da21b133792b9bdc4fd",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 633,
+      "error": null,
+      "blob": "blobs/457ce089976d0c51c08511be87ac283b0ed093ac339b2da21b133792b9bdc4fd.txt"
+    },
+    {
+      "snapshot_id": 329,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "457ce089976d0c51c08511be87ac283b0ed093ac339b2da21b133792b9bdc4fd",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 633,
+      "error": null,
+      "blob": "blobs/457ce089976d0c51c08511be87ac283b0ed093ac339b2da21b133792b9bdc4fd.txt"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "openapi-deutschebahn.com-fasta",
+  "title": "FaSta - Station Facilities Status",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/deutschebahn.com/fasta/2.1/swagger.json",
+  "official_source": "https://developer.deutschebahn.com/store/api-docs/DBOpenData/FaSta-Station_Facilities_Status/v2",
+  "notes": "APIs.guru deutschebahn.com:fasta; categories=['transport', 'open_data']; preferred=2.1",
+  "latest": {
+    "snapshot_id": 362,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "51e50e84f537f52fc384980d4cc50ee2e3d8600c00317745d387532e1afbbe87",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 9911,
+    "error": null,
+    "blob": "blobs/51e50e84f537f52fc384980d4cc50ee2e3d8600c00317745d387532e1afbbe87.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 98,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "51e50e84f537f52fc384980d4cc50ee2e3d8600c00317745d387532e1afbbe87",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 9911,
+      "error": null,
+      "blob": "blobs/51e50e84f537f52fc384980d4cc50ee2e3d8600c00317745d387532e1afbbe87.txt"
+    },
+    {
+      "snapshot_id": 362,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "51e50e84f537f52fc384980d4cc50ee2e3d8600c00317745d387532e1afbbe87",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 9911,
+      "error": null,
+      "blob": "blobs/51e50e84f537f52fc384980d4cc50ee2e3d8600c00317745d387532e1afbbe87.txt"
+    }
+  ],
+  "diffs": []
+}

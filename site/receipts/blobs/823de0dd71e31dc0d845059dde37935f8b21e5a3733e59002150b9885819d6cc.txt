@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-09-15T02:38:30.780577Z",
+      "status": "active",
+      "statusChangedAt": "2026-09-15T02:38:30.780577Z",
+      "updatedAt": "2026-09-15T02:38:30.780577Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Official statistics from 170+ publishers, resolved from natural language with provenance.",
+    "icons": [
+      {
+        "mimeType": "image/svg+xml",
+        "sizes": [
+          "any"
+        ],
+        "src": "https://aard.ai/aard_logo.svg"
+      },
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "2000x2000"
+        ],
+        "src": "https://aard.ai/aard_logo.png"
+      }
+    ],
+    "name": "ai.aard/aard",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://api.aard.ai/mcp"
+      }
+    ],
+    "title": "Aard",
+    "version": "0.1.0",
+    "websiteUrl": "https://aard.ai/mcp"
+  }
+}

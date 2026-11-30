@@ -1,0 +1,44 @@
+{
+  "id": "openapi-parliament.uk-treaties",
+  "title": "Treaties API",
+  "kind": "openapi",
+  "url": "https://treaties-api.parliament.uk/swagger/v1/swagger.json",
+  "official_source": "https://treaties-api.parliament.uk/swagger/v1/swagger.json",
+  "notes": "APIs.guru parliament.uk:treaties; categories=['open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 348,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "51f0cd8c48b2805e299c1d0e443cf6a503a66457871942a613659f3060e08c57",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "byte_count": 20745,
+    "error": null,
+    "blob": "blobs/51f0cd8c48b2805e299c1d0e443cf6a503a66457871942a613659f3060e08c57.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 79,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "51f0cd8c48b2805e299c1d0e443cf6a503a66457871942a613659f3060e08c57",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 20745,
+      "error": null,
+      "blob": "blobs/51f0cd8c48b2805e299c1d0e443cf6a503a66457871942a613659f3060e08c57.txt"
+    },
+    {
+      "snapshot_id": 348,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "51f0cd8c48b2805e299c1d0e443cf6a503a66457871942a613659f3060e08c57",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 20745,
+      "error": null,
+      "blob": "blobs/51f0cd8c48b2805e299c1d0e443cf6a503a66457871942a613659f3060e08c57.txt"
+    }
+  ],
+  "diffs": []
+}

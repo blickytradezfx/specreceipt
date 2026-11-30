@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.brainy-brainy-48",
+  "title": "ae.brainy/brainy-48",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.brainy%2Fbrainy-48/versions/latest",
+  "official_source": "https://48.brainy.ae/mcp",
+  "notes": "Automation catalogue and free 48-hour diagnosis for the UAE and Spain.",
+  "latest": {
+    "snapshot_id": 310,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "4493ccf7366e997e12374ad88f58a864d642e9c92794246a889a2f3c8331084c",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 734,
+    "error": null,
+    "blob": "blobs/4493ccf7366e997e12374ad88f58a864d642e9c92794246a889a2f3c8331084c.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 36,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "4493ccf7366e997e12374ad88f58a864d642e9c92794246a889a2f3c8331084c",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 734,
+      "error": null,
+      "blob": "blobs/4493ccf7366e997e12374ad88f58a864d642e9c92794246a889a2f3c8331084c.txt"
+    },
+    {
+      "snapshot_id": 310,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "4493ccf7366e997e12374ad88f58a864d642e9c92794246a889a2f3c8331084c",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 734,
+      "error": null,
+      "blob": "blobs/4493ccf7366e997e12374ad88f58a864d642e9c92794246a889a2f3c8331084c.txt"
+    }
+  ],
+  "diffs": []
+}

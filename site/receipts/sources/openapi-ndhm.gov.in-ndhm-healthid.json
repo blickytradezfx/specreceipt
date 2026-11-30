@@ -1,0 +1,44 @@
+{
+  "id": "openapi-ndhm.gov.in-ndhm-healthid",
+  "title": "Health ID Service",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/ndhm.gov.in/ndhm-healthid/1.0/openapi.json",
+  "official_source": "https://apisetu.gov.in/api_specification_v8/ndhm-healthid.yaml",
+  "notes": "APIs.guru CC0 copy of ndhm.gov.in:ndhm-healthid; categories=['open_data']; preferred=1.0",
+  "latest": {
+    "snapshot_id": 452,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "a6c7576bad202881edd576dabe01827be931b2753da7c687c3ed8c59e290898f",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 169848,
+    "error": null,
+    "blob": "blobs/a6c7576bad202881edd576dabe01827be931b2753da7c687c3ed8c59e290898f.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 265,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "a6c7576bad202881edd576dabe01827be931b2753da7c687c3ed8c59e290898f",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 169848,
+      "error": null,
+      "blob": "blobs/a6c7576bad202881edd576dabe01827be931b2753da7c687c3ed8c59e290898f.txt"
+    },
+    {
+      "snapshot_id": 452,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "a6c7576bad202881edd576dabe01827be931b2753da7c687c3ed8c59e290898f",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 169848,
+      "error": null,
+      "blob": "blobs/a6c7576bad202881edd576dabe01827be931b2753da7c687c3ed8c59e290898f.txt"
+    }
+  ],
+  "diffs": []
+}

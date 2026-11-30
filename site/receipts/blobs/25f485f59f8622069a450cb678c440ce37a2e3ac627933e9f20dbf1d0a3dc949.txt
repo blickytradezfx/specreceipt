@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-05T13:13:18.17912Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-05T13:13:18.17912Z",
+      "updatedAt": "2026-11-05T13:13:18.17912Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Your agency of AI agents in your AI app: what agents did, approvals, requests, jobs and reports.",
+    "name": "agency.extremely/agency",
+    "packages": [
+      {
+        "identifier": "@extremely-agency/mcp",
+        "registryType": "npm",
+        "transport": {
+          "type": "stdio"
+        },
+        "version": "0.1.1"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "subfolder": "packages/agency-mcp",
+      "url": "https://github.com/maxkxd/extremely-autonomous-agents"
+    },
+    "title": "EXTREMELY agency",
+    "version": "0.1.1",
+    "websiteUrl": "https://extremely.agency"
+  }
+}

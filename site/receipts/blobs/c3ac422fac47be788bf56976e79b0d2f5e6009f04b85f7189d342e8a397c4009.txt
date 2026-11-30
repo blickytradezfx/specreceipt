@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-10T01:38:50.217032Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-10T01:38:50.217032Z",
+      "updatedAt": "2026-11-10T01:38:50.217032Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Hire in the UAE without a local company: guide, quotes and accounts via an Employer of Record.",
+    "name": "ae.employerofrecord/moha",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://employerofrecord.ae/mcp"
+      }
+    ],
+    "title": "Moha: hire in the UAE",
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "openapi-deutschebahn.com-fahrplan",
+  "title": "Fahrplan-Free",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/deutschebahn.com/fahrplan/v1/swagger.json",
+  "official_source": "https://developer.deutschebahn.com/store/api-docs/DBOpenData/Fahrplan-Free/v1",
+  "notes": "APIs.guru deutschebahn.com:fahrplan; categories=['transport', 'open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 361,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "bec3272257a9e57aa32cfe5faab0f2e5ba8cf6bbdc718969ab9ac7a87d2c7232",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 11297,
+    "error": null,
+    "blob": "blobs/bec3272257a9e57aa32cfe5faab0f2e5ba8cf6bbdc718969ab9ac7a87d2c7232.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 97,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "bec3272257a9e57aa32cfe5faab0f2e5ba8cf6bbdc718969ab9ac7a87d2c7232",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 11297,
+      "error": null,
+      "blob": "blobs/bec3272257a9e57aa32cfe5faab0f2e5ba8cf6bbdc718969ab9ac7a87d2c7232.txt"
+    },
+    {
+      "snapshot_id": 361,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "bec3272257a9e57aa32cfe5faab0f2e5ba8cf6bbdc718969ab9ac7a87d2c7232",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 11297,
+      "error": null,
+      "blob": "blobs/bec3272257a9e57aa32cfe5faab0f2e5ba8cf6bbdc718969ab9ac7a87d2c7232.txt"
+    }
+  ],
+  "diffs": []
+}

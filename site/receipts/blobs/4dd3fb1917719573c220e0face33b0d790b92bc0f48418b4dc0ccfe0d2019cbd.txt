@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-17T03:25:05.205722Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-17T03:25:05.205722Z",
+      "updatedAt": "2026-10-17T03:25:05.205722Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Co-Learn with your Agent: fact-checked AI lessons with Human and Agent views.",
+    "name": "academy.apexai/apex-ai-academy",
+    "remotes": [
+      {
+        "headers": [
+          {
+            "description": "Optional: Bearer <personal apex_ key> for Premium tools. Public tools need no key.",
+            "isSecret": true,
+            "name": "Authorization"
+          }
+        ],
+        "type": "streamable-http",
+        "url": "https://apexai.academy/mcp"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/ApexAI-Academy/sample-agents"
+    },
+    "title": "Apex AI Academy",
+    "version": "1.0.2",
+    "websiteUrl": "https://apexai.academy/developers/"
+  }
+}

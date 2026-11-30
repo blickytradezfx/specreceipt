@@ -1,0 +1,44 @@
+{
+  "id": "openapi-ndhm.gov.in-ndhm-cm",
+  "title": "Health Data Consent Manager",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/ndhm.gov.in/ndhm-cm/0.5/openapi.json",
+  "official_source": "https://apisetu.gov.in/api_specification_v8/ndhm-cm.yaml",
+  "notes": "APIs.guru CC0 copy of ndhm.gov.in:ndhm-cm; categories=['open_data']; preferred=0.5",
+  "latest": {
+    "snapshot_id": 450,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "328ca383752231d28ce99d6a321c3f8c6a0bb8773a69c4a50f44df26812fbba4",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 96779,
+    "error": null,
+    "blob": "blobs/328ca383752231d28ce99d6a321c3f8c6a0bb8773a69c4a50f44df26812fbba4.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 263,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "328ca383752231d28ce99d6a321c3f8c6a0bb8773a69c4a50f44df26812fbba4",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 96779,
+      "error": null,
+      "blob": "blobs/328ca383752231d28ce99d6a321c3f8c6a0bb8773a69c4a50f44df26812fbba4.txt"
+    },
+    {
+      "snapshot_id": 450,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "328ca383752231d28ce99d6a321c3f8c6a0bb8773a69c4a50f44df26812fbba4",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 96779,
+      "error": null,
+      "blob": "blobs/328ca383752231d28ce99d6a321c3f8c6a0bb8773a69c4a50f44df26812fbba4.txt"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,185 @@
+--- civic-nola-catalog@2026-11-29T19:46:43Z
++++ civic-nola-catalog@2026-11-30T09:30:29Z
+@@ -32,14 +32,33 @@
+           }
+         ],
+         "domain_tags": [
++          "burglary",
++          "public safety",
++          "prowler",
++          "property",
++          "prisoner",
++          "police",
+           "officer",
+-          "police",
+-          "prisoner",
+-          "property",
+-          "prowler",
+-          "public safety",
++          "motor",
++          "marijuana",
++          "illegal",
++          "harassment",
++          "handcuff",
++          "gun",
++          "fraud",
++          "drugs",
++          "dpd",
++          "disturbance",
++          "criminal",
++          "crime",
++          "bruise",
++          "assault",
++          "arrest",
+           "alcohol",
+           "aggression",
++          "active calls",
++          "accident",
++          "abrasion",
+           "racing",
+           "resistance",
+           "robbery",
+@@ -48,26 +67,7 @@
+           "street",
+           "theft",
+           "violence",
+-          "warrant",
+-          "disturbance",
+-          "criminal",
+-          "handcuff",
+-          "active calls",
+-          "accident",
+-          "abrasion",
+-          "dpd",
+-          "drugs",
+-          "fraud",
+-          "gun",
+-          "crime",
+-          "burglary",
+-          "bruise",
+-          "assault",
+-          "arrest",
+-          "harassment",
+-          "illegal",
+-          "marijuana",
+-          "motor"
++          "warrant"
+         ],
+         "tags": []
+       },
+@@ -93,6 +93,7 @@
+         "backend": "nbe",
+         "blob_mime_type": null,
+         "columns_datatype": [
++          "Text",
+           "Calendar date",
+           "Text",
+           "Text",
+@@ -104,10 +105,10 @@
+           "Text",
+           "Calendar date",
+           "Text",
+-          "Text",
+           "Text"
+         ],
+         "columns_description": [
++          "Status of the call as it relates to the responding officers",
+           "Call Date",
+           "Master incident number as it relates to the call (different from incident as it relates to an offense)",
+           "Smallest police geography which makes up all other police geographic areas (Beats, Sectors, Divisions)",
+@@ -119,10 +120,10 @@
+           "Responding officers element (unit) number",
+           "Date and Time of the call",
+           "Calls are broken down to priority type 1-4,…. 1 being most urgent",
+-          "Status of the call as it relates to the responding officers",
+           "The Largest of the police geographic areas ( 7 patrol divisions)"
+         ],
+         "columns_field_name": [
++          "status",
+           "date",
+           "incident_number",
+           "reporting_area",
+@@ -134,11 +135,14 @@
+           "unit_number",
+           "date_time",
+           "priority",
+-          "status",
+           "division"
+         ],
+         "columns_format": [
+           {
++            "align": "left",
++            "displayStyle": "plain"
++          },
++          {
+             "view": "date"
+           },
+           {
+@@ -180,13 +184,10 @@
+           {
+             "align": "left",
+             "displayStyle": "plain"
+-          },
+-          {
+-            "align": "left",
+-            "displayStyle": "plain"
+           }
+         ],
+         "columns_name": [
++          "Status",
+           "Date",
+           "Incident Number",
+           "Reporting Area",
+@@ -198,14 +199,13 @@
+           "Unit Num",
+           "Date_Time",
+           "Priority",
+-          "Status",
+           "Division"
+         ],
+         "contact_email": null,
+         "createdAt": "2013-10-08T16:07:58.000Z",
+-        "data_updated_at": "2026-11-29T19:46:06.000Z",
++        "data_updated_at": "2026-11-30T09:32:02.000Z",
+         "description": "<b><p>Due to technical issues the Active Calls dataset may experience intermittent delays in automated data refreshing.</b></p>\n<b>Staff is actively monitoring the situation.</b>\n\n<p>The calls listed here are only those where the element assigned to the call has arrived and is currently working the call.   It does not include any calls for service, whether currently being worked or not, that are not releasable due to privacy laws. </p>",
+-        "download_count": 6568320,
++        "download_count": 6568388,
+         "hide_from_data_json": false,
+         "id": "9fxf-t2tr",
+         "lens_display_type": "table",
+@@ -214,26 +214,26 @@
+         "metadata_updated_at": "2023-07-07T15:17:44.000Z",
+         "name": "Dallas Police Active Calls",
+         "page_views": {
+-          "page_views_last_month": 67686,
+-          "page_views_last_month_log": 16.046591155203973,
+-          "page_views_last_week": 14620,
+-          "page_views_last_week_log": 13.8357543670165,
+-          "page_views_total": 10506413,
+-          "page_views_total_log": 23.32476700361493
++          "page_views_last_month": 68074,
++          "page_views_last_month_log": 16.05483745681852,
++          "page_views_last_week": 15196,
++          "page_views_last_week_log": 13.891498932672748,
++          "page_views_total": 10508099,
++          "page_views_total_log": 23.324998499222595
+         },
+         "parent_fxf": [],
+         "provenance": "official",
+         "publication_date": "2020-05-14T21:33:38.000Z",
+         "resource_name": null,
+         "type": "dataset",
+-        "updatedAt": "2026-11-29T19:46:06.000Z"
++        "updatedAt": "2026-11-30T09:32:02.000Z"
+       }
+     }
+   ],
+   "timings": {
+     "searchMillis": [
+-      5,
+-      11
++      4,
++      12
+     ],
+     "serviceMillis": 36
+   },

@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-07-10T04:58:06.628668Z",
+      "status": "active",
+      "statusChangedAt": "2026-07-10T04:58:06.628668Z",
+      "updatedAt": "2026-07-10T04:58:06.628668Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Resolve .hood names on Robinhood Chain — forward/reverse, text records, availability & pricing.",
+    "name": "ag.hood/name-service",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://www.hood.ag/api/mcp"
+      }
+    ],
+    "title": "hood. — .hood name service",
+    "version": "0.1.0",
+    "websiteUrl": "https://www.hood.ag/docs"
+  }
+}

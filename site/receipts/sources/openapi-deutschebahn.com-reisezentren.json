@@ -1,0 +1,44 @@
+{
+  "id": "openapi-deutschebahn.com-reisezentren",
+  "title": "Reisezentren-API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/deutschebahn.com/reisezentren/v1/openapi.json",
+  "official_source": "https://developer.deutschebahn.com/store/api-docs/DBOpenData/Reisezentren/v1",
+  "notes": "APIs.guru deutschebahn.com:reisezentren; categories=['transport', 'open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 364,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "28d5f7c5d915659cea58e3c46f431b1afa974780d1319857a919bd10548bea2f",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 8854,
+    "error": null,
+    "blob": "blobs/28d5f7c5d915659cea58e3c46f431b1afa974780d1319857a919bd10548bea2f.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 100,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "28d5f7c5d915659cea58e3c46f431b1afa974780d1319857a919bd10548bea2f",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 8854,
+      "error": null,
+      "blob": "blobs/28d5f7c5d915659cea58e3c46f431b1afa974780d1319857a919bd10548bea2f.txt"
+    },
+    {
+      "snapshot_id": 364,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "28d5f7c5d915659cea58e3c46f431b1afa974780d1319857a919bd10548bea2f",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 8854,
+      "error": null,
+      "blob": "blobs/28d5f7c5d915659cea58e3c46f431b1afa974780d1319857a919bd10548bea2f.txt"
+    }
+  ],
+  "diffs": []
+}

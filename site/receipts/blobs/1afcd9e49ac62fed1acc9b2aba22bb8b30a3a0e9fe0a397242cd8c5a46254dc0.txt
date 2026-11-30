@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-03T20:02:27.17354Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-03T20:02:27.17354Z",
+      "updatedAt": "2026-11-03T20:02:27.17354Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "AI agent that runs Meta Ads and Google Ads for Shopify stores, with store revenue next to ad spend.",
+    "name": "ai.adrails/adrails",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://adrails.ai/api/mcp"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/devthomy/adrails-mcp"
+    },
+    "title": "Adrails",
+    "version": "1.0.4",
+    "websiteUrl": "https://adrails.ai/mcp"
+  }
+}

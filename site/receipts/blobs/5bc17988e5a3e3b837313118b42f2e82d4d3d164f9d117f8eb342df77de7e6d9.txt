@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-09-19T12:13:27.871767Z",
+      "status": "active",
+      "statusChangedAt": "2026-09-19T12:13:27.871767Z",
+      "updatedAt": "2026-09-19T12:13:27.871767Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Launch and manage Meta and Google Ads from your AI assistant. You approve every change first.",
+    "name": "ai.adsap/adsap",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.adsap.ai/mcp"
+      }
+    ],
+    "title": "Adsap",
+    "version": "0.73.0",
+    "websiteUrl": "https://adsap.ai"
+  }
+}

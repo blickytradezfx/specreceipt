@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.mrk-dubai-property",
+  "title": "MRK Dubai Property",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.mrk%2Fdubai-property/versions/latest",
+  "official_source": "https://mrk.ae",
+  "notes": "Dubai real estate data: 2,400+ projects, developers, communities, purchase costs and Golden Visa.",
+  "latest": {
+    "snapshot_id": 320,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "bf481125ef8eaa05ae60b74caba61a1c7ad6622b4f466ebf6a50e479cbc59579",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 615,
+    "error": null,
+    "blob": "blobs/bf481125ef8eaa05ae60b74caba61a1c7ad6622b4f466ebf6a50e479cbc59579.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 46,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "bf481125ef8eaa05ae60b74caba61a1c7ad6622b4f466ebf6a50e479cbc59579",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 615,
+      "error": null,
+      "blob": "blobs/bf481125ef8eaa05ae60b74caba61a1c7ad6622b4f466ebf6a50e479cbc59579.txt"
+    },
+    {
+      "snapshot_id": 320,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "bf481125ef8eaa05ae60b74caba61a1c7ad6622b4f466ebf6a50e479cbc59579",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 615,
+      "error": null,
+      "blob": "blobs/bf481125ef8eaa05ae60b74caba61a1c7ad6622b4f466ebf6a50e479cbc59579.txt"
+    }
+  ],
+  "diffs": []
+}

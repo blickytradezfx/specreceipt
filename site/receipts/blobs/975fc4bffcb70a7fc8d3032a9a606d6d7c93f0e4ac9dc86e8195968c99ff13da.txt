@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-21T10:30:19.62174Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-21T10:30:19.62174Z",
+      "updatedAt": "2026-10-21T10:30:19.62174Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Turn a website into a short 9:16 video ad: script, cast, voice, shots, music. Asks before spending.",
+    "name": "ai.adkix/adkix",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://adkix.ai/api/mcp"
+      }
+    ],
+    "title": "adkix",
+    "version": "1.0.0",
+    "websiteUrl": "https://adkix.ai/developers"
+  }
+}

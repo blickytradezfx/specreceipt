@@ -1,0 +1,44 @@
+{
+  "id": "mcp-agency.ottobot-business-contact-finder",
+  "title": "Business Contact Finder",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.ottobot%2Fbusiness-contact-finder/versions/latest",
+  "official_source": "https://business-contact-finder-mcp.ottobot2025.workers.dev/mcp",
+  "notes": "Check how to contact a business website, and whether that contact path actually works.",
+  "latest": {
+    "snapshot_id": 340,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "59657d6a740b3e7fa9557e191b478e35066b3ba883f4bab2f022f9c4f26e3745",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 730,
+    "error": null,
+    "blob": "blobs/59657d6a740b3e7fa9557e191b478e35066b3ba883f4bab2f022f9c4f26e3745.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 66,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "59657d6a740b3e7fa9557e191b478e35066b3ba883f4bab2f022f9c4f26e3745",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 730,
+      "error": null,
+      "blob": "blobs/59657d6a740b3e7fa9557e191b478e35066b3ba883f4bab2f022f9c4f26e3745.txt"
+    },
+    {
+      "snapshot_id": 340,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "59657d6a740b3e7fa9557e191b478e35066b3ba883f4bab2f022f9c4f26e3745",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 730,
+      "error": null,
+      "blob": "blobs/59657d6a740b3e7fa9557e191b478e35066b3ba883f4bab2f022f9c4f26e3745.txt"
+    }
+  ],
+  "diffs": []
+}

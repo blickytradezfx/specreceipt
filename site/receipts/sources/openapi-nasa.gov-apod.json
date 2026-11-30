@@ -1,0 +1,44 @@
+{
+  "id": "openapi-nasa.gov-apod",
+  "title": "APOD",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/nasa.gov/apod/1.0.0/openapi.json",
+  "official_source": "https://raw.githubusercontent.com/nasa/api-docs/gh-pages/assets/json/APOD",
+  "notes": "APIs.guru CC0 copy of nasa.gov:apod; categories=['media', 'open_data']; preferred=1.0.0",
+  "latest": {
+    "snapshot_id": 465,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "e082b43d8945db2345b088be41be4982f67fd116e129e7e194f156a4b4143028",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 2925,
+    "error": null,
+    "blob": "blobs/e082b43d8945db2345b088be41be4982f67fd116e129e7e194f156a4b4143028.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 278,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "e082b43d8945db2345b088be41be4982f67fd116e129e7e194f156a4b4143028",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 2925,
+      "error": null,
+      "blob": "blobs/e082b43d8945db2345b088be41be4982f67fd116e129e7e194f156a4b4143028.txt"
+    },
+    {
+      "snapshot_id": 465,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "e082b43d8945db2345b088be41be4982f67fd116e129e7e194f156a4b4143028",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 2925,
+      "error": null,
+      "blob": "blobs/e082b43d8945db2345b088be41be4982f67fd116e129e7e194f156a4b4143028.txt"
+    }
+  ],
+  "diffs": []
+}

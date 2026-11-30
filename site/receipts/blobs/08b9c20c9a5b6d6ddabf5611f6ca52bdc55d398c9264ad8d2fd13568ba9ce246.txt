@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-05T09:31:32.655518Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-05T09:31:32.655518Z",
+      "updatedAt": "2026-10-05T09:31:32.655518Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Build and edit WordPress websites for local service businesses and run Lead Gen demo-site batches.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "256x256"
+        ],
+        "src": "https://www.1clickwebsite.ai/app-icon.png"
+      }
+    ],
+    "name": "ai.1clickwebsite/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://www.1clickwebsite.ai/api/mcp"
+      }
+    ],
+    "title": "1ClickWebsite",
+    "version": "1.0.0",
+    "websiteUrl": "https://www.1clickwebsite.ai/docs/mcp"
+  }
+}

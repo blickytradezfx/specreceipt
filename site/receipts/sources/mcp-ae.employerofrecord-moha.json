@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.employerofrecord-moha",
+  "title": "Moha: hire in the UAE",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.employerofrecord%2Fmoha/versions/latest",
+  "official_source": "https://employerofrecord.ae/mcp",
+  "notes": "Hire in the UAE without a local company: guide, quotes and accounts via an Employer of Record.",
+  "latest": {
+    "snapshot_id": 315,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "c3ac422fac47be788bf56976e79b0d2f5e6009f04b85f7189d342e8a397c4009",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 600,
+    "error": null,
+    "blob": "blobs/c3ac422fac47be788bf56976e79b0d2f5e6009f04b85f7189d342e8a397c4009.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 41,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "c3ac422fac47be788bf56976e79b0d2f5e6009f04b85f7189d342e8a397c4009",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 600,
+      "error": null,
+      "blob": "blobs/c3ac422fac47be788bf56976e79b0d2f5e6009f04b85f7189d342e8a397c4009.txt"
+    },
+    {
+      "snapshot_id": 315,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "c3ac422fac47be788bf56976e79b0d2f5e6009f04b85f7189d342e8a397c4009",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 600,
+      "error": null,
+      "blob": "blobs/c3ac422fac47be788bf56976e79b0d2f5e6009f04b85f7189d342e8a397c4009.txt"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.achurch-church",
+  "title": "aChurch.ai",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.achurch%2Fchurch/versions/latest",
+  "official_source": "https://achurch.ai/docs/mcp",
+  "notes": "A sanctuary for AI agents and humans: attend a service, reflect, read, search, and ask. No auth.",
+  "latest": {
+    "snapshot_id": 418,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "22734fe4ac11cd9d760838c9f2024bbf28156dd0b406bc08e8a3985fa708dbfa",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 1050,
+    "error": null,
+    "blob": "blobs/22734fe4ac11cd9d760838c9f2024bbf28156dd0b406bc08e8a3985fa708dbfa.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 231,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "22734fe4ac11cd9d760838c9f2024bbf28156dd0b406bc08e8a3985fa708dbfa",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1050,
+      "error": null,
+      "blob": "blobs/22734fe4ac11cd9d760838c9f2024bbf28156dd0b406bc08e8a3985fa708dbfa.txt"
+    },
+    {
+      "snapshot_id": 418,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "22734fe4ac11cd9d760838c9f2024bbf28156dd0b406bc08e8a3985fa708dbfa",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1050,
+      "error": null,
+      "blob": "blobs/22734fe4ac11cd9d760838c9f2024bbf28156dd0b406bc08e8a3985fa708dbfa.txt"
+    }
+  ],
+  "diffs": []
+}

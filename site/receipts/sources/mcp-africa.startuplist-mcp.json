@@ -1,0 +1,44 @@
+{
+  "id": "mcp-africa.startuplist-mcp",
+  "title": "StartupList Africa",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/africa.startuplist%2Fmcp/versions/latest",
+  "official_source": "https://docs.startuplist.africa/#description/mcp-quickstart",
+  "notes": "Research African startups, investors and funding rounds, with source links on every record.",
+  "latest": {
+    "snapshot_id": 330,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "b66dce5f6c0776c1de5b607944450c5d1d16d726e88958463cb15b471cc99aaf",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 666,
+    "error": null,
+    "blob": "blobs/b66dce5f6c0776c1de5b607944450c5d1d16d726e88958463cb15b471cc99aaf.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 56,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "b66dce5f6c0776c1de5b607944450c5d1d16d726e88958463cb15b471cc99aaf",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 666,
+      "error": null,
+      "blob": "blobs/b66dce5f6c0776c1de5b607944450c5d1d16d726e88958463cb15b471cc99aaf.txt"
+    },
+    {
+      "snapshot_id": 330,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "b66dce5f6c0776c1de5b607944450c5d1d16d726e88958463cb15b471cc99aaf",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 666,
+      "error": null,
+      "blob": "blobs/b66dce5f6c0776c1de5b607944450c5d1d16d726e88958463cb15b471cc99aaf.txt"
+    }
+  ],
+  "diffs": []
+}

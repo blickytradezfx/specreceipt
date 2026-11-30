@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.admux-admux",
+  "title": "Admux",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.admux%2Fadmux/versions/latest",
+  "official_source": "https://admux.ai/developers/mcp",
+  "notes": "Buy ChatGPT, Google AI Mode and Gravity ads from one prepaid balance, with scoped keys.",
+  "latest": {
+    "snapshot_id": 428,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "02d856344aa5f92fb047d05d3254df2a7cc0884ed821e99439f85a80308dead5",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 1038,
+    "error": null,
+    "blob": "blobs/02d856344aa5f92fb047d05d3254df2a7cc0884ed821e99439f85a80308dead5.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 241,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "02d856344aa5f92fb047d05d3254df2a7cc0884ed821e99439f85a80308dead5",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1038,
+      "error": null,
+      "blob": "blobs/02d856344aa5f92fb047d05d3254df2a7cc0884ed821e99439f85a80308dead5.txt"
+    },
+    {
+      "snapshot_id": 428,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "02d856344aa5f92fb047d05d3254df2a7cc0884ed821e99439f85a80308dead5",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1038,
+      "error": null,
+      "blob": "blobs/02d856344aa5f92fb047d05d3254df2a7cc0884ed821e99439f85a80308dead5.txt"
+    }
+  ],
+  "diffs": []
+}

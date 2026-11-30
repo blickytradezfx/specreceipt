@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-25T09:14:55.694788Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-25T09:14:55.694788Z",
+      "updatedAt": "2026-11-25T09:14:55.694788Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Read-only UAE Corporate Tax, VAT and e-invoicing calculators with official legal citations.",
+    "name": "ae.brainy.tax/uae-tax-rules",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://tax.brainy.ae/mcp"
+      }
+    ],
+    "title": "Brainy Tax — UAE Tax Rules & Deadlines",
+    "version": "0.1.0",
+    "websiteUrl": "https://tax.brainy.ae"
+  }
+}

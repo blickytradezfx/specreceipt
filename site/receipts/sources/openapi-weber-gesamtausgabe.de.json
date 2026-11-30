@@ -1,0 +1,22 @@
+{
+  "id": "openapi-weber-gesamtausgabe.de",
+  "title": "WeGA API",
+  "kind": "openapi",
+  "url": "https://weber-gesamtausgabe.de/api/v1/swagger.json",
+  "official_source": "https://weber-gesamtausgabe.de/api/v1/swagger.json",
+  "notes": "APIs.guru weber-gesamtausgabe.de; categories=['open_data']; preferred=1.0.0",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 92,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "skipped",
+      "http_status": null,
+      "content_type": null,
+      "byte_count": null,
+      "error": "robots.txt disallows this URL for our user-agent"
+    }
+  ],
+  "diffs": []
+}

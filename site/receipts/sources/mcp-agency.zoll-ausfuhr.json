@@ -1,0 +1,44 @@
+{
+  "id": "mcp-agency.zoll-ausfuhr",
+  "title": "zoll.agency",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.zoll%2Fausfuhr/versions/latest",
+  "official_source": "https://zoll.agency/werkzeuge",
+  "notes": "Regeln und Suchen zur Ausfuhr aus der EU: Kumulierung, Pr\u00e4ferenznachweis, Incoterms, Warennummer",
+  "latest": {
+    "snapshot_id": 400,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "bc099887bc4c7b40c8a99fd1383b20dce3796d40fee3d388f23ef705e6d4dea8",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 625,
+    "error": null,
+    "blob": "blobs/bc099887bc4c7b40c8a99fd1383b20dce3796d40fee3d388f23ef705e6d4dea8.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 213,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "bc099887bc4c7b40c8a99fd1383b20dce3796d40fee3d388f23ef705e6d4dea8",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 625,
+      "error": null,
+      "blob": "blobs/bc099887bc4c7b40c8a99fd1383b20dce3796d40fee3d388f23ef705e6d4dea8.txt"
+    },
+    {
+      "snapshot_id": 400,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "bc099887bc4c7b40c8a99fd1383b20dce3796d40fee3d388f23ef705e6d4dea8",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 625,
+      "error": null,
+      "blob": "blobs/bc099887bc4c7b40c8a99fd1383b20dce3796d40fee3d388f23ef705e6d4dea8.txt"
+    }
+  ],
+  "diffs": []
+}

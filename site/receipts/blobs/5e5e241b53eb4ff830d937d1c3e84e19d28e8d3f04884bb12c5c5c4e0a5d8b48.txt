@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-18T08:38:22.385581Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-18T08:38:22.385581Z",
+      "updatedAt": "2026-11-18T08:38:22.385581Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Unofficial GTA 6 guide: sourced facts on characters, places, vehicles and release times.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://tipline.brainy.ae/static/icons/icon-512.png"
+      },
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "192x192"
+        ],
+        "src": "https://tipline.brainy.ae/static/icons/icon-192.png"
+      }
+    ],
+    "name": "ae.brainy.tipline/gta6",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://tipline.brainy.ae/mcp"
+      }
+    ],
+    "title": "Tipline: unofficial GTA 6 guide",
+    "version": "1.0.1",
+    "websiteUrl": "https://tipline.brainy.ae/developers/"
+  }
+}

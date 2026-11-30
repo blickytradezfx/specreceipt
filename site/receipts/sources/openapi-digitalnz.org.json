@@ -1,0 +1,44 @@
+{
+  "id": "openapi-digitalnz.org",
+  "title": "DigitalNZ API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/digitalnz.org/3/openapi.json",
+  "official_source": "https://api.swaggerhub.com/apis/DigitalNZ/Records/3",
+  "notes": "APIs.guru digitalnz.org; categories=['open_data']; preferred=3",
+  "latest": {
+    "snapshot_id": 370,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "9cdf46ecbfa0ed72788796b5dae04393e091e1c37593f90280eff52d00d850d3",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 40805,
+    "error": null,
+    "blob": "blobs/9cdf46ecbfa0ed72788796b5dae04393e091e1c37593f90280eff52d00d850d3.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 106,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "9cdf46ecbfa0ed72788796b5dae04393e091e1c37593f90280eff52d00d850d3",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 40805,
+      "error": null,
+      "blob": "blobs/9cdf46ecbfa0ed72788796b5dae04393e091e1c37593f90280eff52d00d850d3.txt"
+    },
+    {
+      "snapshot_id": 370,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "9cdf46ecbfa0ed72788796b5dae04393e091e1c37593f90280eff52d00d850d3",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 40805,
+      "error": null,
+      "blob": "blobs/9cdf46ecbfa0ed72788796b5dae04393e091e1c37593f90280eff52d00d850d3.txt"
+    }
+  ],
+  "diffs": []
+}

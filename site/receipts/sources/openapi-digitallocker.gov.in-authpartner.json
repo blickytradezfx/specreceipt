@@ -1,0 +1,54 @@
+{
+  "id": "openapi-digitallocker.gov.in-authpartner",
+  "title": "Authorized Partner API Specification",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/digitallocker.gov.in/authpartner/1.0.0/openapi.json",
+  "official_source": "https://apisetu.gov.in/api_specification_v8/authpartner.yaml",
+  "notes": "APIs.guru CC0 copy of digitallocker.gov.in:authpartner; categories=['open_data']; preferred=1.0.0",
+  "latest": {
+    "snapshot_id": 448,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "5f924e4a96633b15ff97c69e4ba2acc5d5ba3e72adc14d991e7d45a357d38610",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 147834,
+    "error": null,
+    "blob": "blobs/5f924e4a96633b15ff97c69e4ba2acc5d5ba3e72adc14d991e7d45a357d38610.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 131,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "not_found",
+      "http_status": 404,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 404 Not Found"
+    },
+    {
+      "snapshot_id": 261,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "5f924e4a96633b15ff97c69e4ba2acc5d5ba3e72adc14d991e7d45a357d38610",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 147834,
+      "error": null,
+      "blob": "blobs/5f924e4a96633b15ff97c69e4ba2acc5d5ba3e72adc14d991e7d45a357d38610.txt"
+    },
+    {
+      "snapshot_id": 448,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "5f924e4a96633b15ff97c69e4ba2acc5d5ba3e72adc14d991e7d45a357d38610",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 147834,
+      "error": null,
+      "blob": "blobs/5f924e4a96633b15ff97c69e4ba2acc5d5ba3e72adc14d991e7d45a357d38610.txt"
+    }
+  ],
+  "diffs": []
+}

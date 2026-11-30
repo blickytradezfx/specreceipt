@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-09T21:06:19.122059Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-09T21:06:19.122059Z",
+      "updatedAt": "2026-10-09T21:06:19.122059Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Find aviation events: airshows, fly-ins, workshops and club meets. Public and read-only.",
+    "name": "aero.events/events",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://events.aero/mcp/events"
+      }
+    ],
+    "title": "Events.Aero",
+    "version": "1.0.0",
+    "websiteUrl": "https://events.aero"
+  }
+}

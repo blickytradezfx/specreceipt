@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-14T06:19:45.171442Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-14T06:19:45.171442Z",
+      "updatedAt": "2026-11-14T06:19:45.171442Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Research African startups, investors and funding rounds, with source links on every record.",
+    "name": "africa.startuplist/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.startuplist.africa"
+      }
+    ],
+    "title": "StartupList Africa",
+    "version": "1.0.0",
+    "websiteUrl": "https://docs.startuplist.africa/#description/mcp-quickstart"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-09-07T23:30:00.319394Z",
+      "status": "active",
+      "statusChangedAt": "2026-09-07T23:30:00.319394Z",
+      "updatedAt": "2026-09-07T23:30:00.319394Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Did this contractor's licence change? Observed lapses and reinstatements, not a snapshot.",
+    "name": "agency.ottobot/contractor-license-changes",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://license-changes-mcp.ottobot2025.workers.dev/mcp"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/modelcontextprotocol/registry"
+    },
+    "title": "Contractor Licence Changes",
+    "version": "0.1.3"
+  }
+}

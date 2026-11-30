@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-12T12:19:25.872161Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-12T12:19:25.872161Z",
+      "updatedAt": "2026-11-12T12:19:25.872161Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Build a Shopify-backed Framer store: sync products, theme, cart, checkout, publish and verify.",
+    "name": "ae.framerfy/store-builder",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.framerfy.ae/mcp"
+      }
+    ],
+    "title": "Framerfy",
+    "version": "1.0.0",
+    "websiteUrl": "https://docs.framerfy.ae/ai-builder"
+  }
+}

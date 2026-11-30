@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.1325-mcp",
+  "title": "1325.AI",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.1325%2Fmcp/versions/latest",
+  "official_source": "https://1325.ai",
+  "notes": "Verified directory of 44,000+ Black-owned U.S. businesses. Search, maps, loyalty rewards.",
+  "latest": {
+    "snapshot_id": 402,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "68ee8d65e31061f513cc93e8201a3868c1fcd4c7ac6a04f2dc9b3fd03111c0b6",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 1104,
+    "error": null,
+    "blob": "blobs/68ee8d65e31061f513cc93e8201a3868c1fcd4c7ac6a04f2dc9b3fd03111c0b6.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 215,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "68ee8d65e31061f513cc93e8201a3868c1fcd4c7ac6a04f2dc9b3fd03111c0b6",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1104,
+      "error": null,
+      "blob": "blobs/68ee8d65e31061f513cc93e8201a3868c1fcd4c7ac6a04f2dc9b3fd03111c0b6.txt"
+    },
+    {
+      "snapshot_id": 402,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "68ee8d65e31061f513cc93e8201a3868c1fcd4c7ac6a04f2dc9b3fd03111c0b6",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1104,
+      "error": null,
+      "blob": "blobs/68ee8d65e31061f513cc93e8201a3868c1fcd4c7ac6a04f2dc9b3fd03111c0b6.txt"
+    }
+  ],
+  "diffs": []
+}

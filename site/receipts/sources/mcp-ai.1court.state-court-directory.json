@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.1court.state-court-directory",
+  "title": "1Court Directory",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.1court.state%2Fcourt-directory/versions/latest",
+  "official_source": "https://state.1court.ai/developers",
+  "notes": "US county court directory: clerk, courthouse address, e-filing, filing fees, and case lookup.",
+  "latest": {
+    "snapshot_id": 406,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "21ebd1262b80f22782aa9c7a99a0f9073b31b4ac6fff202afa4522d0662ad902",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 651,
+    "error": null,
+    "blob": "blobs/21ebd1262b80f22782aa9c7a99a0f9073b31b4ac6fff202afa4522d0662ad902.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 219,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "21ebd1262b80f22782aa9c7a99a0f9073b31b4ac6fff202afa4522d0662ad902",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 651,
+      "error": null,
+      "blob": "blobs/21ebd1262b80f22782aa9c7a99a0f9073b31b4ac6fff202afa4522d0662ad902.txt"
+    },
+    {
+      "snapshot_id": 406,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "21ebd1262b80f22782aa9c7a99a0f9073b31b4ac6fff202afa4522d0662ad902",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 651,
+      "error": null,
+      "blob": "blobs/21ebd1262b80f22782aa9c7a99a0f9073b31b4ac6fff202afa4522d0662ad902.txt"
+    }
+  ],
+  "diffs": []
+}

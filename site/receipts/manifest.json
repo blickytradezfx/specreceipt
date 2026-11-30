@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "out_dir": "/tmp/specreceipt-receipts",
+  "stats": {
+    "sources": 277,
+    "sources_with_ok_snapshot": 187,
+    "snapshots": 476,
+    "failed_snapshots": 102,
+    "diffs": 6,
+    "blobs": 193
+  }
+}

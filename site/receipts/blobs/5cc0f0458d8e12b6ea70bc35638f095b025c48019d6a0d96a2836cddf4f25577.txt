@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-10T01:38:50.424244Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-10T01:38:50.424244Z",
+      "updatedAt": "2026-11-10T01:38:50.424244Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Act in your Moha workspace (OAuth): team, hires, approvals, time off, expenses, payroll.",
+    "name": "ae.employerofrecord/moha-account",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://employerofrecord.ae/mcp/account"
+      }
+    ],
+    "title": "Moha: your account",
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.1alexander-ai-visibility-tracker",
+  "title": "1Alexander AI Visibility Tracker",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.1alexander%2Fai-visibility-tracker/versions/latest",
+  "official_source": "https://1alexander.ai/ai-visibility-tracker/mcp",
+  "notes": "1Alexander (also written \"One Alexander\" or \"1 Alexander\"): Track brand visibility in AI answers.",
+  "latest": {
+    "snapshot_id": 404,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "108d82650b52845191c4d7b83cc557c67623aa092033e3e6c466ff5eb45fbd2e",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 949,
+    "error": null,
+    "blob": "blobs/108d82650b52845191c4d7b83cc557c67623aa092033e3e6c466ff5eb45fbd2e.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 217,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "108d82650b52845191c4d7b83cc557c67623aa092033e3e6c466ff5eb45fbd2e",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 949,
+      "error": null,
+      "blob": "blobs/108d82650b52845191c4d7b83cc557c67623aa092033e3e6c466ff5eb45fbd2e.txt"
+    },
+    {
+      "snapshot_id": 404,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "108d82650b52845191c4d7b83cc557c67623aa092033e3e6c466ff5eb45fbd2e",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 949,
+      "error": null,
+      "blob": "blobs/108d82650b52845191c4d7b83cc557c67623aa092033e3e6c466ff5eb45fbd2e.txt"
+    }
+  ],
+  "diffs": []
+}

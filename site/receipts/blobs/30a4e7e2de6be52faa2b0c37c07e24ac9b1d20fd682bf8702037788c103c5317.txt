@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-27T23:50:55.114854Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-27T23:50:55.114854Z",
+      "updatedAt": "2026-11-27T23:50:55.114854Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Draft, schedule and publish social posts and videos; delivery receipts, read-back where available.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://a1lane.ai/brand/directory-icon-512.png"
+      }
+    ],
+    "name": "ai.a1lane/a1lane",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://a1lane.ai/mcp/v1"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/a1lane/a1lane-mcp"
+    },
+    "title": "A1 Lane",
+    "version": "1.15.0",
+    "websiteUrl": "https://a1lane.ai/docs/mcp"
+  }
+}

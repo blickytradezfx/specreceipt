@@ -1,0 +1,54 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-09-16T01:24:05.807612Z",
+      "status": "active",
+      "statusChangedAt": "2026-09-16T01:24:05.807612Z",
+      "updatedAt": "2026-09-16T01:24:05.807612Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "_meta": {
+      "io.modelcontextprotocol.registry/publisher-provided": {
+        "categories": [
+          "directory",
+          "commerce",
+          "loyalty",
+          "local-business"
+        ],
+        "contact": "support@1325.ai",
+        "keywords": [
+          "black-owned",
+          "black-business",
+          "buy-black",
+          "support-black-business",
+          "minority-owned",
+          "bipoc",
+          "small-business-saturday",
+          "juneteenth",
+          "black-history-month",
+          "directory",
+          "loyalty-rewards"
+        ],
+        "publisher": "1325.AI (Mansa Musa Marketplace)"
+      }
+    },
+    "description": "Verified directory of 47,000+ Black-owned U.S. businesses. Search, profiles, maps, rewards.",
+    "name": "ai.1325/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://agoclnqfyinwjxdmjnns.supabase.co/functions/v1/mcp"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/1325ai/1325ai"
+    },
+    "title": "1325.AI",
+    "version": "0.1.3",
+    "websiteUrl": "https://1325.ai"
+  }
+}

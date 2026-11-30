@@ -1,0 +1,44 @@
+{
+  "id": "mcp-agency.justidea-justidea-agency",
+  "title": "JustIdea Agency",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.justidea%2Fjustidea-agency/versions/latest",
+  "official_source": "https://justidea.agency/",
+  "notes": "Services, published prices, site search and sales inquiries of JustIdea, a Polish e-commerce agency.",
+  "latest": {
+    "snapshot_id": 337,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "7ab2e40d6af4e55806397f1a2d5946e40ec835d43d7bf8630f9b9ea3e3737752",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 742,
+    "error": null,
+    "blob": "blobs/7ab2e40d6af4e55806397f1a2d5946e40ec835d43d7bf8630f9b9ea3e3737752.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 63,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "7ab2e40d6af4e55806397f1a2d5946e40ec835d43d7bf8630f9b9ea3e3737752",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 742,
+      "error": null,
+      "blob": "blobs/7ab2e40d6af4e55806397f1a2d5946e40ec835d43d7bf8630f9b9ea3e3737752.txt"
+    },
+    {
+      "snapshot_id": 337,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "7ab2e40d6af4e55806397f1a2d5946e40ec835d43d7bf8630f9b9ea3e3737752",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 742,
+      "error": null,
+      "blob": "blobs/7ab2e40d6af4e55806397f1a2d5946e40ec835d43d7bf8630f9b9ea3e3737752.txt"
+    }
+  ],
+  "diffs": []
+}

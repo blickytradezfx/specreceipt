@@ -1,0 +1,230 @@
+[
+  {
+    "page": "1",
+    "pages": "4",
+    "per_page": "20",
+    "total": "71"
+  },
+  [
+    {
+      "code": "DBS",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "1",
+      "lastupdated": "2021-08-18",
+      "metadataavailability": "Y",
+      "name": "Doing Business",
+      "url": ""
+    },
+    {
+      "code": "ADI",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "11",
+      "lastupdated": "2013-02-22",
+      "metadataavailability": "Y",
+      "name": "Africa Development Indicators",
+      "url": ""
+    },
+    {
+      "code": "EDS",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "12",
+      "lastupdated": "2024-06-25",
+      "metadataavailability": "Y",
+      "name": "Education Statistics",
+      "url": ""
+    },
+    {
+      "code": "ESY",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "13",
+      "lastupdated": "2022-03-25",
+      "metadataavailability": "Y",
+      "name": "Enterprise Surveys",
+      "url": ""
+    },
+    {
+      "code": "FDX",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "28",
+      "lastupdated": "2025-10-06",
+      "metadataavailability": "Y",
+      "name": "Global Findex database",
+      "url": ""
+    },
+    {
+      "code": "ED1",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "30",
+      "lastupdated": "2016-03-31",
+      "metadataavailability": "N",
+      "name": "Exporter Dynamics Database – Indicators at Country-Year Level",
+      "url": ""
+    },
+    {
+      "code": "CPI",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "31",
+      "lastupdated": "2026-08-03",
+      "metadataavailability": "Y",
+      "name": "Country Policy and Institutional Assessment",
+      "url": ""
+    },
+    {
+      "code": "G2F",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "33",
+      "lastupdated": "2019-02-27",
+      "metadataavailability": "Y",
+      "name": "G20 Financial Inclusion Indicators",
+      "url": ""
+    },
+    {
+      "code": "CPS",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "41",
+      "lastupdated": "2015-05-22",
+      "metadataavailability": "N",
+      "name": "Country Partnership Strategy for India (FY2013 - 17)",
+      "url": ""
+    },
+    {
+      "code": "EFT",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "60",
+      "lastupdated": "2018-04-19",
+      "metadataavailability": "Y",
+      "name": "Economic Fitness",
+      "url": ""
+    },
+    {
+      "code": "EF2",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "70",
+      "lastupdated": "2026-01-20",
+      "metadataavailability": "Y",
+      "name": "Economic Fitness 2",
+      "url": ""
+    },
+    {
+      "code": "ESG",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "75",
+      "lastupdated": "2026-06-24",
+      "metadataavailability": "Y",
+      "name": "Environment, Social and Governance (ESG) Data",
+      "url": ""
+    },
+    {
+      "code": "GDL",
+      "concepts": "4",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "80",
+      "lastupdated": "2020-07-25",
+      "metadataavailability": "N",
+      "name": "Gender Disaggregated Labor Database (GDLD)",
+      "url": ""
+    },
+    {
+      "code": "DSI",
+      "concepts": "4",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "81",
+      "lastupdated": "2026-11-05",
+      "metadataavailability": "N",
+      "name": " International Debt Statistics: DSSI",
+      "url": ""
+    },
+    {
+      "code": "EDP",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "84",
+      "lastupdated": "2026-02-19",
+      "metadataavailability": "Y",
+      "name": "Education Policy",
+      "url": ""
+    },
+    {
+      "code": "CCD",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "87",
+      "lastupdated": "2022-10-07",
+      "metadataavailability": "Y",
+      "name": "Country Climate and Development Report (CCDR)",
+      "url": ""
+    },
+    {
+      "code": "FPN",
+      "concepts": "4",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "88",
+      "lastupdated": "2026-07-21",
+      "metadataavailability": "Y",
+      "name": "Food Prices for Nutrition",
+      "url": ""
+    },
+    {
+      "code": "CRP",
+      "concepts": "4",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "91",
+      "lastupdated": "2026-10-06",
+      "metadataavailability": "Y",
+      "name": "PEFA_CRPFM",
+      "url": ""
+    },
+    {
+      "code": "DDH",
+      "concepts": "3",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "92",
+      "lastupdated": "2025-03-28",
+      "metadataavailability": "Y",
+      "name": "Disability Data Hub (DDH)",
+      "url": ""
+    },
+    {
+      "code": "FPA",
+      "concepts": "4",
+      "dataavailability": "Y",
+      "description": "",
+      "id": "93",
+      "lastupdated": "2026-07-21",
+      "metadataavailability": "Y",
+      "name": "FPN Datahub Archive",
+      "url": ""
+    }
+  ]
+]

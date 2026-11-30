@@ -1,0 +1,44 @@
+{
+  "id": "openapi-balldontlie.io",
+  "title": "balldontlie",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/balldontlie.io/1.0.0/openapi.json",
+  "official_source": "https://www.postman.com/collections/c51c3810db2ab3ca4ab4",
+  "notes": "APIs.guru balldontlie.io; categories=['open_data']; preferred=1.0.0",
+  "latest": {
+    "snapshot_id": 369,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "c48e102e0803ce7a3c389a9112b4afe75ba171596e44c3a4e3ad3e9f270c4660",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 4053,
+    "error": null,
+    "blob": "blobs/c48e102e0803ce7a3c389a9112b4afe75ba171596e44c3a4e3ad3e9f270c4660.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 105,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "c48e102e0803ce7a3c389a9112b4afe75ba171596e44c3a4e3ad3e9f270c4660",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 4053,
+      "error": null,
+      "blob": "blobs/c48e102e0803ce7a3c389a9112b4afe75ba171596e44c3a4e3ad3e9f270c4660.txt"
+    },
+    {
+      "snapshot_id": 369,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "c48e102e0803ce7a3c389a9112b4afe75ba171596e44c3a4e3ad3e9f270c4660",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 4053,
+      "error": null,
+      "blob": "blobs/c48e102e0803ce7a3c389a9112b4afe75ba171596e44c3a4e3ad3e9f270c4660.txt"
+    }
+  ],
+  "diffs": []
+}

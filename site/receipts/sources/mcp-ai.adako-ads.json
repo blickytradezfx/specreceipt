@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.adako-ads",
+  "title": "Adako \u2014 careful ad ops for AI agents",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adako%2Fads/versions/latest",
+  "official_source": "https://adako.ai/docs",
+  "notes": "Google, Meta, ChatGPT, TikTok and LinkedIn Ads for AI agents. Every write needs your approval.",
+  "latest": {
+    "snapshot_id": 423,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "62959250e49c5da747bb6b1d0448a4c534dde580045fe7e8c416755dbd882890",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 702,
+    "error": null,
+    "blob": "blobs/62959250e49c5da747bb6b1d0448a4c534dde580045fe7e8c416755dbd882890.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 236,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "62959250e49c5da747bb6b1d0448a4c534dde580045fe7e8c416755dbd882890",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 702,
+      "error": null,
+      "blob": "blobs/62959250e49c5da747bb6b1d0448a4c534dde580045fe7e8c416755dbd882890.txt"
+    },
+    {
+      "snapshot_id": 423,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "62959250e49c5da747bb6b1d0448a4c534dde580045fe7e8c416755dbd882890",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 702,
+      "error": null,
+      "blob": "blobs/62959250e49c5da747bb6b1d0448a4c534dde580045fe7e8c416755dbd882890.txt"
+    }
+  ],
+  "diffs": []
+}

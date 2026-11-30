@@ -1,0 +1,60 @@
+{
+  "id": "mcp-ac.compare-air-conditioners",
+  "title": "compare.ac: US air conditioner, heat pump and space heater prices",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ac.compare%2Fair-conditioners/versions/latest",
+  "official_source": "https://compare.ac/ai-assistants",
+  "notes": "US air conditioners, heat pumps and space heaters in stock, with dated store prices and room sizing.",
+  "latest": {
+    "snapshot_id": 290,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "af6bf7040411ceb7a1c55596b3520ea663f6d25675fc30b2de571c1154c9d3f6",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 719,
+    "error": null,
+    "blob": "blobs/af6bf7040411ceb7a1c55596b3520ea663f6d25675fc30b2de571c1154c9d3f6.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 16,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "41c729411d6afa2729ec72b7f5776c920620ddae827288df2604d7981b7277a7",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 696,
+      "error": null,
+      "blob": "blobs/41c729411d6afa2729ec72b7f5776c920620ddae827288df2604d7981b7277a7.txt"
+    },
+    {
+      "snapshot_id": 290,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "af6bf7040411ceb7a1c55596b3520ea663f6d25675fc30b2de571c1154c9d3f6",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 719,
+      "error": null,
+      "blob": "blobs/af6bf7040411ceb7a1c55596b3520ea663f6d25675fc30b2de571c1154c9d3f6.txt"
+    }
+  ],
+  "diffs": [
+    {
+      "from_snapshot_id": 16,
+      "to_snapshot_id": 290,
+      "from_hash": "41c729411d6afa2729ec72b7f5776c920620ddae827288df2604d7981b7277a7",
+      "to_hash": "af6bf7040411ceb7a1c55596b3520ea663f6d25675fc30b2de571c1154c9d3f6",
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "summary": {
+        "added_operations": [],
+        "removed_operations": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "line_count": 33
+      },
+      "path": "diffs/mcp-ac.compare-air-conditioners_41c729411d6a_af6bf7040411.diff"
+    }
+  ]
+}

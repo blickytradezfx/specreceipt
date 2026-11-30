@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-10-11T18:47:52.634428Z",
+      "status": "active",
+      "statusChangedAt": "2026-10-11T18:47:52.634428Z",
+      "updatedAt": "2026-10-11T18:47:52.634428Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Hosted text-to-speech MCP server: 66 voices in 9 languages, long-form narration, podcasts.",
+    "name": "ae.easyvoice/tts",
+    "remotes": [
+      {
+        "headers": [
+          {
+            "description": "Bearer <your EasyVoice API key> (free key at https://easyvoice.ae/account/keys)",
+            "isRequired": true,
+            "isSecret": true,
+            "name": "Authorization"
+          }
+        ],
+        "type": "streamable-http",
+        "url": "https://easyvoice.ae/api/mcp"
+      }
+    ],
+    "title": "EasyVoice text to speech",
+    "version": "1.0.0",
+    "websiteUrl": "https://easyvoice.ae/tts-mcp-server"
+  }
+}

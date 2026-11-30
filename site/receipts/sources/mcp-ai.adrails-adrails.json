@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.adrails-adrails",
+  "title": "Adrails",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adrails%2Fadrails/versions/latest",
+  "official_source": "https://adrails.ai/mcp",
+  "notes": "Specialist AI agents for Meta Ads and Google Ads. Every change waits for your approval.",
+  "latest": {
+    "snapshot_id": 431,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "1afcd9e49ac62fed1acc9b2aba22bb8b30a3a0e9fe0a397242cd8c5a46254dc0",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 696,
+    "error": null,
+    "blob": "blobs/1afcd9e49ac62fed1acc9b2aba22bb8b30a3a0e9fe0a397242cd8c5a46254dc0.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 244,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "1afcd9e49ac62fed1acc9b2aba22bb8b30a3a0e9fe0a397242cd8c5a46254dc0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 696,
+      "error": null,
+      "blob": "blobs/1afcd9e49ac62fed1acc9b2aba22bb8b30a3a0e9fe0a397242cd8c5a46254dc0.txt"
+    },
+    {
+      "snapshot_id": 431,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "1afcd9e49ac62fed1acc9b2aba22bb8b30a3a0e9fe0a397242cd8c5a46254dc0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 696,
+      "error": null,
+      "blob": "blobs/1afcd9e49ac62fed1acc9b2aba22bb8b30a3a0e9fe0a397242cd8c5a46254dc0.txt"
+    }
+  ],
+  "diffs": []
+}

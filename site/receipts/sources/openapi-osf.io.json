@@ -1,0 +1,22 @@
+{
+  "id": "openapi-osf.io",
+  "title": "OSF APIv2 Documentation",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/osf.io/2.0/openapi.json",
+  "official_source": "http://developer.osf.io/swagger.json",
+  "notes": "APIs.guru osf.io; categories=['open_data']; preferred=2.0",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 111,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "error",
+      "http_status": null,
+      "content_type": null,
+      "byte_count": null,
+      "error": "response exceeded 1500000 bytes"
+    }
+  ],
+  "diffs": []
+}

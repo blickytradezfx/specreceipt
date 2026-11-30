@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.datadubai-dubai-real-estate",
+  "title": "Dubai Data \u2014 Dubai real estate statistics",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.datadubai%2Fdubai-real-estate/versions/latest",
+  "official_source": "https://datadubai.ae/mcp/",
+  "notes": "Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions.",
+  "latest": {
+    "snapshot_id": 312,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "1a1296ce890fadef9f4c2eb9541fc3ec9bbf6900838c7a65e084f471731a465e",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 764,
+    "error": null,
+    "blob": "blobs/1a1296ce890fadef9f4c2eb9541fc3ec9bbf6900838c7a65e084f471731a465e.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 38,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "1a1296ce890fadef9f4c2eb9541fc3ec9bbf6900838c7a65e084f471731a465e",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 764,
+      "error": null,
+      "blob": "blobs/1a1296ce890fadef9f4c2eb9541fc3ec9bbf6900838c7a65e084f471731a465e.txt"
+    },
+    {
+      "snapshot_id": 312,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "1a1296ce890fadef9f4c2eb9541fc3ec9bbf6900838c7a65e084f471731a465e",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 764,
+      "error": null,
+      "blob": "blobs/1a1296ce890fadef9f4c2eb9541fc3ec9bbf6900838c7a65e084f471731a465e.txt"
+    }
+  ],
+  "diffs": []
+}

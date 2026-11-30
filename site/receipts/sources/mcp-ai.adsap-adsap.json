@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.adsap-adsap",
+  "title": "Adsap",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adsap%2Fadsap/versions/latest",
+  "official_source": "https://adsap.ai",
+  "notes": "Launch and manage Meta and Google Ads from your AI assistant. You approve every change first.",
+  "latest": {
+    "snapshot_id": 434,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "5bc17988e5a3e3b837313118b42f2e82d4d3d164f9d117f8eb342df77de7e6d9",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 599,
+    "error": null,
+    "blob": "blobs/5bc17988e5a3e3b837313118b42f2e82d4d3d164f9d117f8eb342df77de7e6d9.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 247,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "5bc17988e5a3e3b837313118b42f2e82d4d3d164f9d117f8eb342df77de7e6d9",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 599,
+      "error": null,
+      "blob": "blobs/5bc17988e5a3e3b837313118b42f2e82d4d3d164f9d117f8eb342df77de7e6d9.txt"
+    },
+    {
+      "snapshot_id": 434,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "5bc17988e5a3e3b837313118b42f2e82d4d3d164f9d117f8eb342df77de7e6d9",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 599,
+      "error": null,
+      "blob": "blobs/5bc17988e5a3e3b837313118b42f2e82d4d3d164f9d117f8eb342df77de7e6d9.txt"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,70 @@
+{
+  "id": "civic-tampa-catalog",
+  "title": "City of Orlando open-data catalog (Socrata)",
+  "kind": "docs",
+  "url": "https://data.cityoforlando.net/api/catalog/v1?limit=1",
+  "official_source": "https://data.cityoforlando.net/",
+  "notes": "data.tampagov.net catalog returned 404 on 2026-11-29; replaced with a working Florida civic catalog probe.",
+  "latest": {
+    "snapshot_id": 390,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "ee4fe20521fa60ea0a37b8da31f6e97cb5a4e520f595695ac0cfe59bebf3e213",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "byte_count": 7860,
+    "error": null,
+    "blob": "blobs/ee4fe20521fa60ea0a37b8da31f6e97cb5a4e520f595695ac0cfe59bebf3e213.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 11,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "not_found",
+      "http_status": 404,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 404 Not Found"
+    },
+    {
+      "snapshot_id": 206,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "c54344433b6350685dd2dd67665292cd0815913c3f9bbfa62d825d0adc41c27f",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 7858,
+      "error": null,
+      "blob": "blobs/c54344433b6350685dd2dd67665292cd0815913c3f9bbfa62d825d0adc41c27f.txt"
+    },
+    {
+      "snapshot_id": 390,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "ee4fe20521fa60ea0a37b8da31f6e97cb5a4e520f595695ac0cfe59bebf3e213",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 7860,
+      "error": null,
+      "blob": "blobs/ee4fe20521fa60ea0a37b8da31f6e97cb5a4e520f595695ac0cfe59bebf3e213.txt"
+    }
+  ],
+  "diffs": [
+    {
+      "from_snapshot_id": 206,
+      "to_snapshot_id": 390,
+      "from_hash": "c54344433b6350685dd2dd67665292cd0815913c3f9bbfa62d825d0adc41c27f",
+      "to_hash": "ee4fe20521fa60ea0a37b8da31f6e97cb5a4e520f595695ac0cfe59bebf3e213",
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "summary": {
+        "added_operations": [],
+        "removed_operations": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "line_count": 188
+      },
+      "path": "diffs/civic-tampa-catalog_c54344433b63_ee4fe20521fa.diff"
+    }
+  ]
+}

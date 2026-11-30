@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-29T14:28:45.331776Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-29T14:28:45.331776Z",
+      "updatedAt": "2026-11-29T14:28:45.331776Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Run Acquisity cold email campaigns, the AI SDR inbox, lead search and CRM from any MCP client.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://www.acquisity.ai/logo.png"
+      }
+    ],
+    "name": "ai.acquisity/mcp",
+    "remotes": [
+      {
+        "headers": [
+          {
+            "description": "Optional. \"Bearer <Acquisity API key>\". Leave unset to sign in with OAuth.",
+            "isSecret": true,
+            "name": "Authorization"
+          }
+        ],
+        "type": "streamable-http",
+        "url": "https://api.acquisity.ai/mcp"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/Acquisity/skills"
+    },
+    "title": "Acquisity",
+    "version": "2.0.2",
+    "websiteUrl": "https://developer.acquisity.ai/mcp"
+  }
+}

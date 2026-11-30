@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.brainy.tax-uae-tax-rules",
+  "title": "Brainy Tax \u2014 UAE Tax Rules & Deadlines",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.brainy.tax%2Fuae-tax-rules/versions/latest",
+  "official_source": "https://tax.brainy.ae",
+  "notes": "Read-only UAE Corporate Tax, VAT and e-invoicing calculators with official legal citations.",
+  "latest": {
+    "snapshot_id": 308,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "8021d99d113219c9f44d1e4536f8df227b8a697628c8e4b3bbb8624886207c80",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 650,
+    "error": null,
+    "blob": "blobs/8021d99d113219c9f44d1e4536f8df227b8a697628c8e4b3bbb8624886207c80.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 34,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "8021d99d113219c9f44d1e4536f8df227b8a697628c8e4b3bbb8624886207c80",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 650,
+      "error": null,
+      "blob": "blobs/8021d99d113219c9f44d1e4536f8df227b8a697628c8e4b3bbb8624886207c80.txt"
+    },
+    {
+      "snapshot_id": 308,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "8021d99d113219c9f44d1e4536f8df227b8a697628c8e4b3bbb8624886207c80",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 650,
+      "error": null,
+      "blob": "blobs/8021d99d113219c9f44d1e4536f8df227b8a697628c8e4b3bbb8624886207c80.txt"
+    }
+  ],
+  "diffs": []
+}

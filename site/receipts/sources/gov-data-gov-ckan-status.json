@@ -1,0 +1,54 @@
+{
+  "id": "gov-data-gov-ckan-status",
+  "title": "api.data.gov developer portal",
+  "kind": "docs",
+  "url": "https://api.data.gov/",
+  "official_source": "https://api.data.gov/",
+  "notes": "catalog.data.gov CKAN status_show returned 404 on 2026-11-29. Snapshot is the official API portal page.",
+  "latest": {
+    "snapshot_id": 383,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "3e13c75ecf01e05e35f7f3830b247fdb928d7b3782b96c6e52360a2f45f1791d",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "byte_count": 13697,
+    "error": null,
+    "blob": "blobs/3e13c75ecf01e05e35f7f3830b247fdb928d7b3782b96c6e52360a2f45f1791d.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 4,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "not_found",
+      "http_status": 404,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 404 Not Found"
+    },
+    {
+      "snapshot_id": 203,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "3e13c75ecf01e05e35f7f3830b247fdb928d7b3782b96c6e52360a2f45f1791d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "byte_count": 13697,
+      "error": null,
+      "blob": "blobs/3e13c75ecf01e05e35f7f3830b247fdb928d7b3782b96c6e52360a2f45f1791d.txt"
+    },
+    {
+      "snapshot_id": 383,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "3e13c75ecf01e05e35f7f3830b247fdb928d7b3782b96c6e52360a2f45f1791d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "byte_count": 13697,
+      "error": null,
+      "blob": "blobs/3e13c75ecf01e05e35f7f3830b247fdb928d7b3782b96c6e52360a2f45f1791d.txt"
+    }
+  ],
+  "diffs": []
+}

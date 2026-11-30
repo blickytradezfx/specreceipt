@@ -1,0 +1,44 @@
+{
+  "id": "meta-mcp-registry-openapi",
+  "title": "Official MCP Registry OpenAPI",
+  "kind": "openapi",
+  "url": "https://registry.modelcontextprotocol.io/openapi.yaml",
+  "official_source": "https://registry.modelcontextprotocol.io/docs",
+  "notes": "Public official OpenAPI for the MCP registry aggregator API.",
+  "latest": {
+    "snapshot_id": 394,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "07fcb259be3a4f895f82605b2ec4d13cee5318564a4574abb6c4d51fdadb0056",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/openapi+yaml",
+    "byte_count": 63348,
+    "error": null,
+    "blob": "blobs/07fcb259be3a4f895f82605b2ec4d13cee5318564a4574abb6c4d51fdadb0056.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 13,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "07fcb259be3a4f895f82605b2ec4d13cee5318564a4574abb6c4d51fdadb0056",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/openapi+yaml",
+      "byte_count": 63348,
+      "error": null,
+      "blob": "blobs/07fcb259be3a4f895f82605b2ec4d13cee5318564a4574abb6c4d51fdadb0056.txt"
+    },
+    {
+      "snapshot_id": 394,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "07fcb259be3a4f895f82605b2ec4d13cee5318564a4574abb6c4d51fdadb0056",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/openapi+yaml",
+      "byte_count": 63348,
+      "error": null,
+      "blob": "blobs/07fcb259be3a4f895f82605b2ec4d13cee5318564a4574abb6c4d51fdadb0056.txt"
+    }
+  ],
+  "diffs": []
+}

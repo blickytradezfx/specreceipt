@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.adeu-adeu",
+  "title": "ai.adeu/adeu",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adeu%2Fadeu/versions/latest",
+  "official_source": null,
+  "notes": "Automated DOCX Redlining Engine",
+  "latest": {
+    "snapshot_id": 424,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "36729c7ebefcd1c9483ac86157bfc91eb8b476320e43b337153a88995a8212f2",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 603,
+    "error": null,
+    "blob": "blobs/36729c7ebefcd1c9483ac86157bfc91eb8b476320e43b337153a88995a8212f2.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 237,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "36729c7ebefcd1c9483ac86157bfc91eb8b476320e43b337153a88995a8212f2",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 603,
+      "error": null,
+      "blob": "blobs/36729c7ebefcd1c9483ac86157bfc91eb8b476320e43b337153a88995a8212f2.txt"
+    },
+    {
+      "snapshot_id": 424,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "36729c7ebefcd1c9483ac86157bfc91eb8b476320e43b337153a88995a8212f2",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 603,
+      "error": null,
+      "blob": "blobs/36729c7ebefcd1c9483ac86157bfc91eb8b476320e43b337153a88995a8212f2.txt"
+    }
+  ],
+  "diffs": []
+}

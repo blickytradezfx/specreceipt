@@ -1,0 +1,54 @@
+{
+  "id": "gov-weather-nws-openapi",
+  "title": "US National Weather Service API documentation",
+  "kind": "docs",
+  "url": "https://www.weather.gov/documentation/services-web-api",
+  "official_source": "https://www.weather.gov/documentation/services-web-api",
+  "notes": "api.weather.gov/robots.txt is 'User-agent: * / Disallow: /', so the official OpenAPI file is not fetched. Snapshot is the public documentation page.",
+  "latest": {
+    "snapshot_id": 380,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "3b06f1107207a898b7d0ce3a58f756b43326addab42dc78a0256251d854b1ef1",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "byte_count": 50628,
+    "error": null,
+    "blob": "blobs/3b06f1107207a898b7d0ce3a58f756b43326addab42dc78a0256251d854b1ef1.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 1,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "skipped",
+      "http_status": null,
+      "content_type": null,
+      "byte_count": null,
+      "error": "robots.txt disallows this URL for our user-agent"
+    },
+    {
+      "snapshot_id": 200,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "3b06f1107207a898b7d0ce3a58f756b43326addab42dc78a0256251d854b1ef1",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "byte_count": 50628,
+      "error": null,
+      "blob": "blobs/3b06f1107207a898b7d0ce3a58f756b43326addab42dc78a0256251d854b1ef1.txt"
+    },
+    {
+      "snapshot_id": 380,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "3b06f1107207a898b7d0ce3a58f756b43326addab42dc78a0256251d854b1ef1",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "byte_count": 50628,
+      "error": null,
+      "blob": "blobs/3b06f1107207a898b7d0ce3a58f756b43326addab42dc78a0256251d854b1ef1.txt"
+    }
+  ],
+  "diffs": []
+}

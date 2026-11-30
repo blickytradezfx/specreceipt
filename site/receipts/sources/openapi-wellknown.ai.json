@@ -1,0 +1,44 @@
+{
+  "id": "openapi-wellknown.ai",
+  "title": "Wellknown",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/wellknown.ai/1.0.0/openapi.json",
+  "official_source": "https://www.wellknown.ai/api/doc",
+  "notes": "APIs.guru wellknown.ai; categories=['open_data']; preferred=1.0.0",
+  "latest": {
+    "snapshot_id": 377,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "19694c7355f94f9407cdb38b286f8044693498a1efb085117e1b092eb4466d07",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 1454,
+    "error": null,
+    "blob": "blobs/19694c7355f94f9407cdb38b286f8044693498a1efb085117e1b092eb4466d07.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 115,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "19694c7355f94f9407cdb38b286f8044693498a1efb085117e1b092eb4466d07",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1454,
+      "error": null,
+      "blob": "blobs/19694c7355f94f9407cdb38b286f8044693498a1efb085117e1b092eb4466d07.txt"
+    },
+    {
+      "snapshot_id": 377,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "19694c7355f94f9407cdb38b286f8044693498a1efb085117e1b092eb4466d07",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1454,
+      "error": null,
+      "blob": "blobs/19694c7355f94f9407cdb38b286f8044693498a1efb085117e1b092eb4466d07.txt"
+    }
+  ],
+  "diffs": []
+}

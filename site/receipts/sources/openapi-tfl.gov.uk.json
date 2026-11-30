@@ -1,0 +1,44 @@
+{
+  "id": "openapi-tfl.gov.uk",
+  "title": "Transport for London Unified API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/tfl.gov.uk/v1/openapi.json",
+  "official_source": "https://api.tfl.gov.uk/swagger/docs/v1",
+  "notes": "APIs.guru tfl.gov.uk; categories=['transport', 'open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 342,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "8ec97a3a03307f0849135f0b69096598fd32a82770ef8cdf10992ab53c57b0b4",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 299442,
+    "error": null,
+    "blob": "blobs/8ec97a3a03307f0849135f0b69096598fd32a82770ef8cdf10992ab53c57b0b4.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 70,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "8ec97a3a03307f0849135f0b69096598fd32a82770ef8cdf10992ab53c57b0b4",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 299442,
+      "error": null,
+      "blob": "blobs/8ec97a3a03307f0849135f0b69096598fd32a82770ef8cdf10992ab53c57b0b4.txt"
+    },
+    {
+      "snapshot_id": 342,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "8ec97a3a03307f0849135f0b69096598fd32a82770ef8cdf10992ab53c57b0b4",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 299442,
+      "error": null,
+      "blob": "blobs/8ec97a3a03307f0849135f0b69096598fd32a82770ef8cdf10992ab53c57b0b4.txt"
+    }
+  ],
+  "diffs": []
+}

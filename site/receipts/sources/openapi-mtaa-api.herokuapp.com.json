@@ -1,0 +1,44 @@
+{
+  "id": "openapi-mtaa-api.herokuapp.com",
+  "title": "Mtaa API Documentation",
+  "kind": "openapi",
+  "url": "https://raw.githubusercontent.com/Kalebu/mtaa-docs/main/openapi.yaml",
+  "official_source": "https://raw.githubusercontent.com/Kalebu/mtaa-docs/main/openapi.yaml",
+  "notes": "APIs.guru mtaa-api.herokuapp.com; categories=['open_data', 'location']; preferred=1.0",
+  "latest": {
+    "snapshot_id": 343,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "3b7fa6214dff172f38483846cce627916cf025e0588b839948de21c35ba1b166",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "text/plain; charset=utf-8",
+    "byte_count": 5202,
+    "error": null,
+    "blob": "blobs/3b7fa6214dff172f38483846cce627916cf025e0588b839948de21c35ba1b166.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 71,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "3b7fa6214dff172f38483846cce627916cf025e0588b839948de21c35ba1b166",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "byte_count": 5202,
+      "error": null,
+      "blob": "blobs/3b7fa6214dff172f38483846cce627916cf025e0588b839948de21c35ba1b166.txt"
+    },
+    {
+      "snapshot_id": 343,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "3b7fa6214dff172f38483846cce627916cf025e0588b839948de21c35ba1b166",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "byte_count": 5202,
+      "error": null,
+      "blob": "blobs/3b7fa6214dff172f38483846cce627916cf025e0588b839948de21c35ba1b166.txt"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "openapi-healthcare.gov",
+  "title": "Healthcare",
+  "kind": "openapi",
+  "url": "https://raw.githubusercontent.com/APIs-guru/unofficial_openapi_specs/master/healthcare.gov/1.0.0/swagger.yaml",
+  "official_source": "https://raw.githubusercontent.com/APIs-guru/unofficial_openapi_specs/master/healthcare.gov/1.0.0/swagger.yaml",
+  "notes": "APIs.guru healthcare.gov; categories=['open_data']; preferred=1.0.0",
+  "latest": {
+    "snapshot_id": 379,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "56be6a3194511bb5f3e35a1bc2b78192fb025a4919e9462fc0eca0578881ed2a",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "text/plain; charset=utf-8",
+    "byte_count": 19127,
+    "error": null,
+    "blob": "blobs/56be6a3194511bb5f3e35a1bc2b78192fb025a4919e9462fc0eca0578881ed2a.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 120,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "56be6a3194511bb5f3e35a1bc2b78192fb025a4919e9462fc0eca0578881ed2a",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "byte_count": 19127,
+      "error": null,
+      "blob": "blobs/56be6a3194511bb5f3e35a1bc2b78192fb025a4919e9462fc0eca0578881ed2a.txt"
+    },
+    {
+      "snapshot_id": 379,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "56be6a3194511bb5f3e35a1bc2b78192fb025a4919e9462fc0eca0578881ed2a",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "byte_count": 19127,
+      "error": null,
+      "blob": "blobs/56be6a3194511bb5f3e35a1bc2b78192fb025a4919e9462fc0eca0578881ed2a.txt"
+    }
+  ],
+  "diffs": []
+}

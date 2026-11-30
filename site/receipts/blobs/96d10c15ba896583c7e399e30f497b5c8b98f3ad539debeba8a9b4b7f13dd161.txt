@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-08-30T00:28:05.727498Z",
+      "status": "active",
+      "statusChangedAt": "2026-08-30T00:28:05.727498Z",
+      "updatedAt": "2026-08-30T00:28:05.727498Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "_meta": {
+      "io.modelcontextprotocol.registry/publisher-provided": {
+        "connect": "https://abmeter.ai/lab/connect-mcp",
+        "docs": "https://abmeter.ai/lab/quick-start"
+      }
+    },
+    "description": "Run A/B experiments through your AI assistant. SDKs for Ruby, Python, JS, Node, React Native, Go.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "192x192"
+        ],
+        "src": "https://abmeter.ai/abmeter-icon-192.png"
+      },
+      {
+        "mimeType": "image/svg+xml",
+        "sizes": [
+          "any"
+        ],
+        "src": "https://abmeter.ai/favicon.svg"
+      }
+    ],
+    "name": "ai.abmeter/abmeter",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.abmeter.ai"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/abmeter/abmeter"
+    },
+    "title": "ABMeter",
+    "version": "0.2.0",
+    "websiteUrl": "https://abmeter.ai"
+  }
+}

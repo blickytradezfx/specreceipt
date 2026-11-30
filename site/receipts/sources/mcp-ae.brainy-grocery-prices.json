@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ae.brainy-grocery-prices",
+  "title": "Dubai Grocery Prices",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.brainy%2Fgrocery-prices/versions/latest",
+  "official_source": "https://prices.brainy.ae/developers.html",
+  "notes": "Compare Dubai grocery lists, observed prices, delivery rules and indicative online offers in AED.",
+  "latest": {
+    "snapshot_id": 311,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "2ad988370fd842f639de378742c77954355ab46fde1e83339dd645ab04a247f0",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 675,
+    "error": null,
+    "blob": "blobs/2ad988370fd842f639de378742c77954355ab46fde1e83339dd645ab04a247f0.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 37,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "2ad988370fd842f639de378742c77954355ab46fde1e83339dd645ab04a247f0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 675,
+      "error": null,
+      "blob": "blobs/2ad988370fd842f639de378742c77954355ab46fde1e83339dd645ab04a247f0.txt"
+    },
+    {
+      "snapshot_id": 311,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "2ad988370fd842f639de378742c77954355ab46fde1e83339dd645ab04a247f0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 675,
+      "error": null,
+      "blob": "blobs/2ad988370fd842f639de378742c77954355ab46fde1e83339dd645ab04a247f0.txt"
+    }
+  ],
+  "diffs": []
+}

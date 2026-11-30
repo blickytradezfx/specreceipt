@@ -1,0 +1,22 @@
+{
+  "id": "openapi-amentum.space-aviation_radiation",
+  "title": "Aviation Radiation API",
+  "kind": "openapi",
+  "url": "https://cosmicrays.amentum.space//openapi.json",
+  "official_source": "https://cosmicrays.amentum.space//openapi.json",
+  "notes": "APIs.guru amentum.space:aviation_radiation; categories=['location', 'open_data']; preferred=1.5.0",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 68,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "source_unreachable",
+      "http_status": null,
+      "content_type": null,
+      "byte_count": null,
+      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)"
+    }
+  ],
+  "diffs": []
+}

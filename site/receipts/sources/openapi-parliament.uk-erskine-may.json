@@ -1,0 +1,44 @@
+{
+  "id": "openapi-parliament.uk-erskine-may",
+  "title": "Erskine May API",
+  "kind": "openapi",
+  "url": "https://erskinemay-api.parliament.uk/swagger/v1/swagger.json",
+  "official_source": "https://erskinemay-api.parliament.uk/swagger/v1/swagger.json",
+  "notes": "APIs.guru parliament.uk:erskine-may; categories=['open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 344,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "8607265db4480ec9146bb3c4cfa4c8e73202e21a9a3248da59c62c456591d212",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "byte_count": 27447,
+    "error": null,
+    "blob": "blobs/8607265db4480ec9146bb3c4cfa4c8e73202e21a9a3248da59c62c456591d212.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 74,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "8607265db4480ec9146bb3c4cfa4c8e73202e21a9a3248da59c62c456591d212",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 27447,
+      "error": null,
+      "blob": "blobs/8607265db4480ec9146bb3c4cfa4c8e73202e21a9a3248da59c62c456591d212.txt"
+    },
+    {
+      "snapshot_id": 344,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "8607265db4480ec9146bb3c4cfa4c8e73202e21a9a3248da59c62c456591d212",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 27447,
+      "error": null,
+      "blob": "blobs/8607265db4480ec9146bb3c4cfa4c8e73202e21a9a3248da59c62c456591d212.txt"
+    }
+  ],
+  "diffs": []
+}

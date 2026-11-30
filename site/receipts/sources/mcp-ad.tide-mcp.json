@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ad.tide-mcp",
+  "title": "tide",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ad.tide%2Fmcp/versions/latest",
+  "official_source": "https://tide.ad/docs/mcp",
+  "notes": "Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.",
+  "latest": {
+    "snapshot_id": 304,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "d2a9d274a5cecd20277e4a389409404973de6b75852188fc9f69b00e73159e41",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 815,
+    "error": null,
+    "blob": "blobs/d2a9d274a5cecd20277e4a389409404973de6b75852188fc9f69b00e73159e41.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 30,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "d2a9d274a5cecd20277e4a389409404973de6b75852188fc9f69b00e73159e41",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 815,
+      "error": null,
+      "blob": "blobs/d2a9d274a5cecd20277e4a389409404973de6b75852188fc9f69b00e73159e41.txt"
+    },
+    {
+      "snapshot_id": 304,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "d2a9d274a5cecd20277e4a389409404973de6b75852188fc9f69b00e73159e41",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 815,
+      "error": null,
+      "blob": "blobs/d2a9d274a5cecd20277e4a389409404973de6b75852188fc9f69b00e73159e41.txt"
+    }
+  ],
+  "diffs": []
+}

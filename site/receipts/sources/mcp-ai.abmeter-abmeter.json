@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.abmeter-abmeter",
+  "title": "ABMeter",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.abmeter%2Fabmeter/versions/latest",
+  "official_source": "https://abmeter.ai",
+  "notes": "Feature flagging and A/B testing platform with AI-first experimentation workflows.",
+  "latest": {
+    "snapshot_id": 416,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "96d10c15ba896583c7e399e30f497b5c8b98f3ad539debeba8a9b4b7f13dd161",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 1028,
+    "error": null,
+    "blob": "blobs/96d10c15ba896583c7e399e30f497b5c8b98f3ad539debeba8a9b4b7f13dd161.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 229,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "96d10c15ba896583c7e399e30f497b5c8b98f3ad539debeba8a9b4b7f13dd161",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1028,
+      "error": null,
+      "blob": "blobs/96d10c15ba896583c7e399e30f497b5c8b98f3ad539debeba8a9b4b7f13dd161.txt"
+    },
+    {
+      "snapshot_id": 416,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "96d10c15ba896583c7e399e30f497b5c8b98f3ad539debeba8a9b4b7f13dd161",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1028,
+      "error": null,
+      "blob": "blobs/96d10c15ba896583c7e399e30f497b5c8b98f3ad539debeba8a9b4b7f13dd161.txt"
+    }
+  ],
+  "diffs": []
+}

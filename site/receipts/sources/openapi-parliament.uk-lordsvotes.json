@@ -1,0 +1,44 @@
+{
+  "id": "openapi-parliament.uk-lordsvotes",
+  "title": "Lords Votes API",
+  "kind": "openapi",
+  "url": "https://lordsvotes-api.parliament.uk/swagger/v1/swagger.json",
+  "official_source": "https://lordsvotes-api.parliament.uk/swagger/v1/swagger.json",
+  "notes": "APIs.guru parliament.uk:lordsvotes; categories=['open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 345,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "ef3423285bb1b4bbfec0849853fb3f8002c5e3cb8fa9a9537a9b6b982e45aebb",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "byte_count": 22681,
+    "error": null,
+    "blob": "blobs/ef3423285bb1b4bbfec0849853fb3f8002c5e3cb8fa9a9537a9b6b982e45aebb.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 75,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "ef3423285bb1b4bbfec0849853fb3f8002c5e3cb8fa9a9537a9b6b982e45aebb",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 22681,
+      "error": null,
+      "blob": "blobs/ef3423285bb1b4bbfec0849853fb3f8002c5e3cb8fa9a9537a9b6b982e45aebb.txt"
+    },
+    {
+      "snapshot_id": 345,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "ef3423285bb1b4bbfec0849853fb3f8002c5e3cb8fa9a9537a9b6b982e45aebb",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 22681,
+      "error": null,
+      "blob": "blobs/ef3423285bb1b4bbfec0849853fb3f8002c5e3cb8fa9a9537a9b6b982e45aebb.txt"
+    }
+  ],
+  "diffs": []
+}

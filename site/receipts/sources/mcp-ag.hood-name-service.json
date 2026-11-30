@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ag.hood-name-service",
+  "title": "hood. \u2014 .hood name service",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ag.hood%2Fname-service/versions/latest",
+  "official_source": "https://www.hood.ag/docs",
+  "notes": "Resolve .hood names on Robinhood Chain \u2014 forward/reverse, text records, availability & pricing.",
+  "latest": {
+    "snapshot_id": 332,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "de57a35c5ec7e332afefd9cb600dd883a647f18dd931e74b96b9e961de551e83",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 642,
+    "error": null,
+    "blob": "blobs/de57a35c5ec7e332afefd9cb600dd883a647f18dd931e74b96b9e961de551e83.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 58,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "de57a35c5ec7e332afefd9cb600dd883a647f18dd931e74b96b9e961de551e83",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 642,
+      "error": null,
+      "blob": "blobs/de57a35c5ec7e332afefd9cb600dd883a647f18dd931e74b96b9e961de551e83.txt"
+    },
+    {
+      "snapshot_id": 332,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "de57a35c5ec7e332afefd9cb600dd883a647f18dd931e74b96b9e961de551e83",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 642,
+      "error": null,
+      "blob": "blobs/de57a35c5ec7e332afefd9cb600dd883a647f18dd931e74b96b9e961de551e83.txt"
+    }
+  ],
+  "diffs": []
+}

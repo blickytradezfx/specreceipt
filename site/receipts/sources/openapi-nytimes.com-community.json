@@ -1,0 +1,44 @@
+{
+  "id": "openapi-nytimes.com-community",
+  "title": "Community API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/nytimes.com/community/3.0.0/openapi.json",
+  "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/community/community_api_v3.json",
+  "notes": "APIs.guru CC0 copy of nytimes.com:community; categories=['media', 'open_data']; preferred=3.0.0",
+  "latest": {
+    "snapshot_id": 467,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "133ae5fb8cc666a36383ac2d817bed13db2dfce5ff788a6ac503472b09bec752",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 49921,
+    "error": null,
+    "blob": "blobs/133ae5fb8cc666a36383ac2d817bed13db2dfce5ff788a6ac503472b09bec752.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 280,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "133ae5fb8cc666a36383ac2d817bed13db2dfce5ff788a6ac503472b09bec752",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 49921,
+      "error": null,
+      "blob": "blobs/133ae5fb8cc666a36383ac2d817bed13db2dfce5ff788a6ac503472b09bec752.txt"
+    },
+    {
+      "snapshot_id": 467,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "133ae5fb8cc666a36383ac2d817bed13db2dfce5ff788a6ac503472b09bec752",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 49921,
+      "error": null,
+      "blob": "blobs/133ae5fb8cc666a36383ac2d817bed13db2dfce5ff788a6ac503472b09bec752.txt"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.4ai-domains",
+  "title": "4ai \u2013 premium .ai domains for sale",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.4ai%2Fdomains/versions/latest",
+  "official_source": "https://4ai.ai/for-ai-agents/",
+  "notes": "Search 254 premium .ai domains for sale, get free .ai value estimates and real .ai sales data.",
+  "latest": {
+    "snapshot_id": 409,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "d6d25c30f170997787d554b5689ac031604c30f7d733eab0ed8c67f85d39262c",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 638,
+    "error": null,
+    "blob": "blobs/d6d25c30f170997787d554b5689ac031604c30f7d733eab0ed8c67f85d39262c.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 222,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "d6d25c30f170997787d554b5689ac031604c30f7d733eab0ed8c67f85d39262c",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 638,
+      "error": null,
+      "blob": "blobs/d6d25c30f170997787d554b5689ac031604c30f7d733eab0ed8c67f85d39262c.txt"
+    },
+    {
+      "snapshot_id": 409,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "d6d25c30f170997787d554b5689ac031604c30f7d733eab0ed8c67f85d39262c",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 638,
+      "error": null,
+      "blob": "blobs/d6d25c30f170997787d554b5689ac031604c30f7d733eab0ed8c67f85d39262c.txt"
+    }
+  ],
+  "diffs": []
+}

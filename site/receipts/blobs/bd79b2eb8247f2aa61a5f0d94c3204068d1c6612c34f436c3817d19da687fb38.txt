@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-08-14T04:14:24.243152Z",
+      "status": "active",
+      "statusChangedAt": "2026-08-14T04:14:24.243152Z",
+      "updatedAt": "2026-08-14T04:14:24.243152Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+    "description": "Actwise Ideation helps founders benchmark startup and product ideas before they build.",
+    "name": "ai.actwise/ideation",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://actwise.ai/ideation/mcp/v1"
+      }
+    ],
+    "version": "1.0.0",
+    "websiteUrl": "https://actwise.ai/home/ideation"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "openapi-parliament.uk-now",
+  "title": "Annunciator content API",
+  "kind": "openapi",
+  "url": "https://now-api.parliament.uk/swagger/v1/swagger.json",
+  "official_source": "https://now-api.parliament.uk/swagger/v1/swagger.json",
+  "notes": "APIs.guru parliament.uk:now; categories=['open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 347,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "a006f5fd7520ced8781fcc1cfc2f635b2d8d77fa8e1d8ee109b9b660c2e3e722",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "byte_count": 11045,
+    "error": null,
+    "blob": "blobs/a006f5fd7520ced8781fcc1cfc2f635b2d8d77fa8e1d8ee109b9b660c2e3e722.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 77,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "a006f5fd7520ced8781fcc1cfc2f635b2d8d77fa8e1d8ee109b9b660c2e3e722",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 11045,
+      "error": null,
+      "blob": "blobs/a006f5fd7520ced8781fcc1cfc2f635b2d8d77fa8e1d8ee109b9b660c2e3e722.txt"
+    },
+    {
+      "snapshot_id": 347,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "a006f5fd7520ced8781fcc1cfc2f635b2d8d77fa8e1d8ee109b9b660c2e3e722",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "byte_count": 11045,
+      "error": null,
+      "blob": "blobs/a006f5fd7520ced8781fcc1cfc2f635b2d8d77fa8e1d8ee109b9b660c2e3e722.txt"
+    }
+  ],
+  "diffs": []
+}

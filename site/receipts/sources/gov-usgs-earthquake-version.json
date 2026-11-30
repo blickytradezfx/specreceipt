@@ -1,0 +1,44 @@
+{
+  "id": "gov-usgs-earthquake-version",
+  "title": "USGS FDSN event API version",
+  "kind": "docs",
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/version",
+  "official_source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "notes": "Public official version probe for a long-lived geoscience API.",
+  "latest": {
+    "snapshot_id": 386,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "ea7631cad6eb66f6513481141f44eb159108d5ec659cba16ce60c42d4ef54e9b",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "text/plain;charset=UTF-8",
+    "byte_count": 5,
+    "error": null,
+    "blob": "blobs/ea7631cad6eb66f6513481141f44eb159108d5ec659cba16ce60c42d4ef54e9b.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 7,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "ea7631cad6eb66f6513481141f44eb159108d5ec659cba16ce60c42d4ef54e9b",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/plain;charset=UTF-8",
+      "byte_count": 5,
+      "error": null,
+      "blob": "blobs/ea7631cad6eb66f6513481141f44eb159108d5ec659cba16ce60c42d4ef54e9b.txt"
+    },
+    {
+      "snapshot_id": 386,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "ea7631cad6eb66f6513481141f44eb159108d5ec659cba16ce60c42d4ef54e9b",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "text/plain;charset=UTF-8",
+      "byte_count": 5,
+      "error": null,
+      "blob": "blobs/ea7631cad6eb66f6513481141f44eb159108d5ec659cba16ce60c42d4ef54e9b.txt"
+    }
+  ],
+  "diffs": []
+}

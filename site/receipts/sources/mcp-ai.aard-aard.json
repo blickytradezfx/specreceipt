@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.aard-aard",
+  "title": "Aard",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.aard%2Faard/versions/latest",
+  "official_source": "https://aard.ai/mcp",
+  "notes": "Official statistics from 170+ publishers, resolved from natural language with provenance.",
+  "latest": {
+    "snapshot_id": 414,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "823de0dd71e31dc0d845059dde37935f8b21e5a3733e59002150b9885819d6cc",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 771,
+    "error": null,
+    "blob": "blobs/823de0dd71e31dc0d845059dde37935f8b21e5a3733e59002150b9885819d6cc.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 227,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "823de0dd71e31dc0d845059dde37935f8b21e5a3733e59002150b9885819d6cc",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 771,
+      "error": null,
+      "blob": "blobs/823de0dd71e31dc0d845059dde37935f8b21e5a3733e59002150b9885819d6cc.txt"
+    },
+    {
+      "snapshot_id": 414,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "823de0dd71e31dc0d845059dde37935f8b21e5a3733e59002150b9885819d6cc",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 771,
+      "error": null,
+      "blob": "blobs/823de0dd71e31dc0d845059dde37935f8b21e5a3733e59002150b9885819d6cc.txt"
+    }
+  ],
+  "diffs": []
+}

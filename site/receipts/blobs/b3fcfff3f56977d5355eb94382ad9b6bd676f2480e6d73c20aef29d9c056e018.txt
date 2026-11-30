@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-21T18:01:37.133183Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-21T18:01:37.133183Z",
+      "updatedAt": "2026-11-21T18:01:37.133183Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Google Ads reporting and reviewable change plans using your own Google authorization.",
+    "name": "academy.mycontent/google-ads",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://googleads-mcp.mycontent.academy/mcp"
+      }
+    ],
+    "title": "MyContent Google Ads",
+    "version": "0.1.0",
+    "websiteUrl": "https://googleads-mcp.mycontent.academy/review"
+  }
+}

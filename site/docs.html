@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpecReceipt docs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="stamp">SpecReceipt · documentation</div>
+    <h1>MCP tools, receipts archive, and local HTTP</h1>
+    <p class="lede"><a href="index.html">Home</a> · All answers are receipts with citations. None are safety guarantees.</p>
+  </header>
+  <main>
+    <h2>Public receipts base</h2>
+    <p>The live archive is a static tree on GitHub Pages. A GitHub Action snapshots the allowlist daily, stores a content hash, timestamp, source URL, normalized text, and a unified diff when the hash changes, then publishes this layer. Raw snapshot blobs stay off the site.</p>
+    <pre>https://blickytradezfx.github.io/specreceipt/receipts/index.json
+https://blickytradezfx.github.io/specreceipt/receipts/sources/{source_id}.json
+https://blickytradezfx.github.io/specreceipt/receipts/blobs/{sha256}.txt
+https://blickytradezfx.github.io/specreceipt/receipts/diffs/…</pre>
+    <p>Each source document includes the latest snapshot metadata, a history index, and diff summaries with citations back to the snapshot hashes.</p>
+
+    <h2>MCP</h2>
+    <p>Install from the official MCP Registry name <code>io.github.blickytradezfx/specreceipt</code>, or run the image:</p>
+    <pre>docker run -i --rm ghcr.io/blickytradezfx/specreceipt:0.1.0</pre>
+    <p>From a checkout, with a local catalog or the public archive:</p>
+    <pre>python3 server/mcp_stdio.py
+SPECRECEIPT_RECEIPTS_BASE=https://blickytradezfx.github.io/specreceipt/receipts python3 server/mcp_stdio.py</pre>
+    <p>Tools: <code>what_did_this_say</code> (source, optional date), <code>what_changed</code> (source, optional since), <code>is_this_still_safe_to_call</code> (source, optional operation). Transport is official MCP stdio (<code>Content-Length</code> framing). The image already defaults to the public receipts URL.</p>
+
+    <h2>what_did_this_say</h2>
+    <p><code>source</code> is a source id or URL. Optional <code>date</code> is YYYY-MM-DD or an ISO timestamp. Returns the last successful snapshot on or before that date, or the latest if <code>date</code> is omitted, plus a citation.</p>
+
+    <h2>what_changed</h2>
+    <p><code>source</code> and optional <code>since</code>. Returns stored diffs after that time, with hashes and a diff excerpt.</p>
+
+    <h2>is_this_still_safe_to_call</h2>
+    <p><code>source</code> and optional <code>operation</code> (an OpenAPI <code>operationId</code>, a <code>METHOD /path</code>, or an MCP tool name). The <code>verdict</code> is one of <code>unchanged</code>, <code>changed</code>, <code>listed</code>, <code>missing</code>, or <code>unknown</code>. Read the disclaimer on every response. The name is what agents will search for; the payload does not certify safety.</p>
+
+    <h2>Local HTTP API</h2>
+    <p>Optional, for a machine that already has the project. Default: <code>http://127.0.0.1:8787</code>.</p>
+    <pre>python3 server/http_api.py --port 8787
+curl "http://127.0.0.1:8787/v1/what_did_this_say?source=meta-mcp-registry-openapi"
+curl "http://127.0.0.1:8787/v1/what_changed?source=meta-mcp-registry-openapi&amp;since=2026-11-01"
+curl "http://127.0.0.1:8787/v1/is_this_still_safe_to_call?source=meta-mcp-registry-openapi&amp;operation=getServers"
+curl "http://127.0.0.1:8787/v1/sources"
+curl "http://127.0.0.1:8787/health"</pre>
+    <p>POST to the three tool routes with a JSON body is also accepted.</p>
+
+    <h2>Free tier and paid plans</h2>
+    <p><strong>Free now:</strong> lookups against the public corpus we snapshot, via this receipts archive or the MCP server.</p>
+    <p><strong>Builder $19 / month</strong> and <strong>Office $49 / month</strong> are described only. They are <span class="coming">coming soon</span>. This project does not collect payment or hold keys.</p>
+
+    <h2>Collector</h2>
+    <pre>python3 collector/select_sources.py
+python3 collector/collect.py
+python3 collector/export_receipts.py --out site/receipts</pre>
+    <p>Sources are public OpenAPI files (APIs.guru CC0 copies), official MCP Registry latest-version documents, and a short list of official civic/docs URLs. We honor robots.txt, wait politely between fetches, and do not log in. If a source starts returning 429 or changes its terms, it is dropped from the allowlist.</p>
+  </main>
+  <footer>SpecReceipt · receipts, not guarantees.</footer>
+</body>
+</html>

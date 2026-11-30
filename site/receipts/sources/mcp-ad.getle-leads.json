@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ad.getle-leads",
+  "title": "Getlead",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ad.getle%2Fleads/versions/latest",
+  "official_source": "https://getle.ad/mcp",
+  "notes": "Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.",
+  "latest": {
+    "snapshot_id": 301,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "ba7f8b105ca9c9bf77b26ff5960fa5880b866a2b3c3644934861322043a219e5",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 795,
+    "error": null,
+    "blob": "blobs/ba7f8b105ca9c9bf77b26ff5960fa5880b866a2b3c3644934861322043a219e5.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 27,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "ba7f8b105ca9c9bf77b26ff5960fa5880b866a2b3c3644934861322043a219e5",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 795,
+      "error": null,
+      "blob": "blobs/ba7f8b105ca9c9bf77b26ff5960fa5880b866a2b3c3644934861322043a219e5.txt"
+    },
+    {
+      "snapshot_id": 301,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "ba7f8b105ca9c9bf77b26ff5960fa5880b866a2b3c3644934861322043a219e5",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 795,
+      "error": null,
+      "blob": "blobs/ba7f8b105ca9c9bf77b26ff5960fa5880b866a2b3c3644934861322043a219e5.txt"
+    }
+  ],
+  "diffs": []
+}

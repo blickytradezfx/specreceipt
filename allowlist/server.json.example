@@ -1,0 +1,8 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "REPLACE_WITH_APPROVED_NAMESPACE/specreceipt",
+  "title": "SpecReceipt",
+  "description": "Dated receipts of public API and MCP contracts. Not a safety guarantee.",
+  "version": "0.1.0",
+  "websiteUrl": "REPLACE_WITH_APPROVED_PUBLIC_URL"
+}

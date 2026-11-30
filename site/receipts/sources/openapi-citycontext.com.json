@@ -1,0 +1,22 @@
+{
+  "id": "openapi-citycontext.com",
+  "title": "City Context",
+  "kind": "openapi",
+  "url": "https://www.citycontext.com/swagger/spec.json",
+  "official_source": "https://www.citycontext.com/swagger/spec.json",
+  "notes": "APIs.guru citycontext.com; categories=['open_data']; preferred=1.0.0",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 117,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "source_unreachable",
+      "http_status": null,
+      "content_type": null,
+      "byte_count": null,
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.citycontext.com'. (_ssl.c:1029)"
+    }
+  ],
+  "diffs": []
+}

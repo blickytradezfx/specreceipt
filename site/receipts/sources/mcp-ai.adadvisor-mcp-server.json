@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.adadvisor-mcp-server",
+  "title": "AdAdvisor MCP Server",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adadvisor%2Fmcp-server/versions/latest",
+  "official_source": "https://www.adadvisor.ai?utm_source=mcp-registry",
+  "notes": "Query Meta Ads performance data \u2014 accounts, campaigns, ad sets, ads, metrics & settings.",
+  "latest": {
+    "snapshot_id": 422,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "48c49d32eb573ce199c3e10a71301ec6b2b36f2792dbf993e70536671045c5a3",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 996,
+    "error": null,
+    "blob": "blobs/48c49d32eb573ce199c3e10a71301ec6b2b36f2792dbf993e70536671045c5a3.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 235,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "48c49d32eb573ce199c3e10a71301ec6b2b36f2792dbf993e70536671045c5a3",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 996,
+      "error": null,
+      "blob": "blobs/48c49d32eb573ce199c3e10a71301ec6b2b36f2792dbf993e70536671045c5a3.txt"
+    },
+    {
+      "snapshot_id": 422,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "48c49d32eb573ce199c3e10a71301ec6b2b36f2792dbf993e70536671045c5a3",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 996,
+      "error": null,
+      "blob": "blobs/48c49d32eb573ce199c3e10a71301ec6b2b36f2792dbf993e70536671045c5a3.txt"
+    }
+  ],
+  "diffs": []
+}

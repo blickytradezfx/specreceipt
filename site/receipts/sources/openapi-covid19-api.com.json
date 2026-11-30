@@ -1,0 +1,44 @@
+{
+  "id": "openapi-covid19-api.com",
+  "title": "COVID-19 data API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/covid19-api.com/1.2.6/openapi.json",
+  "official_source": "https://covid19-api.com/docs.json",
+  "notes": "APIs.guru CC0 copy of covid19-api.com; categories=['open_data']; preferred=1.2.6",
+  "latest": {
+    "snapshot_id": 474,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "bac07171103c28372aab787e92cb443a06abfbf8f67b2e06f7e8ec052684ffd0",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 36686,
+    "error": null,
+    "blob": "blobs/bac07171103c28372aab787e92cb443a06abfbf8f67b2e06f7e8ec052684ffd0.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 287,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "bac07171103c28372aab787e92cb443a06abfbf8f67b2e06f7e8ec052684ffd0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 36686,
+      "error": null,
+      "blob": "blobs/bac07171103c28372aab787e92cb443a06abfbf8f67b2e06f7e8ec052684ffd0.txt"
+    },
+    {
+      "snapshot_id": 474,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "bac07171103c28372aab787e92cb443a06abfbf8f67b2e06f7e8ec052684ffd0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 36686,
+      "error": null,
+      "blob": "blobs/bac07171103c28372aab787e92cb443a06abfbf8f67b2e06f7e8ec052684ffd0.txt"
+    }
+  ],
+  "diffs": []
+}

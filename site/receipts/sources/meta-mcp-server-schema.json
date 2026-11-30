@@ -1,0 +1,44 @@
+{
+  "id": "meta-mcp-server-schema",
+  "title": "Official MCP server.json JSON Schema (2025-12-11)",
+  "kind": "docs",
+  "url": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "official_source": "https://modelcontextprotocol.io/registry/about",
+  "notes": "Public schema used by registry entries.",
+  "latest": {
+    "snapshot_id": 396,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "3fba09590c99f61735d234822279f4223fab9e300c0a81e81c91ab62a4114de0",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "byte_count": 22090,
+    "error": null,
+    "blob": "blobs/3fba09590c99f61735d234822279f4223fab9e300c0a81e81c91ab62a4114de0.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 15,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "3fba09590c99f61735d234822279f4223fab9e300c0a81e81c91ab62a4114de0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "byte_count": 22090,
+      "error": null,
+      "blob": "blobs/3fba09590c99f61735d234822279f4223fab9e300c0a81e81c91ab62a4114de0.txt"
+    },
+    {
+      "snapshot_id": 396,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "3fba09590c99f61735d234822279f4223fab9e300c0a81e81c91ab62a4114de0",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "byte_count": 22090,
+      "error": null,
+      "blob": "blobs/3fba09590c99f61735d234822279f4223fab9e300c0a81e81c91ab62a4114de0.txt"
+    }
+  ],
+  "diffs": []
+}

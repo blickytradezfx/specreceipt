@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.adrio-adrio",
+  "title": "Adrio",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adrio%2Fadrio/versions/latest",
+  "official_source": "https://adrio.ai",
+  "notes": "Research competitor Meta ads, manage brand angles and audiences, and brief Spark to create ads.",
+  "latest": {
+    "snapshot_id": 433,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "7cb369be0a617ccc01faa1dc8be53a83a2c656ff1df2a00096b7de9515fa6e82",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 591,
+    "error": null,
+    "blob": "blobs/7cb369be0a617ccc01faa1dc8be53a83a2c656ff1df2a00096b7de9515fa6e82.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 246,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "7cb369be0a617ccc01faa1dc8be53a83a2c656ff1df2a00096b7de9515fa6e82",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 591,
+      "error": null,
+      "blob": "blobs/7cb369be0a617ccc01faa1dc8be53a83a2c656ff1df2a00096b7de9515fa6e82.txt"
+    },
+    {
+      "snapshot_id": 433,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "7cb369be0a617ccc01faa1dc8be53a83a2c656ff1df2a00096b7de9515fa6e82",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 591,
+      "error": null,
+      "blob": "blobs/7cb369be0a617ccc01faa1dc8be53a83a2c656ff1df2a00096b7de9515fa6e82.txt"
+    }
+  ],
+  "diffs": []
+}

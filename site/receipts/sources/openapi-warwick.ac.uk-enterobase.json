@@ -1,0 +1,44 @@
+{
+  "id": "openapi-warwick.ac.uk-enterobase",
+  "title": "Enterobase-API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/warwick.ac.uk/enterobase/v2.0/openapi.json",
+  "official_source": "http://enterobase.warwick.ac.uk/api/v2.0/swagger",
+  "notes": "APIs.guru warwick.ac.uk:enterobase; categories=['open_data']; preferred=v2.0",
+  "latest": {
+    "snapshot_id": 376,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "5c92183b0d15bb4968c12c363ef05699f0c8cae01ac8a15de9eb525c6e53283d",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 75834,
+    "error": null,
+    "blob": "blobs/5c92183b0d15bb4968c12c363ef05699f0c8cae01ac8a15de9eb525c6e53283d.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 114,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "5c92183b0d15bb4968c12c363ef05699f0c8cae01ac8a15de9eb525c6e53283d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 75834,
+      "error": null,
+      "blob": "blobs/5c92183b0d15bb4968c12c363ef05699f0c8cae01ac8a15de9eb525c6e53283d.txt"
+    },
+    {
+      "snapshot_id": 376,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "5c92183b0d15bb4968c12c363ef05699f0c8cae01ac8a15de9eb525c6e53283d",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 75834,
+      "error": null,
+      "blob": "blobs/5c92183b0d15bb4968c12c363ef05699f0c8cae01ac8a15de9eb525c6e53283d.txt"
+    }
+  ],
+  "diffs": []
+}

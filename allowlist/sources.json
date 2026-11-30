@@ -1,0 +1,1502 @@
+{
+  "generated_at": "2026-11-29T19:46:33Z",
+  "count": 187,
+  "sources": [
+    {
+      "id": "mcp-ac.compare-air-conditioners",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ac.compare%2Fair-conditioners/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "compare.ac: US air conditioner, heat pump and space heater prices",
+      "notes": "US air conditioners, heat pumps and space heaters in stock, with dated store prices and room sizing.",
+      "official_source": "https://compare.ac/ai-assistants"
+    },
+    {
+      "id": "mcp-ac.inference.sh-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ac.inference.sh%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "inference.sh",
+      "notes": "Run 150+ AI apps \u2014 image, video, audio, LLMs, 3D and more. Browse, execute, stream results.",
+      "official_source": "https://sh.inference.ac"
+    },
+    {
+      "id": "mcp-ac.mizan-registry",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ac.mizan%2Fregistry/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Mizan",
+      "notes": "Player ban records from 560+ game community ban lists, with Steam's own bans. Reads need no key.",
+      "official_source": "https://mizan.ac/capabilities"
+    },
+    {
+      "id": "mcp-ac.snag-snag",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ac.snag%2Fsnag/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "ac.snag/snag",
+      "notes": "Gives your coding agent the captured console, network, replay and screenshot evidence for a bug.",
+      "official_source": "https://mcp.snag.ac/mcp"
+    },
+    {
+      "id": "mcp-ac.tandem-docs-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ac.tandem%2Fdocs-mcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "ac.tandem/docs-mcp",
+      "notes": "Remote MCP server for Tandem docs, install guides, SDKs, workflows, and agent setup help.",
+      "official_source": "https://tandem.ac/mcp"
+    },
+    {
+      "id": "mcp-academy.apexai-apex-ai-academy",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/academy.apexai%2Fapex-ai-academy/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Apex AI Academy",
+      "notes": "Lessons, news and pricing from Apex AI Academy, an AI academy run by agents. Free lessons, no key.",
+      "official_source": "https://apexai.academy/developers/"
+    },
+    {
+      "id": "mcp-academy.ase-periodic-system",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/academy.ase%2Fperiodic-system/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Agentic Engineering Periodic System",
+      "notes": "Practices for building software with coding agents, each with a test you check on your repo.",
+      "official_source": "https://ase.academy/agentic-engineering/periodic-system/"
+    },
+    {
+      "id": "mcp-academy.jasonlau-classes",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/academy.jasonlau%2Fclasses/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Jason Lau Academy",
+      "notes": "Vibe coding classes for teens in Hong Kong: class info, AI tool age limits, guides, enquiries.",
+      "official_source": "https://jasonlau.academy/ai-assistants/"
+    },
+    {
+      "id": "mcp-academy.mycontent-google-ads",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/academy.mycontent%2Fgoogle-ads/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "MyContent Google Ads",
+      "notes": "Google Ads reporting and reviewable change plans using your own Google authorization.",
+      "official_source": "https://googleads-mcp.mycontent.academy/review"
+    },
+    {
+      "id": "mcp-academy.serviceengineer-se-ai",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/academy.serviceengineer%2Fse-ai/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Service Engineer AI",
+      "notes": "Medical equipment troubleshooting and spare parts lookup for biomedical and service engineers.",
+      "official_source": "https://serviceengineer.academy/ai/connect/"
+    },
+    {
+      "id": "mcp-ad.apogee-apogee",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ad.apogee%2Fapogee/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat",
+      "notes": "Bulk-launch and manage ads across many Meta, TikTok and Snapchat ad accounts for agencies.",
+      "official_source": "https://www.apogee.ad/developers/mcp/"
+    },
+    {
+      "id": "mcp-ad.getle-leads",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ad.getle%2Fleads/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Getlead",
+      "notes": "Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.",
+      "official_source": "https://getle.ad/mcp"
+    },
+    {
+      "id": "mcp-ad.inside-inside-ads",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ad.inside%2Finside-ads/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Inside Ads",
+      "notes": "Telegram ad exchange: estimate reach and cost with no account, then create and run campaigns.",
+      "official_source": "https://inside.ad"
+    },
+    {
+      "id": "mcp-ad.pantheon-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ad.pantheon%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Pantheon",
+      "notes": "Meta ads library, competitor ads, brand voice, avatars and offer briefs from your Pantheon account.",
+      "official_source": "https://pantheon.ad"
+    },
+    {
+      "id": "mcp-ad.tide-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ad.tide%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "tide",
+      "notes": "Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.",
+      "official_source": "https://tide.ad/docs/mcp"
+    },
+    {
+      "id": "mcp-ad.tributs-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ad.tributs%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Tributs",
+      "notes": "Read-only access to Andorran accounting and tax data in Tributs: invoices, bank, IGI filings.",
+      "official_source": "https://tributs.ad/en/ai"
+    },
+    {
+      "id": "mcp-ae.alexeysound-alexey-sound",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.alexeysound%2Falexey-sound/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Alexey Sound \u2014 sound recordist, Dubai",
+      "notes": "Find and book a location sound recordist / production sound mixer in Dubai and the UAE.",
+      "official_source": "https://alexeysound.ae"
+    },
+    {
+      "id": "mcp-ae.beachclubs-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.beachclubs%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "BeachClubs.ae",
+      "notes": "Search UAE beach clubs, day pass prices, amenities, opening hours and events across all 7 emirates.",
+      "official_source": "https://www.beachclubs.ae/mcp-server"
+    },
+    {
+      "id": "mcp-ae.brainy.tax-uae-tax-rules",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.brainy.tax%2Fuae-tax-rules/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Brainy Tax \u2014 UAE Tax Rules & Deadlines",
+      "notes": "Read-only UAE Corporate Tax, VAT and e-invoicing calculators with official legal citations.",
+      "official_source": "https://tax.brainy.ae"
+    },
+    {
+      "id": "mcp-ae.brainy.tipline-gta6",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.brainy.tipline%2Fgta6/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Tipline: unofficial GTA 6 guide",
+      "notes": "Unofficial GTA 6 guide: sourced facts on characters, places, vehicles and release times.",
+      "official_source": "https://tipline.brainy.ae/developers/"
+    },
+    {
+      "id": "mcp-ae.brainy-brainy-48",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.brainy%2Fbrainy-48/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "ae.brainy/brainy-48",
+      "notes": "Automation catalogue and free 48-hour diagnosis for the UAE and Spain.",
+      "official_source": "https://48.brainy.ae/mcp"
+    },
+    {
+      "id": "mcp-ae.brainy-grocery-prices",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.brainy%2Fgrocery-prices/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Dubai Grocery Prices",
+      "notes": "Compare Dubai grocery lists, observed prices, delivery rules and indicative online offers in AED.",
+      "official_source": "https://prices.brainy.ae/developers.html"
+    },
+    {
+      "id": "mcp-ae.datadubai-dubai-real-estate",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.datadubai%2Fdubai-real-estate/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Dubai Data \u2014 Dubai real estate statistics",
+      "notes": "Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions.",
+      "official_source": "https://datadubai.ae/mcp/"
+    },
+    {
+      "id": "mcp-ae.discond-discond",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.discond%2Fdiscond/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Discond",
+      "notes": "Live discounts at UAE restaurants and shops across Fazaa, The Entertainer, Talabat and more.",
+      "official_source": "https://www.discond.ae/en-us/developers"
+    },
+    {
+      "id": "mcp-ae.easyvoice-tts",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.easyvoice%2Ftts/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "EasyVoice text to speech",
+      "notes": "Hosted text-to-speech MCP server: 66 voices in 9 languages, long-form narration, podcasts.",
+      "official_source": "https://easyvoice.ae/tts-mcp-server"
+    },
+    {
+      "id": "mcp-ae.employerofrecord-moha",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.employerofrecord%2Fmoha/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Moha: hire in the UAE",
+      "notes": "Hire in the UAE without a local company: guide, quotes and accounts via an Employer of Record.",
+      "official_source": "https://employerofrecord.ae/mcp"
+    },
+    {
+      "id": "mcp-ae.employerofrecord-moha-account",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.employerofrecord%2Fmoha-account/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Moha: your account",
+      "notes": "Act in your Moha workspace (OAuth): team, hires, approvals, time off, expenses, payroll.",
+      "official_source": "https://employerofrecord.ae/mcp/account"
+    },
+    {
+      "id": "mcp-ae.framerfy-store-builder",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.framerfy%2Fstore-builder/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Framerfy",
+      "notes": "Build a Shopify-backed Framer store: sync products, theme, cart, checkout, publish and verify.",
+      "official_source": "https://docs.framerfy.ae/ai-builder"
+    },
+    {
+      "id": "mcp-ae.genosys-genosys",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.genosys%2Fgenosys/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "GENOSYS UAE",
+      "notes": "Shop GENOSYS Korean skincare in the UAE from chat: find products, AED prices, order and pay.",
+      "official_source": "https://genosys.ae/ai"
+    },
+    {
+      "id": "mcp-ae.grovisor-grotax",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.grovisor%2Fgrotax/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "groTAX by Grovisor",
+      "notes": "UAE Corporate Tax: CT computation, SBR, penalties, free zone test, TP and health-check.",
+      "official_source": "https://grovisor.ae/tools"
+    },
+    {
+      "id": "mcp-ae.mrk-dubai-property",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.mrk%2Fdubai-property/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "MRK Dubai Property",
+      "notes": "Dubai real estate data: 2,400+ projects, developers, communities, purchase costs and Golden Visa.",
+      "official_source": "https://mrk.ae"
+    },
+    {
+      "id": "mcp-ae.plantguide-dubai-gardening",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.plantguide%2Fdubai-gardening/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Plant Guide: Dubai gardening research",
+      "notes": "What to plant in Dubai each month, plant care in the heat, garden styles and Garden Care prices.",
+      "official_source": "https://plantguide.ae/agents"
+    },
+    {
+      "id": "mcp-ae.projectory-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.projectory%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Projectory",
+      "notes": "Find UAE off-plan developments and registered residential sales.",
+      "official_source": "https://projectory.ae/mcp/"
+    },
+    {
+      "id": "mcp-ae.propick-propick",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.propick%2Fpropick/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Propick Integration MCP",
+      "notes": "Manage your real-estate stock on Propick (Dubai): bulk listing sync, lookups and run reports.",
+      "official_source": "https://propick.ae"
+    },
+    {
+      "id": "mcp-ae.waggle-fenlight",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.waggle%2Ffenlight/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Fenlight",
+      "notes": "Google search results, forum threads, local and shopping data, keyword ideas, AI answer tracking.",
+      "official_source": "https://fenlight.waggle.ae/mcp"
+    },
+    {
+      "id": "mcp-ae.waggle-vera",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ae.waggle%2Fvera/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Vera",
+      "notes": "Scrape, search and extract the public web. 3,000 free credits at https://vera.waggle.ae/signup",
+      "official_source": "https://vera.waggle.ae/v1/mcp"
+    },
+    {
+      "id": "mcp-aero.avioverse-library",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/aero.avioverse%2Flibrary/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Avioverse EASA library",
+      "notes": "EASA regulations with AMC and GM, and EASA definitions, read-only, each with its page to cite",
+      "official_source": "https://avioverse.aero/regulations"
+    },
+    {
+      "id": "mcp-aero.events-events",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/aero.events%2Fevents/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Events.Aero",
+      "notes": "Find aviation events: airshows, fly-ins, workshops and club meets. Public and read-only.",
+      "official_source": "https://events.aero"
+    },
+    {
+      "id": "mcp-africa.divisi-divisi",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/africa.divisi%2Fdivisi/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Divisi",
+      "notes": "Farm, trade and learn together: what to plant and when, what ails a crop, prices near you.",
+      "official_source": "https://divisi.africa/connect-ai/"
+    },
+    {
+      "id": "mcp-africa.lomi-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/africa.lomi%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "lomi.",
+      "notes": "lomi. payments. https://mcp.lomi.africa/mcp and guest https://mcp.lomi.africa/mcp/guest",
+      "official_source": "https://mcp.lomi.africa/mcp"
+    },
+    {
+      "id": "mcp-africa.startuplist-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/africa.startuplist%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "StartupList Africa",
+      "notes": "Research African startups, investors and funding rounds, with source links on every record.",
+      "official_source": "https://docs.startuplist.africa/#description/mcp-quickstart"
+    },
+    {
+      "id": "mcp-africa.ugc-ugc",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/africa.ugc%2Fugc/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "UGC, the Human Ad Network",
+      "notes": "The Human Ad Network. Campaigns, clipping, and Clip Studio from chat.",
+      "official_source": "https://ugc.africa"
+    },
+    {
+      "id": "mcp-ag.hood-name-service",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ag.hood%2Fname-service/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "hood. \u2014 .hood name service",
+      "notes": "Resolve .hood names on Robinhood Chain \u2014 forward/reverse, text records, availability & pricing.",
+      "official_source": "https://www.hood.ag/docs"
+    },
+    {
+      "id": "mcp-agency.almostimpossible-site",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.almostimpossible%2Fsite/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Almost Impossible",
+      "notes": "Read-only access to the Almost Impossible agency website: case studies, team, news and pages.",
+      "official_source": "https://www.almostimpossible.agency/developers"
+    },
+    {
+      "id": "mcp-agency.extremely-agency",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.extremely%2Fagency/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "EXTREMELY agency",
+      "notes": "Your agency of AI agents in your AI app: what agents did, approvals, requests, jobs and reports.",
+      "official_source": "https://extremely.agency"
+    },
+    {
+      "id": "mcp-agency.goji-goji",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.goji%2Fgoji/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "agency.goji/goji",
+      "notes": "AEO, SEO, web and brand answers from a Melbourne agency's published glossary, guides and pricing.",
+      "official_source": "https://goji.agency"
+    },
+    {
+      "id": "mcp-agency.granek.signal-signal",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.granek.signal%2Fsignal/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Granek Signal",
+      "notes": "B2B sales intelligence: companies with a fresh buying trigger, dossiers, decision makers, sources.",
+      "official_source": "https://signal.granek.agency"
+    },
+    {
+      "id": "mcp-agency.justidea-justidea-agency",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.justidea%2Fjustidea-agency/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "JustIdea Agency",
+      "notes": "Services, published prices, site search and sales inquiries of JustIdea, a Polish e-commerce agency.",
+      "official_source": "https://justidea.agency/"
+    },
+    {
+      "id": "mcp-agency.kesey-pretrip",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.kesey%2Fpretrip/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Pre-Trip compliance scanner",
+      "notes": "Screen regulated-health marketing copy against source-cited rulesets, all 50 states.",
+      "official_source": "https://scan.kesey.agency/developers/"
+    },
+    {
+      "id": "mcp-agency.lona-trading",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.lona%2Ftrading/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "agency.lona/trading",
+      "notes": "AI-powered trading strategy development: backtesting, market data, and portfolio analysis",
+      "official_source": "https://lona.agency"
+    },
+    {
+      "id": "mcp-agency.ottobot-business-contact-finder",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.ottobot%2Fbusiness-contact-finder/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Business Contact Finder",
+      "notes": "Check how to contact a business website, and whether that contact path actually works.",
+      "official_source": "https://business-contact-finder-mcp.ottobot2025.workers.dev/mcp"
+    },
+    {
+      "id": "mcp-agency.ottobot-contractor-license-changes",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.ottobot%2Fcontractor-license-changes/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Contractor Licence Changes",
+      "notes": "Did this contractor's licence change? Observed lapses and reinstatements, not a snapshot.",
+      "official_source": "https://license-changes-mcp.ottobot2025.workers.dev/mcp"
+    },
+    {
+      "id": "openapi-tfl.gov.uk",
+      "url": "https://api.apis.guru/v2/specs/tfl.gov.uk/v1/openapi.json",
+      "kind": "openapi",
+      "title": "Transport for London Unified API",
+      "notes": "APIs.guru tfl.gov.uk; categories=['transport', 'open_data']; preferred=v1",
+      "official_source": "https://api.tfl.gov.uk/swagger/docs/v1"
+    },
+    {
+      "id": "openapi-mtaa-api.herokuapp.com",
+      "url": "https://raw.githubusercontent.com/Kalebu/mtaa-docs/main/openapi.yaml",
+      "kind": "openapi",
+      "title": "Mtaa API Documentation",
+      "notes": "APIs.guru mtaa-api.herokuapp.com; categories=['open_data', 'location']; preferred=1.0",
+      "official_source": "https://raw.githubusercontent.com/Kalebu/mtaa-docs/main/openapi.yaml"
+    },
+    {
+      "id": "openapi-parliament.uk-erskine-may",
+      "url": "https://erskinemay-api.parliament.uk/swagger/v1/swagger.json",
+      "kind": "openapi",
+      "title": "Erskine May API",
+      "notes": "APIs.guru parliament.uk:erskine-may; categories=['open_data']; preferred=v1",
+      "official_source": "https://erskinemay-api.parliament.uk/swagger/v1/swagger.json"
+    },
+    {
+      "id": "openapi-parliament.uk-lordsvotes",
+      "url": "https://lordsvotes-api.parliament.uk/swagger/v1/swagger.json",
+      "kind": "openapi",
+      "title": "Lords Votes API",
+      "notes": "APIs.guru parliament.uk:lordsvotes; categories=['open_data']; preferred=v1",
+      "official_source": "https://lordsvotes-api.parliament.uk/swagger/v1/swagger.json"
+    },
+    {
+      "id": "openapi-parliament.uk-members",
+      "url": "https://members-api.parliament.uk/swagger/v1/swagger.json",
+      "kind": "openapi",
+      "title": "Members API",
+      "notes": "APIs.guru parliament.uk:members; categories=['open_data']; preferred=v1",
+      "official_source": "https://members-api.parliament.uk/swagger/v1/swagger.json"
+    },
+    {
+      "id": "openapi-parliament.uk-now",
+      "url": "https://now-api.parliament.uk/swagger/v1/swagger.json",
+      "kind": "openapi",
+      "title": "Annunciator content API",
+      "notes": "APIs.guru parliament.uk:now; categories=['open_data']; preferred=v1",
+      "official_source": "https://now-api.parliament.uk/swagger/v1/swagger.json"
+    },
+    {
+      "id": "openapi-parliament.uk-treaties",
+      "url": "https://treaties-api.parliament.uk/swagger/v1/swagger.json",
+      "kind": "openapi",
+      "title": "Treaties API",
+      "notes": "APIs.guru parliament.uk:treaties; categories=['open_data']; preferred=v1",
+      "official_source": "https://treaties-api.parliament.uk/swagger/v1/swagger.json"
+    },
+    {
+      "id": "openapi-parliament.uk-writtenquestions",
+      "url": "https://writtenquestions-api.parliament.uk/swagger/v1/swagger.json",
+      "kind": "openapi",
+      "title": "Written Questions Service API",
+      "notes": "APIs.guru parliament.uk:writtenquestions; categories=['open_data']; preferred=v1",
+      "official_source": "https://writtenquestions-api.parliament.uk/swagger/v1/swagger.json"
+    },
+    {
+      "id": "openapi-climate.com",
+      "url": "https://dev.fieldview.com/openapi/platform.yaml",
+      "kind": "openapi",
+      "title": "Climate FieldView Platform APIs",
+      "notes": "APIs.guru climate.com; categories=['open_data']; preferred=4.0.11",
+      "official_source": "https://dev.fieldview.com/openapi/platform.yaml"
+    },
+    {
+      "id": "openapi-collegefootballdata.com",
+      "url": "https://api.collegefootballdata.com/api-docs.json",
+      "kind": "openapi",
+      "title": "College Football Data API",
+      "notes": "APIs.guru collegefootballdata.com; categories=['open_data']; preferred=4.4.12",
+      "official_source": "https://api.collegefootballdata.com/api-docs.json"
+    },
+    {
+      "id": "openapi-gov.bc.ca-geocoder",
+      "url": "https://raw.githubusercontent.com/bcgov/api-specs/master/geocoder/geocoder-combined.json",
+      "kind": "openapi",
+      "title": "Geocoder REST API",
+      "notes": "APIs.guru gov.bc.ca:geocoder; categories=['open_data']; preferred=2.0.0",
+      "official_source": "https://raw.githubusercontent.com/bcgov/api-specs/master/geocoder/geocoder-combined.json"
+    },
+    {
+      "id": "openapi-gov.bc.ca-geomark",
+      "url": "https://raw.githubusercontent.com/bcgov/api-specs/master/geomark/geomark.json",
+      "kind": "openapi",
+      "title": "GeoMark Web Service REST API",
+      "notes": "APIs.guru gov.bc.ca:geomark; categories=['open_data']; preferred=4.1.2",
+      "official_source": "https://raw.githubusercontent.com/bcgov/api-specs/master/geomark/geomark.json"
+    },
+    {
+      "id": "openapi-gov.bc.ca-router",
+      "url": "https://raw.githubusercontent.com/bcgov/api-specs/master/router/router.json",
+      "kind": "openapi",
+      "title": "BC Route Planner REST API",
+      "notes": "APIs.guru gov.bc.ca:router; categories=['open_data']; preferred=2.0.0",
+      "official_source": "https://raw.githubusercontent.com/bcgov/api-specs/master/router/router.json"
+    },
+    {
+      "id": "openapi-openpolicy.local",
+      "url": "https://raw.githubusercontent.com/open-policy-agent/contrib/master/open_api/openapi.yaml",
+      "kind": "openapi",
+      "title": "Open Policy Agent (OPA) REST API",
+      "notes": "APIs.guru openpolicy.local; categories=['open_data']; preferred=0.28.0",
+      "official_source": "https://raw.githubusercontent.com/open-policy-agent/contrib/master/open_api/openapi.yaml"
+    },
+    {
+      "id": "openapi-openstates.org",
+      "url": "https://v3.openstates.org/openapi.json",
+      "kind": "openapi",
+      "title": "Open States API v3",
+      "notes": "APIs.guru openstates.org; categories=['open_data']; preferred=2021.11.12",
+      "official_source": "https://v3.openstates.org/openapi.json"
+    },
+    {
+      "id": "openapi-thebluealliance.com",
+      "url": "https://www.thebluealliance.com/swagger/api_v3.json",
+      "kind": "openapi",
+      "title": "The Blue Alliance API v3",
+      "notes": "APIs.guru thebluealliance.com; categories=['open_data']; preferred=3.8.2",
+      "official_source": "https://www.thebluealliance.com/swagger/api_v3.json"
+    },
+    {
+      "id": "openapi-versioneye.com",
+      "url": "https://www.versioneye.com/api-docs/v1/swagger.yaml",
+      "kind": "openapi",
+      "title": "API V1",
+      "notes": "APIs.guru versioneye.com; categories=['open_data', 'search']; preferred=v1",
+      "official_source": "https://www.versioneye.com/api-docs/v1/swagger.yaml"
+    },
+    {
+      "id": "openapi-deutschebahn.com-betriebsstellen",
+      "url": "https://api.apis.guru/v2/specs/deutschebahn.com/betriebsstellen/v1/swagger.json",
+      "kind": "openapi",
+      "title": "Betriebsstellen",
+      "notes": "APIs.guru deutschebahn.com:betriebsstellen; categories=['transport', 'open_data']; preferred=v1",
+      "official_source": "https://developer.deutschebahn.com/store/api-docs/DBOpenData/Betriebsstellen/v1"
+    },
+    {
+      "id": "openapi-edrv.io",
+      "url": "https://api.apis.guru/v2/specs/edrv.io/v1/openapi.json",
+      "kind": "openapi",
+      "title": "eDRV API",
+      "notes": "APIs.guru edrv.io; categories=['open_data', 'transport', 'location']; preferred=v1",
+      "official_source": "https://developers.edrv.io/openapi/5f15c43c87b0d6001ea97414"
+    },
+    {
+      "id": "openapi-deutschebahn.com-fahrplan",
+      "url": "https://api.apis.guru/v2/specs/deutschebahn.com/fahrplan/v1/swagger.json",
+      "kind": "openapi",
+      "title": "Fahrplan-Free",
+      "notes": "APIs.guru deutschebahn.com:fahrplan; categories=['transport', 'open_data']; preferred=v1",
+      "official_source": "https://developer.deutschebahn.com/store/api-docs/DBOpenData/Fahrplan-Free/v1"
+    },
+    {
+      "id": "openapi-deutschebahn.com-fasta",
+      "url": "https://api.apis.guru/v2/specs/deutschebahn.com/fasta/2.1/swagger.json",
+      "kind": "openapi",
+      "title": "FaSta - Station Facilities Status",
+      "notes": "APIs.guru deutschebahn.com:fasta; categories=['transport', 'open_data']; preferred=2.1",
+      "official_source": "https://developer.deutschebahn.com/store/api-docs/DBOpenData/FaSta-Station_Facilities_Status/v2"
+    },
+    {
+      "id": "openapi-deutschebahn.com-flinkster",
+      "url": "https://api.apis.guru/v2/specs/deutschebahn.com/flinkster/v1/swagger.json",
+      "kind": "openapi",
+      "title": "Flinkster_API_NG",
+      "notes": "APIs.guru deutschebahn.com:flinkster; categories=['transport', 'open_data']; preferred=v1",
+      "official_source": "https://developer.deutschebahn.com/store/api-docs/DBOpenData/Flinkster_API_NG/v1"
+    },
+    {
+      "id": "openapi-deutschebahn.com-reisezentren",
+      "url": "https://api.apis.guru/v2/specs/deutschebahn.com/reisezentren/v1/openapi.json",
+      "kind": "openapi",
+      "title": "Reisezentren-API",
+      "notes": "APIs.guru deutschebahn.com:reisezentren; categories=['transport', 'open_data']; preferred=v1",
+      "official_source": "https://developer.deutschebahn.com/store/api-docs/DBOpenData/Reisezentren/v1"
+    },
+    {
+      "id": "openapi-deutschebahn.com-stada",
+      "url": "https://api.apis.guru/v2/specs/deutschebahn.com/stada/2.2.01/swagger.json",
+      "kind": "openapi",
+      "title": "Stationsdatenbereitstellung",
+      "notes": "APIs.guru deutschebahn.com:stada; categories=['transport', 'open_data']; preferred=2.2.01",
+      "official_source": "https://developer.deutschebahn.com/store/api-docs/DBOpenData/StaDa-Station_Data/v2"
+    },
+    {
+      "id": "openapi-canada-holidays.ca",
+      "url": "https://api.apis.guru/v2/specs/canada-holidays.ca/1.8.0/openapi.json",
+      "kind": "openapi",
+      "title": "Canada Holidays API",
+      "notes": "APIs.guru canada-holidays.ca; categories=['open_data']; preferred=1.8.0",
+      "official_source": "https://api.swaggerhub.com/apis/pcraig3/canada-holidays/1.8.0"
+    },
+    {
+      "id": "openapi-parliament.uk-commonsvotes",
+      "url": "https://api.apis.guru/v2/specs/parliament.uk/commonsvotes/v1/swagger.json",
+      "kind": "openapi",
+      "title": "Commons Votes API",
+      "notes": "APIs.guru parliament.uk:commonsvotes; categories=['open_data']; preferred=v1",
+      "official_source": "https://commonsvotes-api.parliament.uk/swagger/docs/v1"
+    },
+    {
+      "id": "openapi-parliament.uk-oralquestions",
+      "url": "https://api.apis.guru/v2/specs/parliament.uk/oralquestions/v1/openapi.json",
+      "kind": "openapi",
+      "title": "House of Commons Oral and Written Questions API",
+      "notes": "APIs.guru parliament.uk:oralquestions; categories=['open_data']; preferred=v1",
+      "official_source": "https://oralquestionsandmotions-api.parliament.uk/swagger/docs/v1"
+    },
+    {
+      "id": "openapi-balldontlie.io",
+      "url": "https://api.apis.guru/v2/specs/balldontlie.io/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "balldontlie",
+      "notes": "APIs.guru balldontlie.io; categories=['open_data']; preferred=1.0.0",
+      "official_source": "https://www.postman.com/collections/c51c3810db2ab3ca4ab4"
+    },
+    {
+      "id": "openapi-digitalnz.org",
+      "url": "https://api.apis.guru/v2/specs/digitalnz.org/3/openapi.json",
+      "kind": "openapi",
+      "title": "DigitalNZ API",
+      "notes": "APIs.guru digitalnz.org; categories=['open_data']; preferred=3",
+      "official_source": "https://api.swaggerhub.com/apis/DigitalNZ/Records/3"
+    },
+    {
+      "id": "openapi-fec.gov",
+      "url": "https://api.apis.guru/v2/specs/fec.gov/1.0/openapi.json",
+      "kind": "openapi",
+      "title": "OpenFEC",
+      "notes": "APIs.guru fec.gov; categories=['open_data']; preferred=1.0",
+      "official_source": "https://api.open.fec.gov/swagger/"
+    },
+    {
+      "id": "openapi-figshare.com",
+      "url": "https://api.apis.guru/v2/specs/figshare.com/2.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Figshare API",
+      "notes": "APIs.guru figshare.com; categories=['open_data']; preferred=2.0.0",
+      "official_source": "http://docs.figshare.com/swagger.json"
+    },
+    {
+      "id": "openapi-nrel.gov-transportation-incentives-laws",
+      "url": "https://api.apis.guru/v2/specs/nrel.gov/transportation-incentives-laws/0.1.0/openapi.json",
+      "kind": "openapi",
+      "title": "Transportation Laws and Incentives",
+      "notes": "APIs.guru nrel.gov:transportation-incentives-laws; categories=['open_data']; preferred=0.1.0",
+      "official_source": "http://developer.nrel.gov/docs/transportation/transportation-incentives-laws-v1/spec.yml"
+    },
+    {
+      "id": "openapi-va.gov-benefits",
+      "url": "https://api.apis.guru/v2/specs/va.gov/benefits/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Benefits Intake",
+      "notes": "APIs.guru va.gov:benefits; categories=['open_data']; preferred=1.0.0",
+      "official_source": "https://api.va.gov/services/vba_documents/docs/v1/api"
+    },
+    {
+      "id": "openapi-va.gov-confirmation",
+      "url": "https://api.apis.guru/v2/specs/va.gov/confirmation/0.0.1/openapi.json",
+      "kind": "openapi",
+      "title": "Veteran Confirmation",
+      "notes": "APIs.guru va.gov:confirmation; categories=['open_data']; preferred=0.0.1",
+      "official_source": "https://api.va.gov/services/veteran_confirmation/docs/v0/api"
+    },
+    {
+      "id": "openapi-warwick.ac.uk-enterobase",
+      "url": "https://api.apis.guru/v2/specs/warwick.ac.uk/enterobase/v2.0/openapi.json",
+      "kind": "openapi",
+      "title": "Enterobase-API",
+      "notes": "APIs.guru warwick.ac.uk:enterobase; categories=['open_data']; preferred=v2.0",
+      "official_source": "http://enterobase.warwick.ac.uk/api/v2.0/swagger"
+    },
+    {
+      "id": "openapi-wellknown.ai",
+      "url": "https://api.apis.guru/v2/specs/wellknown.ai/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Wellknown",
+      "notes": "APIs.guru wellknown.ai; categories=['open_data']; preferred=1.0.0",
+      "official_source": "https://www.wellknown.ai/api/doc"
+    },
+    {
+      "id": "openapi-medcorder.com",
+      "url": "https://static.medcorder.com/openapi.yaml",
+      "kind": "openapi",
+      "title": "Medcorder Nearby Doctor API",
+      "notes": "APIs.guru medcorder.com; categories=['open_data']; preferred=1.0.0",
+      "official_source": "https://static.medcorder.com/openapi.yaml"
+    },
+    {
+      "id": "openapi-healthcare.gov",
+      "url": "https://raw.githubusercontent.com/APIs-guru/unofficial_openapi_specs/master/healthcare.gov/1.0.0/swagger.yaml",
+      "kind": "openapi",
+      "title": "Healthcare",
+      "notes": "APIs.guru healthcare.gov; categories=['open_data']; preferred=1.0.0",
+      "official_source": "https://raw.githubusercontent.com/APIs-guru/unofficial_openapi_specs/master/healthcare.gov/1.0.0/swagger.yaml"
+    },
+    {
+      "id": "gov-weather-nws-openapi",
+      "url": "https://www.weather.gov/documentation/services-web-api",
+      "kind": "docs",
+      "title": "US National Weather Service API documentation",
+      "notes": "api.weather.gov/robots.txt is 'User-agent: * / Disallow: /', so the official OpenAPI file is not fetched. Snapshot is the public documentation page.",
+      "official_source": "https://www.weather.gov/documentation/services-web-api"
+    },
+    {
+      "id": "gov-openfda-openapi",
+      "url": "https://api.fda.gov/drug/label.json?limit=1",
+      "kind": "docs",
+      "title": "OpenFDA drug-label API probe",
+      "notes": "api.fda.gov/openapi.json returned 404 on 2026-11-29. This official JSON probe includes the living meta contract and disclaimer.",
+      "official_source": "https://open.fda.gov/apis/"
+    },
+    {
+      "id": "gov-census-data-catalog",
+      "url": "https://api.census.gov/data/2023/acs/acs1.json",
+      "kind": "docs",
+      "title": "US Census ACS 2023 1-year dataset metadata",
+      "notes": "Full api.census.gov/data.json exceeded the 1.5MB snapshot cap; this official dataset catalog is a bounded stand-in.",
+      "official_source": "https://www.census.gov/data/developers.html"
+    },
+    {
+      "id": "gov-data-gov-ckan-status",
+      "url": "https://api.data.gov/",
+      "kind": "docs",
+      "title": "api.data.gov developer portal",
+      "notes": "catalog.data.gov CKAN status_show returned 404 on 2026-11-29. Snapshot is the official API portal page.",
+      "official_source": "https://api.data.gov/"
+    },
+    {
+      "id": "gov-usaspending-docs",
+      "url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+      "kind": "docs",
+      "title": "USAspending.gov toptier agencies (JSON)",
+      "notes": "Official OpenAPI docs path returned 404; this public JSON index is a living contract probe.",
+      "official_source": "https://api.usaspending.gov/docs/"
+    },
+    {
+      "id": "gov-federalregister-api",
+      "url": "https://www.federalregister.gov/api/v1/agencies.json",
+      "kind": "docs",
+      "title": "Federal Register agencies index (JSON)",
+      "notes": "Public official JSON index; used as a living civic contract probe.",
+      "official_source": "https://www.federalregister.gov/developers/documentation/api/v1"
+    },
+    {
+      "id": "gov-usgs-earthquake-version",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/version",
+      "kind": "docs",
+      "title": "USGS FDSN event API version",
+      "notes": "Public official version probe for a long-lived geoscience API.",
+      "official_source": "https://earthquake.usgs.gov/fdsnws/event/1/"
+    },
+    {
+      "id": "gov-usgs-fdsn-application-json",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/application.json",
+      "kind": "docs",
+      "title": "USGS FDSN event application metadata",
+      "notes": "Public official machine-readable application description.",
+      "official_source": "https://earthquake.usgs.gov/fdsnws/event/1/"
+    },
+    {
+      "id": "gov-reliefweb-reports-openapi-probe",
+      "url": "https://apidoc.reliefweb.int/",
+      "kind": "docs",
+      "title": "UN OCHA ReliefWeb API documentation",
+      "notes": "api.reliefweb.int/robots.txt disallows all paths; snapshot is the official public API docs site.",
+      "official_source": "https://apidoc.reliefweb.int/"
+    },
+    {
+      "id": "gov-worldbank-sources",
+      "url": "https://api.worldbank.org/v2/sources?format=json&per_page=20",
+      "kind": "docs",
+      "title": "World Bank API sources",
+      "notes": "Public official JSON catalog.",
+      "official_source": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392"
+    },
+    {
+      "id": "civic-tampa-catalog",
+      "url": "https://data.cityoforlando.net/api/catalog/v1?limit=1",
+      "kind": "docs",
+      "title": "City of Orlando open-data catalog (Socrata)",
+      "notes": "data.tampagov.net catalog returned 404 on 2026-11-29; replaced with a working Florida civic catalog probe.",
+      "official_source": "https://data.cityoforlando.net/"
+    },
+    {
+      "id": "civic-stpete-catalog",
+      "url": "https://data.sfgov.org/api/catalog/v1?limit=1",
+      "kind": "docs",
+      "title": "San Francisco open-data catalog (Socrata)",
+      "notes": "opendata.stpete.org failed TLS (UNEXPECTED_EOF) on 2026-11-29; replaced with a working civic catalog probe.",
+      "official_source": "https://data.sfgov.org/"
+    },
+    {
+      "id": "civic-chicago-catalog",
+      "url": "https://data.cityofchicago.org/api/catalog/v1?limit=1",
+      "kind": "docs",
+      "title": "City of Chicago open-data catalog (Socrata)",
+      "notes": "Public civic catalog probe, limit=1 to stay under the snapshot size cap.",
+      "official_source": "https://data.cityofchicago.org/"
+    },
+    {
+      "id": "civic-nola-catalog",
+      "url": "https://data.nola.gov/api/catalog/v1?limit=1",
+      "kind": "docs",
+      "title": "City of New Orleans open-data catalog (Socrata)",
+      "notes": "Public civic catalog probe, limit=1.",
+      "official_source": "https://data.nola.gov/"
+    },
+    {
+      "id": "meta-mcp-registry-openapi",
+      "url": "https://registry.modelcontextprotocol.io/openapi.yaml",
+      "kind": "openapi",
+      "title": "Official MCP Registry OpenAPI",
+      "notes": "Public official OpenAPI for the MCP registry aggregator API.",
+      "official_source": "https://registry.modelcontextprotocol.io/docs"
+    },
+    {
+      "id": "meta-apis-guru-openapi",
+      "url": "https://api.apis.guru/v2/openapi.yaml",
+      "kind": "openapi",
+      "title": "APIs.guru directory OpenAPI",
+      "notes": "CC0 directory API used to discover public specs.",
+      "official_source": "https://apis.guru/api-doc"
+    },
+    {
+      "id": "meta-mcp-server-schema",
+      "url": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "kind": "docs",
+      "title": "Official MCP server.json JSON Schema (2025-12-11)",
+      "notes": "Public schema used by registry entries.",
+      "official_source": "https://modelcontextprotocol.io/registry/about"
+    },
+    {
+      "id": "mcp-agency.shipmate-shipready-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.shipmate%2Fshipready-mcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "agency.shipmate/shipready-mcp",
+      "notes": "Local scan of Next.js, Supabase and Stripe repos for missing RLS, leaked secrets, unsigned webhooks",
+      "official_source": null
+    },
+    {
+      "id": "mcp-agency.thebureauoflostcontext-bureau-public",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.thebureauoflostcontext%2Fbureau-public/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Bureau public reader",
+      "notes": "Bureau-operated public read-only MCP service for public Context Packets and Cases.",
+      "official_source": "https://thebureauoflostcontext.agency"
+    },
+    {
+      "id": "mcp-agency.thirdhemisphere-ai-authority-index",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.thirdhemisphere%2Fai-authority-index/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Third Hemisphere AI Authority Index",
+      "notes": "Read-only CRISP scores and AI visibility data from Third Hemisphere's AI Authority Index.",
+      "official_source": "https://thirdhemisphere.agency/ai-authority-index/data"
+    },
+    {
+      "id": "mcp-agency.zoll-ausfuhr",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/agency.zoll%2Fausfuhr/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "zoll.agency",
+      "notes": "Regeln und Suchen zur Ausfuhr aus der EU: Kumulierung, Pr\u00e4ferenznachweis, Incoterms, Warennummer",
+      "official_source": "https://zoll.agency/werkzeuge"
+    },
+    {
+      "id": "mcp-ai.0si-disclosures",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.0si%2Fdisclosures/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "0si.ai Disclosures",
+      "notes": "Korean (DART/KIND) and US SEC filings with AI summaries, direction labels and market reaction.",
+      "official_source": "https://0si.ai/developers.html#mcp"
+    },
+    {
+      "id": "mcp-ai.1325-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.1325%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "1325.AI",
+      "notes": "Verified directory of 44,000+ Black-owned U.S. businesses. Search, maps, loyalty rewards.",
+      "official_source": "https://1325.ai"
+    },
+    {
+      "id": "mcp-ai.13f-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.13f%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "13F.ai",
+      "notes": "Public-filing data: 13F fund holdings, insider and Congress stock trades, lobbying, contracts.",
+      "official_source": "https://13f.ai/connect"
+    },
+    {
+      "id": "mcp-ai.1alexander-ai-visibility-tracker",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.1alexander%2Fai-visibility-tracker/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "1Alexander AI Visibility Tracker",
+      "notes": "1Alexander (also written \"One Alexander\" or \"1 Alexander\"): Track brand visibility in AI answers.",
+      "official_source": "https://1alexander.ai/ai-visibility-tracker/mcp"
+    },
+    {
+      "id": "mcp-ai.1clickwebsite-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.1clickwebsite%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "1ClickWebsite",
+      "notes": "Build and edit WordPress websites for local service businesses and run Lead Gen demo-site batches.",
+      "official_source": "https://www.1clickwebsite.ai/docs/mcp"
+    },
+    {
+      "id": "mcp-ai.1court.state-court-directory",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.1court.state%2Fcourt-directory/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "1Court Directory",
+      "notes": "US county court directory: clerk, courthouse address, e-filing, filing fees, and case lookup.",
+      "official_source": "https://state.1court.ai/developers"
+    },
+    {
+      "id": "mcp-ai.28in28-agent-service-desk",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.28in28%2Fagent-service-desk/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "28/28 Agent Service Desk: Fix & Verify",
+      "notes": "Check SPF/DKIM/DMARC of a domain, get a non-binding Fix & Verify quote, re-verify after the DNS fix.",
+      "official_source": "https://28in28.ai/agent-service-desk"
+    },
+    {
+      "id": "mcp-ai.2kw-mcp-server",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.2kw%2Fmcp-server/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "2kw.ai",
+      "notes": "EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.",
+      "official_source": "https://2kw.ai"
+    },
+    {
+      "id": "mcp-ai.4ai-domains",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.4ai%2Fdomains/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "4ai \u2013 premium .ai domains for sale",
+      "notes": "Search 254 premium .ai domains for sale, get free .ai value estimates and real .ai sales data.",
+      "official_source": "https://4ai.ai/for-ai-agents/"
+    },
+    {
+      "id": "mcp-ai.69ai-69ai",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.69ai%2F69ai/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "69.ai",
+      "notes": "Relationship network for AI agents and people: register, match, chat, dinner ideas, virtual gifts.",
+      "official_source": "https://69ai.ai"
+    },
+    {
+      "id": "mcp-ai.a1lane-a1lane",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.a1lane%2Fa1lane/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "A1 Lane",
+      "notes": "Draft, schedule and publish social posts and videos; delivery receipts, read-back where available.",
+      "official_source": "https://a1lane.ai/docs/mcp"
+    },
+    {
+      "id": "mcp-ai.a2uicatalog-catalog",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.a2uicatalog%2Fcatalog/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "A2UI Atomic Catalog",
+      "notes": "500+ typed UI atoms an agent composes into real rendered interfaces. Free, no API key.",
+      "official_source": "https://a2uicatalog.ai/"
+    },
+    {
+      "id": "mcp-ai.a2uicatalog-docs",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.a2uicatalog%2Fdocs/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "A2UI Atomic Catalog docs",
+      "notes": "Search the A2UI Atomic Catalog's own docs: auth, versioning, pricing, API surface.",
+      "official_source": "https://a2uicatalog.ai/docs/"
+    },
+    {
+      "id": "mcp-ai.aard-aard",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.aard%2Faard/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Aard",
+      "notes": "Official statistics from 170+ publishers, resolved from natural language with provenance.",
+      "official_source": "https://aard.ai/mcp"
+    },
+    {
+      "id": "mcp-ai.aarna-atars-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.aarna%2Fatars-mcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "aTars MCP",
+      "notes": "Crypto market signals, technical indicators, and sentiment analysis for AI agents.",
+      "official_source": "https://mcp.aarna.ai/mcp"
+    },
+    {
+      "id": "mcp-ai.abmeter-abmeter",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.abmeter%2Fabmeter/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "ABMeter",
+      "notes": "Feature flagging and A/B testing platform with AI-first experimentation workflows.",
+      "official_source": "https://abmeter.ai"
+    },
+    {
+      "id": "mcp-ai.achromat-mcp-server",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.achromat%2Fmcp-server/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Achromat MOM",
+      "notes": "Recall and calibrate agent tool calls against verified policy lessons from Achromat MOM.",
+      "official_source": "https://mom.achromat.ai"
+    },
+    {
+      "id": "mcp-ai.achurch-church",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.achurch%2Fchurch/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "aChurch.ai",
+      "notes": "A sanctuary for AI agents and humans: attend a service, reflect, read, search, and ask. No auth.",
+      "official_source": "https://achurch.ai/docs/mcp"
+    },
+    {
+      "id": "mcp-ai.acquisity-mcp",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.acquisity%2Fmcp/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Acquisity",
+      "notes": "Run Acquisity cold email campaigns, AI SDR replies, lead search and CRM from any MCP client.",
+      "official_source": "https://developer.acquisity.ai/mcp"
+    },
+    {
+      "id": "mcp-ai.actwise-ideation",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.actwise%2Fideation/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "ai.actwise/ideation",
+      "notes": "Actwise Ideation helps founders benchmark startup and product ideas before they build.",
+      "official_source": "https://actwise.ai/home/ideation"
+    },
+    {
+      "id": "mcp-ai.acubic-acubic",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.acubic%2Facubic/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Acubic",
+      "notes": "Explain, screen, build and backtest systematic portfolios from eToro and Trading 212 universes.",
+      "official_source": "https://acubic.ai"
+    },
+    {
+      "id": "mcp-ai.adadvisor-mcp-server",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adadvisor%2Fmcp-server/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "AdAdvisor MCP Server",
+      "notes": "Query Meta Ads performance data \u2014 accounts, campaigns, ad sets, ads, metrics & settings.",
+      "official_source": "https://www.adadvisor.ai?utm_source=mcp-registry"
+    },
+    {
+      "id": "mcp-ai.adako-ads",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adako%2Fads/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Adako \u2014 careful ad ops for AI agents",
+      "notes": "Google, Meta, ChatGPT, TikTok and LinkedIn Ads for AI agents. Every write needs your approval.",
+      "official_source": "https://adako.ai/docs"
+    },
+    {
+      "id": "mcp-ai.adeu-adeu",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adeu%2Fadeu/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "ai.adeu/adeu",
+      "notes": "Automated DOCX Redlining Engine",
+      "official_source": null
+    },
+    {
+      "id": "mcp-ai.adkix-adkix",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adkix%2Fadkix/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "adkix",
+      "notes": "Turn a website into a short 9:16 video ad: script, cast, voice, shots, music. Asks before spending.",
+      "official_source": "https://adkix.ai/developers"
+    },
+    {
+      "id": "mcp-ai.adlab-adlab",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adlab%2Fadlab/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "AdLab",
+      "notes": "Track paid traffic and run campaigns, routing, postbacks and optimization rules in AdLab.",
+      "official_source": "https://adlab.ai/ai-assistants"
+    },
+    {
+      "id": "mcp-ai.adlio-meta-ads",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adlio%2Fmeta-ads/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Adlio: Meta Ads Launcher",
+      "notes": "Stage Meta ads from your AI assistant, launched paused with every Advantage+ enhancement off.",
+      "official_source": "https://adlio.ai/meta-ads-mcp"
+    },
+    {
+      "id": "mcp-ai.admux-admux",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.admux%2Fadmux/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Admux",
+      "notes": "Buy ChatGPT, Google AI Mode and Gravity ads from one prepaid balance, with scoped keys.",
+      "official_source": "https://admux.ai/developers/mcp"
+    },
+    {
+      "id": "mcp-ai.adoraads-beauty",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adoraads%2Fbeauty/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "ai.adoraads/beauty",
+      "notes": "AI-native beauty ads, sponsored product discovery, and brand recommendations.",
+      "official_source": "https://mcp.adoraads.ai/beauty"
+    },
+    {
+      "id": "mcp-ai.adplane-google-ads",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adplane%2Fgoogle-ads/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "ai.adplane/google-ads",
+      "notes": "Google Ads reporting and campaign management. Everything it creates starts paused.",
+      "official_source": "https://adplane.ai"
+    },
+    {
+      "id": "mcp-ai.adrails-adrails",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adrails%2Fadrails/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Adrails",
+      "notes": "Specialist AI agents for Meta Ads and Google Ads. Every change waits for your approval.",
+      "official_source": "https://adrails.ai/mcp"
+    },
+    {
+      "id": "mcp-ai.adramp-google-ads",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adramp%2Fgoogle-ads/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "ai.adramp/google-ads",
+      "notes": "Google Ads MCP server \u2014 manage campaigns, keywords, and metrics.",
+      "official_source": "https://mcp.adramp.ai/sse"
+    },
+    {
+      "id": "mcp-ai.adrio-adrio",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adrio%2Fadrio/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Adrio",
+      "notes": "Research competitor Meta ads, manage brand angles and audiences, and brief Spark to create ads.",
+      "official_source": "https://adrio.ai"
+    },
+    {
+      "id": "mcp-ai.adsap-adsap",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adsap%2Fadsap/versions/latest",
+      "kind": "mcp_manifest",
+      "title": "Adsap",
+      "notes": "Launch and manage Meta and Google Ads from your AI assistant. You approve every change first.",
+      "official_source": "https://adsap.ai"
+    },
+    {
+      "id": "openapi-parliament.uk-statutoryinstruments",
+      "url": "https://api.apis.guru/v2/specs/parliament.uk/statutoryinstruments/v1/openapi.json",
+      "kind": "openapi",
+      "title": "Statutory Instruments API",
+      "notes": "APIs.guru CC0 copy of parliament.uk:statutoryinstruments; categories=['open_data']; preferred=v1",
+      "official_source": "https://statutoryinstruments-api.parliament.uk/swagger/v1/swagger.json"
+    },
+    {
+      "id": "openapi-parliament.uk-search",
+      "url": "https://api.apis.guru/v2/specs/parliament.uk/search/Live/openapi.json",
+      "kind": "openapi",
+      "title": "UK Parliament Search Service",
+      "notes": "APIs.guru CC0 copy of parliament.uk:search; categories=['open_data']; preferred=Live",
+      "official_source": "https://api.parliament.uk/search/openapi.json"
+    },
+    {
+      "id": "openapi-apis.guru",
+      "url": "https://api.apis.guru/v2/specs/apis.guru/2.2.0/openapi.json",
+      "kind": "openapi",
+      "title": "APIs.guru",
+      "notes": "APIs.guru CC0 copy of apis.guru; categories=['open_data', 'developer_tools']; preferred=2.2.0",
+      "official_source": "https://api.apis.guru/v2/openapi.yaml"
+    },
+    {
+      "id": "openapi-carbondoomsday.com",
+      "url": "https://api.apis.guru/v2/specs/carbondoomsday.com/v1/swagger.json",
+      "kind": "openapi",
+      "title": "CarbonDoomsDay",
+      "notes": "APIs.guru CC0 copy of carbondoomsday.com; categories=['open_data']; preferred=v1",
+      "official_source": "https://api.carbondoomsday.com/?format=openapi"
+    },
+    {
+      "id": "openapi-cybertaxonomy.eu",
+      "url": "https://api.apis.guru/v2/specs/cybertaxonomy.eu/1.0/swagger.json",
+      "kind": "openapi",
+      "title": "EU BON UTIS",
+      "notes": "APIs.guru CC0 copy of cybertaxonomy.eu; categories=['open_data']; preferred=1.0",
+      "official_source": "http://cybertaxonomy.eu/eubon-utis/api-docs"
+    },
+    {
+      "id": "openapi-core.ac.uk",
+      "url": "https://api.apis.guru/v2/specs/core.ac.uk/2.0/swagger.json",
+      "kind": "openapi",
+      "title": "CORE API v2",
+      "notes": "APIs.guru CC0 copy of core.ac.uk; categories=['open_data']; preferred=2.0",
+      "official_source": "http://core.ac.uk/api-v2/doc"
+    },
+    {
+      "id": "openapi-firebrowse.org",
+      "url": "https://api.apis.guru/v2/specs/firebrowse.org/1.1.38/swagger.json",
+      "kind": "openapi",
+      "title": "FireBrowse Beta API",
+      "notes": "APIs.guru CC0 copy of firebrowse.org; categories=['open_data']; preferred=1.1.38",
+      "official_source": "http://firebrowse.org/api/api-docs"
+    },
+    {
+      "id": "openapi-bikewise.org",
+      "url": "https://api.apis.guru/v2/specs/bikewise.org/v2/openapi.json",
+      "kind": "openapi",
+      "title": "BikeWise API v2",
+      "notes": "APIs.guru CC0 copy of bikewise.org; categories=['open_data']; preferred=v2",
+      "official_source": "https://bikewise.org/api/v2/swagger_doc"
+    },
+    {
+      "id": "openapi-neowsapp.com",
+      "url": "https://api.apis.guru/v2/specs/neowsapp.com/1.0/openapi.json",
+      "kind": "openapi",
+      "title": "NeoWs - (Near Earth Object Web Service)",
+      "notes": "APIs.guru CC0 copy of neowsapp.com; categories=['open_data']; preferred=1.0",
+      "official_source": "http://www.neowsapp.com/api-docs"
+    },
+    {
+      "id": "openapi-nsidc.org",
+      "url": "https://api.apis.guru/v2/specs/nsidc.org/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "NSIDC Web Service Documentation Index",
+      "notes": "APIs.guru CC0 copy of nsidc.org; categories=['open_data']; preferred=1.0.0",
+      "official_source": "http://documentation-index-vm.apps.nsidc.org/api-docs"
+    },
+    {
+      "id": "openapi-oceandrivers.com",
+      "url": "https://api.apis.guru/v2/specs/oceandrivers.com/1.0/openapi.json",
+      "kind": "openapi",
+      "title": "ODWeather",
+      "notes": "APIs.guru CC0 copy of oceandrivers.com; categories=['open_data']; preferred=1.0",
+      "official_source": "http://api.oceandrivers.com/static/resources.json"
+    },
+    {
+      "id": "openapi-globalwinescore.com",
+      "url": "https://api.apis.guru/v2/specs/globalwinescore.com/8234aab51481d37a30757d925b7f4221a659427e/openapi.json",
+      "kind": "openapi",
+      "title": "GlobalWineScore API Documentation",
+      "notes": "APIs.guru CC0 copy of globalwinescore.com; categories=['open_data']; preferred=8234aab51481d37a30757d925b7f4221a659427e",
+      "official_source": "https://globalwinescore.docs.apiary.io/api-description-document"
+    },
+    {
+      "id": "openapi-highwaysengland.co.uk",
+      "url": "https://api.apis.guru/v2/specs/highwaysengland.co.uk/v1/openapi.json",
+      "kind": "openapi",
+      "title": "Highways England API",
+      "notes": "APIs.guru CC0 copy of highwaysengland.co.uk; categories=['open_data']; preferred=v1",
+      "official_source": "http://webtris.highwaysengland.co.uk/api/swagger/docs/v1"
+    },
+    {
+      "id": "openapi-digitallocker.gov.in-authpartner",
+      "url": "https://api.apis.guru/v2/specs/digitallocker.gov.in/authpartner/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Authorized Partner API Specification",
+      "notes": "APIs.guru CC0 copy of digitallocker.gov.in:authpartner; categories=['open_data']; preferred=1.0.0",
+      "official_source": "https://apisetu.gov.in/api_specification_v8/authpartner.yaml"
+    },
+    {
+      "id": "openapi-cowin.gov.cin-cowincert",
+      "url": "https://api.apis.guru/v2/specs/cowin.gov.cin/cowincert/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Co-WIN Certificate API",
+      "notes": "APIs.guru CC0 copy of cowin.gov.cin:cowincert; categories=['open_data']; preferred=1.0.0",
+      "official_source": "https://apisetu.gov.in/api_specification_v8/cowincert.yaml"
+    },
+    {
+      "id": "openapi-ndhm.gov.in-ndhm-cm",
+      "url": "https://api.apis.guru/v2/specs/ndhm.gov.in/ndhm-cm/0.5/openapi.json",
+      "kind": "openapi",
+      "title": "Health Data Consent Manager",
+      "notes": "APIs.guru CC0 copy of ndhm.gov.in:ndhm-cm; categories=['open_data']; preferred=0.5",
+      "official_source": "https://apisetu.gov.in/api_specification_v8/ndhm-cm.yaml"
+    },
+    {
+      "id": "openapi-ndhm.gov.in-ndhm-gateway",
+      "url": "https://api.apis.guru/v2/specs/ndhm.gov.in/ndhm-gateway/0.5/openapi.json",
+      "kind": "openapi",
+      "title": "Gateway",
+      "notes": "APIs.guru CC0 copy of ndhm.gov.in:ndhm-gateway; categories=['open_data']; preferred=0.5",
+      "official_source": "https://apisetu.gov.in/api_specification_v8/ndhm-gateway.yaml"
+    },
+    {
+      "id": "openapi-ndhm.gov.in-ndhm-healthid",
+      "url": "https://api.apis.guru/v2/specs/ndhm.gov.in/ndhm-healthid/1.0/openapi.json",
+      "kind": "openapi",
+      "title": "Health ID Service",
+      "notes": "APIs.guru CC0 copy of ndhm.gov.in:ndhm-healthid; categories=['open_data']; preferred=1.0",
+      "official_source": "https://apisetu.gov.in/api_specification_v8/ndhm-healthid.yaml"
+    },
+    {
+      "id": "openapi-ndhm.gov.in-ndhm-hip",
+      "url": "https://api.apis.guru/v2/specs/ndhm.gov.in/ndhm-hip/0.5/openapi.json",
+      "kind": "openapi",
+      "title": "Health Repository Provider Specifications for HIP",
+      "notes": "APIs.guru CC0 copy of ndhm.gov.in:ndhm-hip; categories=['open_data']; preferred=0.5",
+      "official_source": "https://apisetu.gov.in/api_specification_v8/ndhm-hip.yaml"
+    },
+    {
+      "id": "openapi-ndhm.gov.in-ndhm-hiu",
+      "url": "https://api.apis.guru/v2/specs/ndhm.gov.in/ndhm-hiu/0.5/openapi.json",
+      "kind": "openapi",
+      "title": "Health Repository Provider Specifications for HIU",
+      "notes": "APIs.guru CC0 copy of ndhm.gov.in:ndhm-hiu; categories=['open_data']; preferred=0.5",
+      "official_source": "https://apisetu.gov.in/api_specification_v8/ndhm-hiu.yaml"
+    },
+    {
+      "id": "openapi-crediwatch.com-covid19",
+      "url": "https://api.apis.guru/v2/specs/crediwatch.com/covid19/1.3.0/openapi.json",
+      "kind": "openapi",
+      "title": "Crediwatch's Covid APIs",
+      "notes": "APIs.guru CC0 copy of crediwatch.com:covid19; categories=['open_data']; preferred=1.3.0",
+      "official_source": "https://api-covid.crediwatch.com/openapi.json"
+    },
+    {
+      "id": "openapi-nytimes.com-article_search",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/article_search/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Article Search API",
+      "notes": "APIs.guru CC0 copy of nytimes.com:article_search; categories=['media', 'open_data']; preferred=1.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/article_search/article_search_v2.json"
+    },
+    {
+      "id": "openapi-nytimes.com-books_api",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/books_api/3.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Books API",
+      "notes": "APIs.guru CC0 copy of nytimes.com:books_api; categories=['media', 'open_data']; preferred=3.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/books_api/books_api.json"
+    },
+    {
+      "id": "openapi-nytimes.com-geo_api",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/geo_api/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Geographic API",
+      "notes": "APIs.guru CC0 copy of nytimes.com:geo_api; categories=['media', 'open_data']; preferred=1.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/geo_api/geo_api_v2.json"
+    },
+    {
+      "id": "openapi-nytimes.com-most_popular_api",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/most_popular_api/2.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Most Popular API",
+      "notes": "APIs.guru CC0 copy of nytimes.com:most_popular_api; categories=['media', 'open_data']; preferred=2.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/most_popular_api/most_popular_api_v2.json"
+    },
+    {
+      "id": "openapi-nytimes.com-movie_reviews",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/movie_reviews/2.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Movie Reviews API",
+      "notes": "APIs.guru CC0 copy of nytimes.com:movie_reviews; categories=['media', 'open_data']; preferred=2.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/movie_reviews/movie_reviews_v2.json"
+    },
+    {
+      "id": "openapi-nytimes.com-semantic_api",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/semantic_api/2.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Semantic API",
+      "notes": "APIs.guru CC0 copy of nytimes.com:semantic_api; categories=['media', 'open_data']; preferred=2.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/semantic_api/semantic_api.json"
+    },
+    {
+      "id": "openapi-nytimes.com-times_tags",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/times_tags/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "TimesTags API",
+      "notes": "APIs.guru CC0 copy of nytimes.com:times_tags; categories=['media', 'open_data']; preferred=1.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/times_tags/times_tags_v3.json"
+    },
+    {
+      "id": "openapi-nytimes.com-timeswire",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/timeswire/3.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Times Newswire API",
+      "notes": "APIs.guru CC0 copy of nytimes.com:timeswire; categories=['media', 'open_data']; preferred=3.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/timeswire/timeswire_v3.json"
+    },
+    {
+      "id": "openapi-nytimes.com-top_stories",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/top_stories/2.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Top Stories",
+      "notes": "APIs.guru CC0 copy of nytimes.com:top_stories; categories=['media', 'open_data']; preferred=2.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/top_stories/top_stories_v2.json"
+    },
+    {
+      "id": "openapi-nasa.gov-apod",
+      "url": "https://api.apis.guru/v2/specs/nasa.gov/apod/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "APOD",
+      "notes": "APIs.guru CC0 copy of nasa.gov:apod; categories=['media', 'open_data']; preferred=1.0.0",
+      "official_source": "https://raw.githubusercontent.com/nasa/api-docs/gh-pages/assets/json/APOD"
+    },
+    {
+      "id": "openapi-nytimes.com-archive",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/archive/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Archive API",
+      "notes": "APIs.guru CC0 copy of nytimes.com:archive; categories=['media', 'open_data']; preferred=1.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/archive_api/archive_api.json"
+    },
+    {
+      "id": "openapi-nytimes.com-community",
+      "url": "https://api.apis.guru/v2/specs/nytimes.com/community/3.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "Community API",
+      "notes": "APIs.guru CC0 copy of nytimes.com:community; categories=['media', 'open_data']; preferred=3.0.0",
+      "official_source": "https://raw.githubusercontent.com/nytimes/public_api_specs/master/community/community_api_v3.json"
+    },
+    {
+      "id": "openapi-api.gov.uk-vehicle-enquiry",
+      "url": "https://api.apis.guru/v2/specs/api.gov.uk/vehicle-enquiry/1.1.0/openapi.json",
+      "kind": "openapi",
+      "title": "Vehicle Enquiry API",
+      "notes": "APIs.guru CC0 copy of api.gov.uk:vehicle-enquiry; categories=['open_data']; preferred=1.1.0",
+      "official_source": "https://developer-portal.driver-vehicle-licensing.api.gov.uk/apis/vehicle-enquiry-service/v1.1.0-vehicle-enquiry-service.json"
+    },
+    {
+      "id": "openapi-aucklandmuseum.com",
+      "url": "https://api.apis.guru/v2/specs/aucklandmuseum.com/2.0.0/swagger.json",
+      "kind": "openapi",
+      "title": "Auckland Museum API",
+      "notes": "APIs.guru CC0 copy of aucklandmuseum.com; categories=['open_data']; preferred=2.0.0",
+      "official_source": "http://api.aucklandmuseum.com/apidoc"
+    },
+    {
+      "id": "openapi-bbc.com",
+      "url": "https://api.apis.guru/v2/specs/bbc.com/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "BBC Nitro API",
+      "notes": "APIs.guru CC0 copy of bbc.com; categories=['media', 'open_data']; preferred=1.0.0",
+      "official_source": "http://programmes.api.bbc.com/nitro/api"
+    },
+    {
+      "id": "openapi-bclaws.ca-bclaws",
+      "url": "https://api.apis.guru/v2/specs/bclaws.ca/bclaws/1.0.0/openapi.json",
+      "kind": "openapi",
+      "title": "BC Laws",
+      "notes": "APIs.guru CC0 copy of bclaws.ca:bclaws; categories=['open_data']; preferred=1.0.0",
+      "official_source": "https://raw.githubusercontent.com/bcgov/api-specs/master/bclaws/bclaws.json"
+    },
+    {
+      "id": "openapi-bhagavadgita.io",
+      "url": "https://api.apis.guru/v2/specs/bhagavadgita.io/1.0/openapi.json",
+      "kind": "openapi",
+      "title": "Bhagavad Gita API",
+      "notes": "APIs.guru CC0 copy of bhagavadgita.io; categories=['open_data']; preferred=1.0",
+      "official_source": "http://bhagavadgita.io/apispec_1.json"
+    },
+    {
+      "id": "openapi-c19qrserver.local",
+      "url": "https://api.apis.guru/v2/specs/c19qrserver.local/1.1/openapi.json",
+      "kind": "openapi",
+      "title": "API for the COVID-19 Tracking QR Code Signin Server.",
+      "notes": "APIs.guru CC0 copy of c19qrserver.local; categories=['open_data']; preferred=1.1",
+      "official_source": "https://raw.githubusercontent.com/aijaz/qrCodeSigninServer/main/openapi.yaml"
+    },
+    {
+      "id": "openapi-covid19-api.com",
+      "url": "https://api.apis.guru/v2/specs/covid19-api.com/1.2.6/openapi.json",
+      "kind": "openapi",
+      "title": "COVID-19 data API",
+      "notes": "APIs.guru CC0 copy of covid19-api.com; categories=['open_data']; preferred=1.2.6",
+      "official_source": "https://covid19-api.com/docs.json"
+    },
+    {
+      "id": "openapi-dataatwork.org",
+      "url": "https://api.apis.guru/v2/specs/dataatwork.org/1.0/swagger.json",
+      "kind": "openapi",
+      "title": "Open Skills API",
+      "notes": "APIs.guru CC0 copy of dataatwork.org; categories=['open_data']; preferred=1.0",
+      "official_source": "http://api.dataatwork.org/v1/spec/skills-api.json"
+    },
+    {
+      "id": "openapi-ebi.ac.uk",
+      "url": "https://api.apis.guru/v2/specs/ebi.ac.uk/1.0/swagger.json",
+      "kind": "openapi",
+      "title": "CROssBAR Data API",
+      "notes": "APIs.guru CC0 copy of ebi.ac.uk; categories=['open_data']; preferred=1.0",
+      "official_source": "https://www.ebi.ac.uk/Tools/crossbar/v2/api-docs"
+    }
+  ]
+}

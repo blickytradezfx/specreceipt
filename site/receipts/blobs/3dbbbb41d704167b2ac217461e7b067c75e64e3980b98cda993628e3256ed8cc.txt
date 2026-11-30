@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-10T20:58:08.350187Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-10T20:58:08.350187Z",
+      "updatedAt": "2026-11-10T20:58:08.350187Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "500+ typed UI atoms an agent composes into real rendered interfaces. Free, no API key.",
+    "name": "ai.a2uicatalog/catalog",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://a2uicatalog.ai/mcp"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/a2uicatalog/a2ui"
+    },
+    "title": "A2UI Atomic Catalog",
+    "version": "1.0.0",
+    "websiteUrl": "https://a2uicatalog.ai/"
+  }
+}

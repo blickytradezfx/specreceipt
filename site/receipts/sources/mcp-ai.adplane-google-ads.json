@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.adplane-google-ads",
+  "title": "ai.adplane/google-ads",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adplane%2Fgoogle-ads/versions/latest",
+  "official_source": "https://adplane.ai",
+  "notes": "Google Ads reporting and campaign management. Everything it creates starts paused.",
+  "latest": {
+    "snapshot_id": 430,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "2eef742245c3f608c07a17672a2d46a6a1b24113ce077b032b30459fae1f3ff2",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 715,
+    "error": null,
+    "blob": "blobs/2eef742245c3f608c07a17672a2d46a6a1b24113ce077b032b30459fae1f3ff2.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 243,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "2eef742245c3f608c07a17672a2d46a6a1b24113ce077b032b30459fae1f3ff2",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 715,
+      "error": null,
+      "blob": "blobs/2eef742245c3f608c07a17672a2d46a6a1b24113ce077b032b30459fae1f3ff2.txt"
+    },
+    {
+      "snapshot_id": 430,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "2eef742245c3f608c07a17672a2d46a6a1b24113ce077b032b30459fae1f3ff2",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 715,
+      "error": null,
+      "blob": "blobs/2eef742245c3f608c07a17672a2d46a6a1b24113ce077b032b30459fae1f3ff2.txt"
+    }
+  ],
+  "diffs": []
+}

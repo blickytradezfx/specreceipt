@@ -1,0 +1,276 @@
+--- gov-census-data-catalog@2026-11-29T19:46:43Z
++++ gov-census-data-catalog@2026-11-30T09:30:29Z
+@@ -77,6 +77,136 @@
+       "c_dataset": [
+         "acs",
+         "acs1",
++        "cprofile"
++      ],
++      "c_documentationLink": "https://www.census.gov/developer/",
++      "c_examplesLink": "https://api.census.gov/data/2023/acs/acs1/cprofile/examples.json",
++      "c_geographyLink": "https://api.census.gov/data/2023/acs/acs1/cprofile/geography.json",
++      "c_groupsLink": "https://api.census.gov/data/2023/acs/acs1/cprofile/groups.json",
++      "c_isAggregate": true,
++      "c_isAvailable": true,
++      "c_isCube": true,
++      "c_sorts_url": "https://api.census.gov/data/2023/acs/acs1/cprofile/sorts.json",
++      "c_tagsLink": "https://api.census.gov/data/2023/acs/acs1/cprofile/tags.json",
++      "c_variablesLink": "https://api.census.gov/data/2023/acs/acs1/cprofile/variables.json",
++      "c_vintage": 2023,
++      "contactPoint": {
++        "fn": "American Community Survey Office",
++        "hasEmail": "mailto:acso.users.support@census.gov"
++      },
++      "description": "The American Community Survey (ACS) is an ongoing survey that provides data every year -- giving communities the current information they need to plan investments and services. The ACS covers a broad range of topics about social, economic, demographic, and housing characteristics of the U.S. population. Much of the ACS data provided on the Census Bureau's Web site are available separately by age group, race, Hispanic origin, and sex. Summary files, Subject tables, Data profiles, and Comparison profiles are available for the nation, all 50 states, the District of Columbia, Puerto Rico, every congressional district, every metropolitan area, and all counties and places with populations of 65,000 or more. Comparison profiles are similar to Data profiles but also include comparisons with past-year data. The current year data are compared with each of the last four years of data and include statistical significance testing. There are over 1,000 variables in this dataset.",
++      "distribution": [
++        {
++          "@type": "dcat:Distribution",
++          "accessURL": "https://api.census.gov/data/2023/acs/acs1/cprofile",
++          "description": "API endpoint",
++          "format": "API",
++          "mediaType": "application/json",
++          "title": "API endpoint"
++        }
++      ],
++      "identifier": "https://api.census.gov/data/id/ACSCP1Y2023",
++      "keyword": [
++        "census"
++      ],
++      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
++      "modified": "2024-04-24 06:11:11.0",
++      "programCode": [
++        "006:004"
++      ],
++      "publisher": {
++        "@type": "org:Organization",
++        "name": "U.S. Census Bureau",
++        "subOrganizationOf": {
++          "@type": "org:Organization",
++          "name": "U.S. Department Of Commerce",
++          "subOrganizationOf": {
++            "@type": "org:Organization",
++            "name": "U.S. Government"
++          }
++        }
++      },
++      "references": [
++        "https://www.census.gov/developers/"
++      ],
++      "spatial": "US",
++      "temporal": "2023/2023",
++      "title": "ACS 1-Year Comparison Profiles"
++    },
++    {
++      "@type": "dcat:Dataset",
++      "accessLevel": "public",
++      "bureauCode": [
++        "006:07"
++      ],
++      "c_dataset": [
++        "acs",
++        "acs1",
++        "profile"
++      ],
++      "c_documentationLink": "https://www.census.gov/developer/",
++      "c_examplesLink": "https://api.census.gov/data/2023/acs/acs1/profile/examples.json",
++      "c_geographyLink": "https://api.census.gov/data/2023/acs/acs1/profile/geography.json",
++      "c_groupsLink": "https://api.census.gov/data/2023/acs/acs1/profile/groups.json",
++      "c_isAggregate": true,
++      "c_isAvailable": true,
++      "c_isCube": true,
++      "c_sorts_url": "https://api.census.gov/data/2023/acs/acs1/profile/sorts.json",
++      "c_tagsLink": "https://api.census.gov/data/2023/acs/acs1/profile/tags.json",
++      "c_variablesLink": "https://api.census.gov/data/2023/acs/acs1/profile/variables.json",
++      "c_vintage": 2023,
++      "contactPoint": {
++        "fn": "American Community Survey Office",
++        "hasEmail": "mailto:acso.users.support@census.gov"
++      },
++      "description": "The American Community Survey (ACS) is a US-wide survey designed to provide communities a fresh look at how they are changing. The ACS replaced the decennial census long form in 2010 and thereafter by collecting long form type information throughout the decade rather than only once every 10 years. Questionnaires are mailed to a sample of addresses to obtain information about households -- that is, about each person and the housing unit itself. The American Community Survey produces demographic, social, housing and economic estimates in the form of 1 and 5-year estimates based on population thresholds. The strength of the ACS is in estimating population and housing characteristics. The data profiles provide key estimates for each of the topic areas covered by the ACS for the us, all 50 states, the District of Columbia, Puerto Rico, every congressional district, every metropolitan area, and all counties and places with populations of 65,000 or more. Although the ACS produces population, demographic and housing unit estimates, it is the Census Bureau's Population Estimates Program that produces and disseminates the official estimates of the population for the US, states, counties, cities and towns, and estimates of housing units for states and counties. For 2010 and other decennial census years, the Decennial Census provides the official counts of population and housing units.",
++      "distribution": [
++        {
++          "@type": "dcat:Distribution",
++          "accessURL": "https://api.census.gov/data/2023/acs/acs1/profile",
++          "description": "API endpoint",
++          "format": "API",
++          "mediaType": "application/json",
++          "title": "API endpoint"
++        }
++      ],
++      "identifier": "https://api.census.gov/data/id/ACSDP1Y2023",
++      "keyword": [
++        "census"
++      ],
++      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
++      "modified": "2024-04-24 06:11:14.0",
++      "programCode": [
++        "006:004"
++      ],
++      "publisher": {
++        "@type": "org:Organization",
++        "name": "U.S. Census Bureau",
++        "subOrganizationOf": {
++          "@type": "org:Organization",
++          "name": "U.S. Department Of Commerce",
++          "subOrganizationOf": {
++            "@type": "org:Organization",
++            "name": "U.S. Government"
++          }
++        }
++      },
++      "references": [
++        "https://www.census.gov/developers/"
++      ],
++      "spatial": "US",
++      "temporal": "2023/2023",
++      "title": "ACS 1-Year Data Profiles"
++    },
++    {
++      "@type": "dcat:Dataset",
++      "accessLevel": "public",
++      "bureauCode": [
++        "006:07"
++      ],
++      "c_dataset": [
++        "acs",
++        "acs1",
+         "spp"
+       ],
+       "c_documentationLink": "https://www.census.gov/developer/",
+@@ -132,136 +262,6 @@
+       "spatial": "US",
+       "temporal": "2023/2023",
+       "title": "ACS 1-Year Selected Population Profiles"
+-    },
+-    {
+-      "@type": "dcat:Dataset",
+-      "accessLevel": "public",
+-      "bureauCode": [
+-        "006:07"
+-      ],
+-      "c_dataset": [
+-        "acs",
+-        "acs1",
+-        "cprofile"
+-      ],
+-      "c_documentationLink": "https://www.census.gov/developer/",
+-      "c_examplesLink": "https://api.census.gov/data/2023/acs/acs1/cprofile/examples.json",
+-      "c_geographyLink": "https://api.census.gov/data/2023/acs/acs1/cprofile/geography.json",
+-      "c_groupsLink": "https://api.census.gov/data/2023/acs/acs1/cprofile/groups.json",
+-      "c_isAggregate": true,
+-      "c_isAvailable": true,
+-      "c_isCube": true,
+-      "c_sorts_url": "https://api.census.gov/data/2023/acs/acs1/cprofile/sorts.json",
+-      "c_tagsLink": "https://api.census.gov/data/2023/acs/acs1/cprofile/tags.json",
+-      "c_variablesLink": "https://api.census.gov/data/2023/acs/acs1/cprofile/variables.json",
+-      "c_vintage": 2023,
+-      "contactPoint": {
+-        "fn": "American Community Survey Office",
+-        "hasEmail": "mailto:acso.users.support@census.gov"
+-      },
+-      "description": "The American Community Survey (ACS) is an ongoing survey that provides data every year -- giving communities the current information they need to plan investments and services. The ACS covers a broad range of topics about social, economic, demographic, and housing characteristics of the U.S. population. Much of the ACS data provided on the Census Bureau's Web site are available separately by age group, race, Hispanic origin, and sex. Summary files, Subject tables, Data profiles, and Comparison profiles are available for the nation, all 50 states, the District of Columbia, Puerto Rico, every congressional district, every metropolitan area, and all counties and places with populations of 65,000 or more. Comparison profiles are similar to Data profiles but also include comparisons with past-year data. The current year data are compared with each of the last four years of data and include statistical significance testing. There are over 1,000 variables in this dataset.",
+-      "distribution": [
+-        {
+-          "@type": "dcat:Distribution",
+-          "accessURL": "https://api.census.gov/data/2023/acs/acs1/cprofile",
+-          "description": "API endpoint",
+-          "format": "API",
+-          "mediaType": "application/json",
+-          "title": "API endpoint"
+-        }
+-      ],
+-      "identifier": "https://api.census.gov/data/id/ACSCP1Y2023",
+-      "keyword": [
+-        "census"
+-      ],
+-      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+-      "modified": "2024-04-24 06:11:11.0",
+-      "programCode": [
+-        "006:004"
+-      ],
+-      "publisher": {
+-        "@type": "org:Organization",
+-        "name": "U.S. Census Bureau",
+-        "subOrganizationOf": {
+-          "@type": "org:Organization",
+-          "name": "U.S. Department Of Commerce",
+-          "subOrganizationOf": {
+-            "@type": "org:Organization",
+-            "name": "U.S. Government"
+-          }
+-        }
+-      },
+-      "references": [
+-        "https://www.census.gov/developers/"
+-      ],
+-      "spatial": "US",
+-      "temporal": "2023/2023",
+-      "title": "ACS 1-Year Comparison Profiles"
+-    },
+-    {
+-      "@type": "dcat:Dataset",
+-      "accessLevel": "public",
+-      "bureauCode": [
+-        "006:07"
+-      ],
+-      "c_dataset": [
+-        "acs",
+-        "acs1",
+-        "profile"
+-      ],
+-      "c_documentationLink": "https://www.census.gov/developer/",
+-      "c_examplesLink": "https://api.census.gov/data/2023/acs/acs1/profile/examples.json",
+-      "c_geographyLink": "https://api.census.gov/data/2023/acs/acs1/profile/geography.json",
+-      "c_groupsLink": "https://api.census.gov/data/2023/acs/acs1/profile/groups.json",
+-      "c_isAggregate": true,
+-      "c_isAvailable": true,
+-      "c_isCube": true,
+-      "c_sorts_url": "https://api.census.gov/data/2023/acs/acs1/profile/sorts.json",
+-      "c_tagsLink": "https://api.census.gov/data/2023/acs/acs1/profile/tags.json",
+-      "c_variablesLink": "https://api.census.gov/data/2023/acs/acs1/profile/variables.json",
+-      "c_vintage": 2023,
+-      "contactPoint": {
+-        "fn": "American Community Survey Office",
+-        "hasEmail": "mailto:acso.users.support@census.gov"
+-      },
+-      "description": "The American Community Survey (ACS) is a US-wide survey designed to provide communities a fresh look at how they are changing. The ACS replaced the decennial census long form in 2010 and thereafter by collecting long form type information throughout the decade rather than only once every 10 years. Questionnaires are mailed to a sample of addresses to obtain information about households -- that is, about each person and the housing unit itself. The American Community Survey produces demographic, social, housing and economic estimates in the form of 1 and 5-year estimates based on population thresholds. The strength of the ACS is in estimating population and housing characteristics. The data profiles provide key estimates for each of the topic areas covered by the ACS for the us, all 50 states, the District of Columbia, Puerto Rico, every congressional district, every metropolitan area, and all counties and places with populations of 65,000 or more. Although the ACS produces population, demographic and housing unit estimates, it is the Census Bureau's Population Estimates Program that produces and disseminates the official estimates of the population for the US, states, counties, cities and towns, and estimates of housing units for states and counties. For 2010 and other decennial census years, the Decennial Census provides the official counts of population and housing units.",
+-      "distribution": [
+-        {
+-          "@type": "dcat:Distribution",
+-          "accessURL": "https://api.census.gov/data/2023/acs/acs1/profile",
+-          "description": "API endpoint",
+-          "format": "API",
+-          "mediaType": "application/json",
+-          "title": "API endpoint"
+-        }
+-      ],
+-      "identifier": "https://api.census.gov/data/id/ACSDP1Y2023",
+-      "keyword": [
+-        "census"
+-      ],
+-      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+-      "modified": "2024-04-24 06:11:14.0",
+-      "programCode": [
+-        "006:004"
+-      ],
+-      "publisher": {
+-        "@type": "org:Organization",
+-        "name": "U.S. Census Bureau",
+-        "subOrganizationOf": {
+-          "@type": "org:Organization",
+-          "name": "U.S. Department Of Commerce",
+-          "subOrganizationOf": {
+-            "@type": "org:Organization",
+-            "name": "U.S. Government"
+-          }
+-        }
+-      },
+-      "references": [
+-        "https://www.census.gov/developers/"
+-      ],
+-      "spatial": "US",
+-      "temporal": "2023/2023",
+-      "title": "ACS 1-Year Data Profiles"
+     },
+     {
+       "@type": "dcat:Dataset",

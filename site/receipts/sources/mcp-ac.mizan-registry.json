@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ac.mizan-registry",
+  "title": "Mizan",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ac.mizan%2Fregistry/versions/latest",
+  "official_source": "https://mizan.ac/capabilities",
+  "notes": "Player ban records from 560+ game community ban lists, with Steam's own bans. Reads need no key.",
+  "latest": {
+    "snapshot_id": 292,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "8736565965bdc53a0a55365f1fdef8b8f14cd6dbe2316608fc35cdff70367d28",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 706,
+    "error": null,
+    "blob": "blobs/8736565965bdc53a0a55365f1fdef8b8f14cd6dbe2316608fc35cdff70367d28.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 18,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "8736565965bdc53a0a55365f1fdef8b8f14cd6dbe2316608fc35cdff70367d28",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 706,
+      "error": null,
+      "blob": "blobs/8736565965bdc53a0a55365f1fdef8b8f14cd6dbe2316608fc35cdff70367d28.txt"
+    },
+    {
+      "snapshot_id": 292,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "8736565965bdc53a0a55365f1fdef8b8f14cd6dbe2316608fc35cdff70367d28",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 706,
+      "error": null,
+      "blob": "blobs/8736565965bdc53a0a55365f1fdef8b8f14cd6dbe2316608fc35cdff70367d28.txt"
+    }
+  ],
+  "diffs": []
+}

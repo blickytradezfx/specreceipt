@@ -1,0 +1,22 @@
+{
+  "id": "openapi-dnd5eapi.co",
+  "title": "D&D 5e API",
+  "kind": "openapi",
+  "url": "https://www.dnd5eapi.co/swagger/openapi.json",
+  "official_source": "https://www.dnd5eapi.co/swagger/openapi.json",
+  "notes": "APIs.guru dnd5eapi.co; categories=['open_data']; preferred=0.1",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 73,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "not_found",
+      "http_status": 404,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 404 Not Found"
+    }
+  ],
+  "diffs": []
+}

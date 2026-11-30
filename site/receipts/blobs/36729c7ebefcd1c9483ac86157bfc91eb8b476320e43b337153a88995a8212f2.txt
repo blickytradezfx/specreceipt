@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-05-16T13:54:48.18266Z",
+      "status": "active",
+      "statusChangedAt": "2026-05-16T13:54:48.18266Z",
+      "updatedAt": "2026-05-16T13:54:48.18266Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Automated DOCX Redlining Engine",
+    "name": "ai.adeu/adeu",
+    "packages": [
+      {
+        "identifier": "@adeu/mcp-server",
+        "registryType": "npm",
+        "transport": {
+          "type": "stdio"
+        },
+        "version": "1.7.1"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/dealfluence/adeu"
+    },
+    "version": "1.7.1"
+  }
+}

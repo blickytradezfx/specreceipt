@@ -1,0 +1,22 @@
+{
+  "id": "openapi-apisetu.gov.in-jharsewa",
+  "title": "Jharsewa (eDistrict), Jharkhand",
+  "kind": "openapi",
+  "url": "https://apisetu.gov.in/api_specification_v8/jharsewa.yaml",
+  "official_source": "https://apisetu.gov.in/api_specification_v8/jharsewa.yaml",
+  "notes": "APIs.guru apisetu.gov.in:jharsewa; categories=['open_data']; preferred=3.0.0",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 199,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "not_found",
+      "http_status": 404,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 404 Not Found"
+    }
+  ],
+  "diffs": []
+}

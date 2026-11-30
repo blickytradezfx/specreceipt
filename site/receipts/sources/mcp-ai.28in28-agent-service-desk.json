@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.28in28-agent-service-desk",
+  "title": "28/28 Agent Service Desk: Fix & Verify",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.28in28%2Fagent-service-desk/versions/latest",
+  "official_source": "https://28in28.ai/agent-service-desk",
+  "notes": "Check SPF/DKIM/DMARC of a domain, get a non-binding Fix & Verify quote, re-verify after the DNS fix.",
+  "latest": {
+    "snapshot_id": 407,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "4b0a89e2baf576b479cfac6161ac882394acbf06f25da7df883618ed19981790",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 669,
+    "error": null,
+    "blob": "blobs/4b0a89e2baf576b479cfac6161ac882394acbf06f25da7df883618ed19981790.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 220,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "4b0a89e2baf576b479cfac6161ac882394acbf06f25da7df883618ed19981790",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 669,
+      "error": null,
+      "blob": "blobs/4b0a89e2baf576b479cfac6161ac882394acbf06f25da7df883618ed19981790.txt"
+    },
+    {
+      "snapshot_id": 407,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "4b0a89e2baf576b479cfac6161ac882394acbf06f25da7df883618ed19981790",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 669,
+      "error": null,
+      "blob": "blobs/4b0a89e2baf576b479cfac6161ac882394acbf06f25da7df883618ed19981790.txt"
+    }
+  ],
+  "diffs": []
+}

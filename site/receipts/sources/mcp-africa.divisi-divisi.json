@@ -1,0 +1,44 @@
+{
+  "id": "mcp-africa.divisi-divisi",
+  "title": "Divisi",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/africa.divisi%2Fdivisi/versions/latest",
+  "official_source": "https://divisi.africa/connect-ai/",
+  "notes": "Farm, trade and learn together: what to plant and when, what ails a crop, prices near you.",
+  "latest": {
+    "snapshot_id": 328,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "cc3b2ed3d51df67b35e42436630858a6c6e3485a37433db708a06e7adfec208a",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 763,
+    "error": null,
+    "blob": "blobs/cc3b2ed3d51df67b35e42436630858a6c6e3485a37433db708a06e7adfec208a.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 54,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "cc3b2ed3d51df67b35e42436630858a6c6e3485a37433db708a06e7adfec208a",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 763,
+      "error": null,
+      "blob": "blobs/cc3b2ed3d51df67b35e42436630858a6c6e3485a37433db708a06e7adfec208a.txt"
+    },
+    {
+      "snapshot_id": 328,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "cc3b2ed3d51df67b35e42436630858a6c6e3485a37433db708a06e7adfec208a",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 763,
+      "error": null,
+      "blob": "blobs/cc3b2ed3d51df67b35e42436630858a6c6e3485a37433db708a06e7adfec208a.txt"
+    }
+  ],
+  "diffs": []
+}

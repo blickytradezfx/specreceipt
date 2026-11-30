@@ -1,0 +1,44 @@
+{
+  "id": "openapi-parliament.uk-oralquestions",
+  "title": "House of Commons Oral and Written Questions API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/parliament.uk/oralquestions/v1/openapi.json",
+  "official_source": "https://oralquestionsandmotions-api.parliament.uk/swagger/docs/v1",
+  "notes": "APIs.guru parliament.uk:oralquestions; categories=['open_data']; preferred=v1",
+  "latest": {
+    "snapshot_id": 368,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "3aa63e2840613eb1957e3700576dc4b2a7cc4a32aea1760d7230c56ca4975cc4",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 53363,
+    "error": null,
+    "blob": "blobs/3aa63e2840613eb1957e3700576dc4b2a7cc4a32aea1760d7230c56ca4975cc4.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 104,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "3aa63e2840613eb1957e3700576dc4b2a7cc4a32aea1760d7230c56ca4975cc4",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 53363,
+      "error": null,
+      "blob": "blobs/3aa63e2840613eb1957e3700576dc4b2a7cc4a32aea1760d7230c56ca4975cc4.txt"
+    },
+    {
+      "snapshot_id": 368,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "3aa63e2840613eb1957e3700576dc4b2a7cc4a32aea1760d7230c56ca4975cc4",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 53363,
+      "error": null,
+      "blob": "blobs/3aa63e2840613eb1957e3700576dc4b2a7cc4a32aea1760d7230c56ca4975cc4.txt"
+    }
+  ],
+  "diffs": []
+}

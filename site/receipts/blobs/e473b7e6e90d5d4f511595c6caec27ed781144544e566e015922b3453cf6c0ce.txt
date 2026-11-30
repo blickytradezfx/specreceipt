@@ -1,0 +1,241 @@
+{
+  "resultSetSize": 10000,
+  "results": [
+    {
+      "classification": {
+        "categories": [],
+        "domain_category": "Public Safety",
+        "domain_metadata": [
+          {
+            "key": "Additional-Information_Scope",
+            "value": "Official Data"
+          },
+          {
+            "key": "Additional-Information_Update-Frequency",
+            "value": "Every 2 Minutes"
+          },
+          {
+            "key": "Custom-Metadata-Fields_Category",
+            "value": "Public Safety"
+          },
+          {
+            "key": "Custom-Metadata-Fields_Data-Type",
+            "value": "File (Excel, CSV)"
+          },
+          {
+            "key": "Custom-Metadata-Fields_Contact-Email",
+            "value": "dldpdcrimeanalysis@dallascityhall.com"
+          },
+          {
+            "key": "Custom-Metadata-Fields_Automated-Updates",
+            "value": "Yes"
+          }
+        ],
+        "domain_tags": [
+          "officer",
+          "police",
+          "prisoner",
+          "property",
+          "prowler",
+          "public safety",
+          "alcohol",
+          "aggression",
+          "racing",
+          "resistance",
+          "robbery",
+          "shooting",
+          "speeding",
+          "street",
+          "theft",
+          "violence",
+          "warrant",
+          "disturbance",
+          "criminal",
+          "handcuff",
+          "active calls",
+          "accident",
+          "abrasion",
+          "dpd",
+          "drugs",
+          "fraud",
+          "gun",
+          "crime",
+          "burglary",
+          "bruise",
+          "assault",
+          "arrest",
+          "harassment",
+          "illegal",
+          "marijuana",
+          "motor"
+        ],
+        "tags": []
+      },
+      "creator": {
+        "display_name": "Dallas OpenData",
+        "id": "jhxk-y6ib",
+        "user_type": "interactive"
+      },
+      "link": "https://www.dallasopendata.com/Public-Safety/Dallas-Police-Active-Calls/9fxf-t2tr",
+      "metadata": {
+        "domain": "www.dallasopendata.com",
+        "license": "Open Data Commons Attribution License"
+      },
+      "owner": {
+        "display_name": "Dallas OpenData",
+        "id": "jhxk-y6ib",
+        "user_type": "interactive"
+      },
+      "permalink": "https://www.dallasopendata.com/d/9fxf-t2tr",
+      "resource": {
+        "attribution": "Dallas Police Department",
+        "attribution_link": null,
+        "backend": "nbe",
+        "blob_mime_type": null,
+        "columns_datatype": [
+          "Calendar date",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "Calendar date",
+          "Text",
+          "Text",
+          "Text"
+        ],
+        "columns_description": [
+          "Call Date",
+          "Master incident number as it relates to the call (different from incident as it relates to an offense)",
+          "Smallest police geography which makes up all other police geographic areas (Beats, Sectors, Divisions)",
+          "Street name of address for call",
+          "The 2nd to smallest police geography (Beats are made of Reporting Areas)",
+          "Call Time",
+          "Block number of address for the call",
+          "Problem type of call, for example loud music, burglary…etc.",
+          "Responding officers element (unit) number",
+          "Date and Time of the call",
+          "Calls are broken down to priority type 1-4,…. 1 being most urgent",
+          "Status of the call as it relates to the responding officers",
+          "The Largest of the police geographic areas ( 7 patrol divisions)"
+        ],
+        "columns_field_name": [
+          "date",
+          "incident_number",
+          "reporting_area",
+          "location",
+          "beat",
+          "time",
+          "block",
+          "nature_of_call",
+          "unit_number",
+          "date_time",
+          "priority",
+          "status",
+          "division"
+        ],
+        "columns_format": [
+          {
+            "view": "date"
+          },
+          {
+            "align": "left",
+            "displayStyle": "plain"
+          },
+          {
+            "align": "left",
+            "displayStyle": "plain"
+          },
+          {
+            "align": "left",
+            "displayStyle": "plain"
+          },
+          {
+            "align": "left",
+            "displayStyle": "plain"
+          },
+          {
+            "align": "left"
+          },
+          {
+            "align": "left",
+            "displayStyle": "plain"
+          },
+          {
+            "align": "left",
+            "displayStyle": "plain"
+          },
+          {
+            "align": "left",
+            "displayStyle": "plain"
+          },
+          {},
+          {
+            "align": "left",
+            "displayStyle": "plain"
+          },
+          {
+            "align": "left",
+            "displayStyle": "plain"
+          },
+          {
+            "align": "left",
+            "displayStyle": "plain"
+          }
+        ],
+        "columns_name": [
+          "Date",
+          "Incident Number",
+          "Reporting Area",
+          "Location",
+          "Beat",
+          "Time",
+          "Block",
+          "Nature of Call",
+          "Unit Num",
+          "Date_Time",
+          "Priority",
+          "Status",
+          "Division"
+        ],
+        "contact_email": null,
+        "createdAt": "2013-10-08T16:07:58.000Z",
+        "data_updated_at": "2026-11-29T19:46:06.000Z",
+        "description": "<b><p>Due to technical issues the Active Calls dataset may experience intermittent delays in automated data refreshing.</b></p>\n<b>Staff is actively monitoring the situation.</b>\n\n<p>The calls listed here are only those where the element assigned to the call has arrived and is currently working the call.   It does not include any calls for service, whether currently being worked or not, that are not releasable due to privacy laws. </p>",
+        "download_count": 6568320,
+        "hide_from_data_json": false,
+        "id": "9fxf-t2tr",
+        "lens_display_type": "table",
+        "lens_view_type": "tabular",
+        "locked": false,
+        "metadata_updated_at": "2023-07-07T15:17:44.000Z",
+        "name": "Dallas Police Active Calls",
+        "page_views": {
+          "page_views_last_month": 67686,
+          "page_views_last_month_log": 16.046591155203973,
+          "page_views_last_week": 14620,
+          "page_views_last_week_log": 13.8357543670165,
+          "page_views_total": 10506413,
+          "page_views_total_log": 23.32476700361493
+        },
+        "parent_fxf": [],
+        "provenance": "official",
+        "publication_date": "2020-05-14T21:33:38.000Z",
+        "resource_name": null,
+        "type": "dataset",
+        "updatedAt": "2026-11-29T19:46:06.000Z"
+      }
+    }
+  ],
+  "timings": {
+    "searchMillis": [
+      5,
+      11
+    ],
+    "serviceMillis": 36
+  },
+  "warnings": []
+}

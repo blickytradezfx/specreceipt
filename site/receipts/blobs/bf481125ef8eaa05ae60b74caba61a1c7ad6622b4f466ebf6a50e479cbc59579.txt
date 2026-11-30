@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-09T17:22:02.31281Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-09T17:22:02.31281Z",
+      "updatedAt": "2026-11-09T17:22:02.31281Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Dubai real estate data: 2,400+ projects, developers, communities, purchase costs and Golden Visa.",
+    "name": "ae.mrk/dubai-property",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mrk.ae/api/mcp"
+      }
+    ],
+    "title": "MRK Dubai Property",
+    "version": "1.0.0",
+    "websiteUrl": "https://mrk.ae"
+  }
+}

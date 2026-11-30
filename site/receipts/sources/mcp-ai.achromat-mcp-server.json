@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.achromat-mcp-server",
+  "title": "Achromat MOM",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.achromat%2Fmcp-server/versions/latest",
+  "official_source": "https://mom.achromat.ai",
+  "notes": "Recall and calibrate agent tool calls against verified policy lessons from Achromat MOM.",
+  "latest": {
+    "snapshot_id": 417,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "08413cabab4794791825a9cabd9d39408a759903bd5852b461462cdc7463a04c",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 1535,
+    "error": null,
+    "blob": "blobs/08413cabab4794791825a9cabd9d39408a759903bd5852b461462cdc7463a04c.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 230,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "08413cabab4794791825a9cabd9d39408a759903bd5852b461462cdc7463a04c",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1535,
+      "error": null,
+      "blob": "blobs/08413cabab4794791825a9cabd9d39408a759903bd5852b461462cdc7463a04c.txt"
+    },
+    {
+      "snapshot_id": 417,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "08413cabab4794791825a9cabd9d39408a759903bd5852b461462cdc7463a04c",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1535,
+      "error": null,
+      "blob": "blobs/08413cabab4794791825a9cabd9d39408a759903bd5852b461462cdc7463a04c.txt"
+    }
+  ],
+  "diffs": []
+}

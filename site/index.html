@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpecReceipt — dated receipts for public API and MCP contracts</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="stamp">SpecReceipt · public contract archive</div>
+    <h1>What did this contract say, and has it changed?</h1>
+    <p class="lede">A dated, source-cited receipt of a public OpenAPI spec, docs page, or MCP server manifest. Built for agents that should not guess at yesterday’s schema.</p>
+    <p><nav><a href="docs.html">Docs</a> <a href="receipts/index.json">Receipts catalog (JSON)</a> <a href="https://github.com/blickytradezfx/specreceipt">GitHub</a></nav></p>
+  </header>
+  <main>
+    <p>SpecReceipt snapshots long-tail public API and MCP contracts every day. You ask what a source said on a date, what changed since then, or whether an operation is still listed. Every answer cites a <code>source_url</code>, <code>fetched_at</code>, and content hash. If we do not have a snapshot, we say <code>not_found</code>.</p>
+    <p>This is a receipt, not a guarantee. We do not promise a call is safe in production, and we do not watch URLs you paste into a dashboard.</p>
+
+    <h2>Public archive</h2>
+    <p>The daily corpus is published as a static, read-only receipts layer on this site. Anyone can fetch it; the MCP server defaults to this URL when no local catalog is present.</p>
+    <pre>https://blickytradezfx.github.io/specreceipt/receipts/</pre>
+
+    <h2>Ask (MCP)</h2>
+    <p>The official package is an OCI image on GitHub Container Registry. It speaks MCP stdio and reads the public receipts archive:</p>
+    <pre>docker run -i --rm ghcr.io/blickytradezfx/specreceipt:0.1.0</pre>
+    <p>Tools: <code>what_did_this_say</code>, <code>what_changed</code>, and <code>is_this_still_safe_to_call</code>. You can also run the server from a checkout with <code>python3 server/mcp_stdio.py</code>. Optional env <code>SPECRECEIPT_RECEIPTS_BASE</code> points it at this archive or another copy.</p>
+
+    <h2>Ask (local HTTP, optional)</h2>
+    <pre>GET /v1/what_did_this_say?source=meta-mcp-registry-openapi&amp;date=2026-11-29
+GET /v1/what_changed?source=meta-mcp-registry-openapi&amp;since=2026-11-01
+GET /v1/is_this_still_safe_to_call?source=meta-mcp-registry-openapi&amp;operation=getServers</pre>
+    <p>A small HTTP API is included for local use (<code>python3 server/http_api.py</code>). The public site itself is static.</p>
+
+    <h2>Free now</h2>
+    <div class="card">
+      <p><strong>Free public lookups</strong> on the allowlisted sources we already snapshot. No account. Read the receipts JSON on this site, or run the MCP server against that archive.</p>
+      <p class="muted">History gets more useful with every daily run. Failed fetches are stored as receipts too; we do not invent missing pages.</p>
+    </div>
+
+    <h2>Paid plans <span class="coming">coming soon</span></h2>
+    <div class="grid two">
+      <div class="card">
+        <strong>Builder · $19 / month</strong>
+        <p class="muted">Planned: higher daily lookup allowance for a solo agent, longer history, Stripe checkout. Not for sale yet. No payments are collected now.</p>
+      </div>
+      <div class="card">
+        <strong>Office · $49 / month</strong>
+        <p class="muted">Planned: team allowance and a webhook you configure yourself. Not for sale yet.</p>
+      </div>
+    </div>
+
+    <h2>What we will not do</h2>
+    <ul class="tight">
+      <li>Hold wallets or API keys for you.</li>
+      <li>Scrape login-walled portals or ignore a source’s terms or robots.txt.</li>
+      <li>Give legal, medical, or financial advice, or promise that a call is safe.</li>
+      <li>Become another uptime or alerting dashboard.</li>
+    </ul>
+  </main>
+  <footer>
+    SpecReceipt is an early public archive. MIT licensed. Receipts, not guarantees.
+  </footer>
+</body>
+</html>

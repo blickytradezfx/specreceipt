@@ -1,0 +1,22 @@
+{
+  "id": "openapi-europeana.eu",
+  "title": "Europeana Search & Record API",
+  "kind": "openapi",
+  "url": "https://api.apis.guru/v2/specs/europeana.eu/version unknown/swagger.json",
+  "official_source": "http://www.europeana.eu/api/api-docs",
+  "notes": "APIs.guru europeana.eu; categories=['open_data']; preferred=version unknown",
+  "latest": null,
+  "history": [
+    {
+      "snapshot_id": 107,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "error",
+      "http_status": null,
+      "content_type": null,
+      "byte_count": null,
+      "error": "URL can't contain control characters. '/v2/specs/europeana.eu/version unknown/swagger.json' (found at least ' ')"
+    }
+  ],
+  "diffs": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mcp-ai.adlab-adlab",
+  "title": "AdLab",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.adlab%2Fadlab/versions/latest",
+  "official_source": "https://adlab.ai/ai-assistants",
+  "notes": "Track paid traffic and run campaigns, routing, postbacks and optimization rules in AdLab.",
+  "latest": {
+    "snapshot_id": 426,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "05e166ea0c8041505c34548897b2d38e69bf97410d7d0f408138bd801a776a3f",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 800,
+    "error": null,
+    "blob": "blobs/05e166ea0c8041505c34548897b2d38e69bf97410d7d0f408138bd801a776a3f.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 239,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "05e166ea0c8041505c34548897b2d38e69bf97410d7d0f408138bd801a776a3f",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 800,
+      "error": null,
+      "blob": "blobs/05e166ea0c8041505c34548897b2d38e69bf97410d7d0f408138bd801a776a3f.txt"
+    },
+    {
+      "snapshot_id": 426,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "05e166ea0c8041505c34548897b2d38e69bf97410d7d0f408138bd801a776a3f",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 800,
+      "error": null,
+      "blob": "blobs/05e166ea0c8041505c34548897b2d38e69bf97410d7d0f408138bd801a776a3f.txt"
+    }
+  ],
+  "diffs": []
+}

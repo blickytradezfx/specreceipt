@@ -1,0 +1,54 @@
+{
+  "id": "gov-openfda-openapi",
+  "title": "OpenFDA drug-label API probe",
+  "kind": "docs",
+  "url": "https://api.fda.gov/drug/label.json?limit=1",
+  "official_source": "https://open.fda.gov/apis/",
+  "notes": "api.fda.gov/openapi.json returned 404 on 2026-11-29. This official JSON probe includes the living meta contract and disclaimer.",
+  "latest": {
+    "snapshot_id": 381,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "7eae5e7f21facea727e2fd1fe0669f9f99522000c90dfd88002cb67b6bbc9adb",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "byte_count": 3933,
+    "error": null,
+    "blob": "blobs/7eae5e7f21facea727e2fd1fe0669f9f99522000c90dfd88002cb67b6bbc9adb.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 2,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": null,
+      "status": "not_found",
+      "http_status": 404,
+      "content_type": null,
+      "byte_count": null,
+      "error": "HTTP 404 Not Found"
+    },
+    {
+      "snapshot_id": 201,
+      "fetched_at": "2026-11-29T19:46:43Z",
+      "content_hash": "7eae5e7f21facea727e2fd1fe0669f9f99522000c90dfd88002cb67b6bbc9adb",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "byte_count": 3933,
+      "error": null,
+      "blob": "blobs/7eae5e7f21facea727e2fd1fe0669f9f99522000c90dfd88002cb67b6bbc9adb.txt"
+    },
+    {
+      "snapshot_id": 381,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "7eae5e7f21facea727e2fd1fe0669f9f99522000c90dfd88002cb67b6bbc9adb",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "byte_count": 3933,
+      "error": null,
+      "blob": "blobs/7eae5e7f21facea727e2fd1fe0669f9f99522000c90dfd88002cb67b6bbc9adb.txt"
+    }
+  ],
+  "diffs": []
+}

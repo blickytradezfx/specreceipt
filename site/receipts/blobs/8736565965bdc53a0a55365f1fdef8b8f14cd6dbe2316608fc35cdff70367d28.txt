@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-05T23:35:33.188176Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-05T23:35:33.188176Z",
+      "updatedAt": "2026-11-05T23:35:33.188176Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Player ban records from 560+ game community ban lists, with Steam's own bans. Reads need no key.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://mizan.ac/icon-512.png"
+      }
+    ],
+    "name": "ac.mizan/registry",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mizan.ac/mcp"
+      }
+    ],
+    "title": "Mizan",
+    "version": "1.2.0",
+    "websiteUrl": "https://mizan.ac/capabilities"
+  }
+}

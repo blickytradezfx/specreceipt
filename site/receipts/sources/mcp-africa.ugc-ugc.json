@@ -1,0 +1,44 @@
+{
+  "id": "mcp-africa.ugc-ugc",
+  "title": "UGC, the Human Ad Network",
+  "kind": "mcp_manifest",
+  "url": "https://registry.modelcontextprotocol.io/v0.1/servers/africa.ugc%2Fugc/versions/latest",
+  "official_source": "https://ugc.africa",
+  "notes": "The Human Ad Network. Campaigns, clipping, and Clip Studio from chat.",
+  "latest": {
+    "snapshot_id": 331,
+    "fetched_at": "2026-11-30T09:30:29Z",
+    "content_hash": "c43cff5d73d09c5c973a87a8a83314517d88212c87d81901c9768a3c942e5a9f",
+    "status": "ok",
+    "http_status": 200,
+    "content_type": "application/json",
+    "byte_count": 1189,
+    "error": null,
+    "blob": "blobs/c43cff5d73d09c5c973a87a8a83314517d88212c87d81901c9768a3c942e5a9f.txt"
+  },
+  "history": [
+    {
+      "snapshot_id": 57,
+      "fetched_at": "2026-11-29T19:37:03Z",
+      "content_hash": "c43cff5d73d09c5c973a87a8a83314517d88212c87d81901c9768a3c942e5a9f",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1189,
+      "error": null,
+      "blob": "blobs/c43cff5d73d09c5c973a87a8a83314517d88212c87d81901c9768a3c942e5a9f.txt"
+    },
+    {
+      "snapshot_id": 331,
+      "fetched_at": "2026-11-30T09:30:29Z",
+      "content_hash": "c43cff5d73d09c5c973a87a8a83314517d88212c87d81901c9768a3c942e5a9f",
+      "status": "ok",
+      "http_status": 200,
+      "content_type": "application/json",
+      "byte_count": 1189,
+      "error": null,
+      "blob": "blobs/c43cff5d73d09c5c973a87a8a83314517d88212c87d81901c9768a3c942e5a9f.txt"
+    }
+  ],
+  "diffs": []
+}

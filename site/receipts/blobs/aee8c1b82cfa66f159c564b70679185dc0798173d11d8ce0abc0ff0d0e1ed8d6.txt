@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-22T16:11:46.424862Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-22T16:11:46.424862Z",
+      "updatedAt": "2026-11-22T16:11:46.424862Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "EASA regulations with AMC and GM, and EASA definitions, read-only, each with its page to cite",
+    "icons": [
+      {
+        "mimeType": "image/svg+xml",
+        "sizes": [
+          "any"
+        ],
+        "src": "https://avioverse.aero/icon.svg"
+      },
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "180x180"
+        ],
+        "src": "https://avioverse.aero/apple-icon.png"
+      }
+    ],
+    "name": "aero.avioverse/library",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://avioverse.aero/mcp"
+      }
+    ],
+    "title": "Avioverse EASA library",
+    "version": "1.0.0",
+    "websiteUrl": "https://avioverse.aero/regulations"
+  }
+}
